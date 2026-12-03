@@ -218,7 +218,18 @@ components:
     SpeciesSummary:
       type: object
       additionalProperties: false
-      required: [slug, dexNumber, aphiaId, scientificName, authority, commonName, regions, sizeMm, depthM]
+      required:
+        - slug
+        - dexNumber
+        - aphiaId
+        - scientificName
+        - authority
+        - commonName
+        - group
+        - regions
+        - sizeMm
+        - depthM
+        - waterTempC
       properties:
         slug:
           type: string
@@ -239,6 +250,12 @@ components:
         order:
           type: string
           description: Absent when WoRMS places the species in no order.
+        group:
+          type: string
+          description: >
+            The order, or where WoRMS assigns none, the nearest rank above it:
+            superorder, then subterclass, then subclass. Sacoglossans, for
+            example, have no order and are grouped as Sacoglossa.
         regions:
           type: array
           items:
@@ -248,6 +265,8 @@ components:
         sizeMm:
           $ref: '#/components/schemas/Range'
         depthM:
+          $ref: '#/components/schemas/Range'
+        waterTempC:
           $ref: '#/components/schemas/Range'
     SpeciesPage:
       type: object
@@ -271,6 +290,7 @@ components:
         - scientificName
         - authority
         - commonName
+        - group
         - regions
         - sizeMm
         - depthM
@@ -299,6 +319,12 @@ components:
           type: string
         commonName:
           type: string
+        group:
+          type: string
+          description: >
+            The order, or where WoRMS assigns none, the nearest rank above it:
+            superorder, then subterclass, then subclass. Sacoglossans, for
+            example, have no order and are grouped as Sacoglossa.
         regions:
           type: array
           items:

@@ -246,6 +246,19 @@ func TestSpeciesDetailServesTaxonomyFromWoRMS(t *testing.T) {
 		t.Errorf("ranks = %v", ranks)
 	}
 
+	// Sacoglossans have no order in WoRMS. They are grouped by their
+	// superorder, and the list and the detail agree on it.
+	var slug store.SpeciesDetail
+	get(t, h, "/v1/species/elysia-crispata", &slug)
+	var one store.SpeciesPage
+	get(t, h, fmt.Sprintf("/v1/species?after=%d&limit=1", slug.DexNumber-1), &one)
+	if slug.Group != "Sacoglossa" || len(one.Items) != 1 || one.Items[0].Group != "Sacoglossa" || one.Items[0].Order != nil {
+		t.Errorf("detail group = %q, list = %+v", slug.Group, one.Items)
+	}
+	if d.Group != "Nudibranchia" {
+		t.Errorf("group of a nudibranch = %q", d.Group)
+	}
+
 	// The list gives the same family as the detail's classification.
 	var page store.SpeciesPage
 	get(t, h, fmt.Sprintf("/v1/species?after=%d&limit=1", d.DexNumber-1), &page)
