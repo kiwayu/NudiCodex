@@ -93,6 +93,7 @@ NudiCodex/
 ├── cmd/api/           # the HTTP API
 ├── api/openapi.yaml   # the API contract
 ├── internal/          # Go packages: WoRMS client, audit, schema, seed, store, API handlers
+├── experiments/       # throwaway comparisons kept as evidence for decisions
 ├── data/              # exported species list and cached WoRMS answers
 ├── scripts/           # export-species.mjs
 └── docs/              # audit, roadmap, decision records
