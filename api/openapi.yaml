@@ -1,0 +1,360 @@
+openapi: 3.0.3
+info:
+  title: NudiCodex API
+  version: 1.0.0
+  description: >
+    Read access to the NudiCodex species catalogue. Taxonomy comes from the
+    World Register of Marine Species (WoRMS); every species is keyed by the
+    AphiaID of its accepted name.
+  license:
+    name: MIT
+servers:
+  - url: http://localhost:8080
+paths:
+  /healthz:
+    get:
+      operationId: getHealth
+      summary: Liveness. The process is up.
+      responses:
+        '200':
+          description: The process is running.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Status'
+  /readyz:
+    get:
+      operationId: getReadiness
+      summary: Readiness. The database answers.
+      responses:
+        '200':
+          description: Ready to serve requests.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Status'
+        '503':
+          $ref: '#/components/responses/Problem'
+  /v1/regions:
+    get:
+      operationId: listRegions
+      summary: All dive regions.
+      responses:
+        '200':
+          description: The regions, ordered by id.
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: false
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Region'
+        '500':
+          $ref: '#/components/responses/Problem'
+  /v1/species:
+    get:
+      operationId: listSpecies
+      summary: Species in dex order, one page at a time.
+      parameters:
+        - name: region
+          in: query
+          description: Only species recorded in this region. An unknown region gives an empty page.
+          schema:
+            type: string
+            pattern: '^[a-z0-9]+(-[a-z0-9]+)*$'
+            maxLength: 64
+        - name: after
+          in: query
+          description: The `next` value of the previous page.
+          schema:
+            type: integer
+            minimum: 0
+            default: 0
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 200
+            default: 50
+      responses:
+        '200':
+          description: One page of species.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SpeciesPage'
+        '400':
+          $ref: '#/components/responses/Problem'
+        '500':
+          $ref: '#/components/responses/Problem'
+  /v1/species/{slug}:
+    get:
+      operationId: getSpecies
+      summary: One species with its classification, synonyms and images.
+      parameters:
+        - name: slug
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: The species.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SpeciesDetail'
+        '404':
+          $ref: '#/components/responses/Problem'
+        '500':
+          $ref: '#/components/responses/Problem'
+components:
+  responses:
+    Problem:
+      description: An error, in RFC 9457 form.
+      content:
+        application/problem+json:
+          schema:
+            $ref: '#/components/schemas/Problem'
+  schemas:
+    Status:
+      type: object
+      additionalProperties: false
+      required: [status]
+      properties:
+        status:
+          type: string
+          enum: [ok]
+    Problem:
+      type: object
+      additionalProperties: false
+      required: [title, status]
+      properties:
+        title:
+          type: string
+        status:
+          type: integer
+        detail:
+          type: string
+    Region:
+      type: object
+      additionalProperties: false
+      required: [id, name, ocean, blurb, accent]
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        ocean:
+          type: string
+        blurb:
+          type: string
+        accent:
+          type: string
+          description: Display colour, as a hex code.
+          pattern: '^#[0-9a-f]{6}$'
+    Range:
+      type: object
+      additionalProperties: false
+      required: [min, max]
+      properties:
+        min:
+          type: number
+        max:
+          type: number
+    Licence:
+      type: object
+      additionalProperties: false
+      required: [id, name]
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        url:
+          type: string
+          description: The licence deed. Absent for works with none, such as the public domain.
+    Image:
+      type: object
+      additionalProperties: false
+      required: [url, credit, licence, source]
+      properties:
+        url:
+          type: string
+        credit:
+          type: string
+          minLength: 1
+        licence:
+          $ref: '#/components/schemas/Licence'
+        source:
+          type: string
+    TaxonRef:
+      type: object
+      additionalProperties: false
+      required: [aphiaId, rank, scientificName]
+      properties:
+        aphiaId:
+          type: integer
+        rank:
+          type: string
+        scientificName:
+          type: string
+    Synonym:
+      type: object
+      additionalProperties: false
+      required: [aphiaId, scientificName, authority]
+      properties:
+        aphiaId:
+          type: integer
+        scientificName:
+          type: string
+        authority:
+          type: string
+    SpeciesSummary:
+      type: object
+      additionalProperties: false
+      required: [slug, dexNumber, aphiaId, scientificName, authority, commonName, regions, sizeMm, depthM]
+      properties:
+        slug:
+          type: string
+        dexNumber:
+          type: integer
+        aphiaId:
+          type: integer
+          description: WoRMS AphiaID of the accepted name.
+        scientificName:
+          type: string
+        authority:
+          type: string
+        commonName:
+          type: string
+        family:
+          type: string
+          description: Absent when WoRMS places the species in no family.
+        order:
+          type: string
+          description: Absent when WoRMS places the species in no order.
+        regions:
+          type: array
+          items:
+            type: string
+        image:
+          $ref: '#/components/schemas/Image'
+        sizeMm:
+          $ref: '#/components/schemas/Range'
+        depthM:
+          $ref: '#/components/schemas/Range'
+    SpeciesPage:
+      type: object
+      additionalProperties: false
+      required: [items]
+      properties:
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/SpeciesSummary'
+        next:
+          type: integer
+          description: Pass as `after` to get the next page. Absent on the last page.
+    SpeciesDetail:
+      type: object
+      additionalProperties: false
+      required:
+        - slug
+        - dexNumber
+        - aphiaId
+        - scientificName
+        - authority
+        - commonName
+        - regions
+        - sizeMm
+        - depthM
+        - waterTempC
+        - description
+        - idCharacteristics
+        - habitat
+        - diet
+        - distribution
+        - funFact
+        - classification
+        - synonyms
+        - images
+        - provenance
+      properties:
+        slug:
+          type: string
+        dexNumber:
+          type: integer
+        aphiaId:
+          type: integer
+          description: WoRMS AphiaID of the accepted name.
+        scientificName:
+          type: string
+        authority:
+          type: string
+        commonName:
+          type: string
+        regions:
+          type: array
+          items:
+            type: string
+        sizeMm:
+          $ref: '#/components/schemas/Range'
+        depthM:
+          $ref: '#/components/schemas/Range'
+        waterTempC:
+          $ref: '#/components/schemas/Range'
+        description:
+          type: string
+        idCharacteristics:
+          type: array
+          items:
+            type: string
+        habitat:
+          type: string
+        diet:
+          type: string
+        distribution:
+          type: string
+        funFact:
+          type: string
+        classification:
+          type: array
+          description: Every rank from the root of the tree down to the species itself.
+          items:
+            $ref: '#/components/schemas/TaxonRef'
+        synonyms:
+          type: array
+          description: Other names WoRMS resolves to this species.
+          items:
+            $ref: '#/components/schemas/Synonym'
+        images:
+          type: array
+          items:
+            $ref: '#/components/schemas/Image'
+        provenance:
+          $ref: '#/components/schemas/Provenance'
+    Provenance:
+      type: object
+      additionalProperties: false
+      required: [entrySource, entryReference, entryRecordedOn, taxonomySource, taxonomyFetchedOn]
+      properties:
+        entrySource:
+          type: string
+          description: Where the descriptive text and measurements come from.
+        entryReference:
+          type: string
+        entryRecordedOn:
+          type: string
+          format: date
+        taxonomySource:
+          type: string
+          description: Where the name, authority and classification come from.
+        taxonomyFetchedOn:
+          type: string
+          format: date
