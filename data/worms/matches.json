@@ -1,0 +1,2854 @@
+{
+  "source": "https://marinespecies.org/rest/AphiaRecordsByMatchNames",
+  "matches": {
+    "Acanthodoris pilosa": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 140627,
+          "scientificname": "Acanthodoris pilosa",
+          "authority": "(Abildgaard, 1789)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 140627,
+          "valid_name": "Acanthodoris pilosa",
+          "valid_authority": "(Abildgaard, 1789)",
+          "order": "Nudibranchia",
+          "family": "Acanthodorididae",
+          "genus": "Acanthodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Aeolidia papillosa": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 138709,
+          "scientificname": "Aeolidia papillosa",
+          "authority": "(Linnaeus, 1761)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 138709,
+          "valid_name": "Aeolidia papillosa",
+          "valid_authority": "(Linnaeus, 1761)",
+          "order": "Nudibranchia",
+          "family": "Aeolidiidae",
+          "genus": "Aeolidia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Antiopella barbarensis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 575288,
+          "scientificname": "Antiopella barbarensis",
+          "authority": "(J. G. Cooper, 1863)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 575288,
+          "valid_name": "Antiopella barbarensis",
+          "valid_authority": "(J. G. Cooper, 1863)",
+          "order": "Nudibranchia",
+          "family": "Janolidae",
+          "genus": "Antiopella",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Aplysia californica": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 240765,
+          "scientificname": "Aplysia californica",
+          "authority": "J. G. Cooper, 1863",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 240765,
+          "valid_name": "Aplysia californica",
+          "valid_authority": "J. G. Cooper, 1863",
+          "order": "Aplysiida",
+          "family": "Aplysiidae",
+          "genus": "Aplysia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Aplysia punctata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 138758,
+          "scientificname": "Aplysia punctata",
+          "authority": "(Cuvier, 1803)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 138758,
+          "valid_name": "Aplysia punctata",
+          "valid_authority": "(Cuvier, 1803)",
+          "order": "Aplysiida",
+          "family": "Aplysiidae",
+          "genus": "Aplysia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Ardeadoris egretta": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558430,
+          "scientificname": "Ardeadoris egretta",
+          "authority": "Rudman, 1984",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558430,
+          "valid_name": "Ardeadoris egretta",
+          "valid_authority": "Rudman, 1984",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Ardeadoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Berghia stephanieae": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 730410,
+          "scientificname": "Berghia stephanieae",
+          "authority": "(Á. Valdés, 2005)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 730410,
+          "valid_name": "Berghia stephanieae",
+          "valid_authority": "(Á. Valdés, 2005)",
+          "order": "Nudibranchia",
+          "family": "Aeolidiidae",
+          "genus": "Berghia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Bornella anguilla": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 549611,
+          "scientificname": "Bornella anguilla",
+          "authority": "S. Johnson, 1984",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 549611,
+          "valid_name": "Bornella anguilla",
+          "valid_authority": "S. Johnson, 1984",
+          "order": "Nudibranchia",
+          "family": "Bornellidae",
+          "genus": "Bornella",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Bornella stellifer": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 404964,
+          "scientificname": "Bornella stellifera",
+          "authority": "(A. Adams \u0026 Reeve, 1847)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 404964,
+          "valid_name": "Bornella stellifera",
+          "valid_authority": "(A. Adams \u0026 Reeve, 1847)",
+          "order": "Nudibranchia",
+          "family": "Bornellidae",
+          "genus": "Bornella",
+          "match_type": "near_1"
+        }
+      ]
+    },
+    "Cadlina luteomarginata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 562476,
+          "scientificname": "Cadlina luteomarginata",
+          "authority": "MacFarland, 1966",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 562476,
+          "valid_name": "Cadlina luteomarginata",
+          "valid_authority": "MacFarland, 1966",
+          "order": "Nudibranchia",
+          "family": "Cadlinidae",
+          "genus": "Cadlina",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Caloria indica": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 181240,
+          "scientificname": "Caloria indica",
+          "authority": "(Bergh, 1896)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 181240,
+          "valid_name": "Caloria indica",
+          "valid_authority": "(Bergh, 1896)",
+          "order": "Nudibranchia",
+          "family": "Facelinidae",
+          "genus": "Caloria",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Ceratosoma amoenum": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 533898,
+          "scientificname": "Ceratosoma amoenum",
+          "authority": "(Cheeseman, 1886)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 533898,
+          "valid_name": "Ceratosoma amoenum",
+          "valid_authority": "(Cheeseman, 1886)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Ceratosoma",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Ceratosoma gracillimum": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558618,
+          "scientificname": "Ceratosoma gracillimum",
+          "authority": "C. Semper, 1876",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558618,
+          "valid_name": "Ceratosoma gracillimum",
+          "valid_authority": "C. Semper, 1876",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Ceratosoma",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Ceratosoma tenue": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 212893,
+          "scientificname": "Ceratosoma tenue",
+          "authority": "Abraham, 1876",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 212893,
+          "valid_name": "Ceratosoma tenue",
+          "valid_authority": "Abraham, 1876",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Ceratosoma",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Ceratosoma trilobatum": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 212891,
+          "scientificname": "Ceratosoma trilobatum",
+          "authority": "(J. E. Gray, 1850)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 212891,
+          "valid_name": "Ceratosoma trilobatum",
+          "valid_authority": "(J. E. Gray, 1850)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Ceratosoma",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chelidonura hirundinina": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 420528,
+          "scientificname": "Chelidonura hirundinina",
+          "authority": "(Quoy \u0026 Gaimard, 1833)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 420528,
+          "valid_name": "Chelidonura hirundinina",
+          "valid_authority": "(Quoy \u0026 Gaimard, 1833)",
+          "order": "Cephalaspidea",
+          "family": "Aglajidae",
+          "genus": "Chelidonura",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chelidonura varians": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 599344,
+          "scientificname": "Chelidonura varians",
+          "authority": "Eliot, 1903",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 599344,
+          "valid_name": "Chelidonura varians",
+          "valid_authority": "Eliot, 1903",
+          "order": "Cephalaspidea",
+          "family": "Aglajidae",
+          "genus": "Chelidonura",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chromodoris africana": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 209584,
+          "scientificname": "Chromodoris africana",
+          "authority": "Eliot, 1904",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 209584,
+          "valid_name": "Chromodoris africana",
+          "valid_authority": "Eliot, 1904",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Chromodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chromodoris annae": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558229,
+          "scientificname": "Chromodoris annae",
+          "authority": "Bergh, 1877",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558229,
+          "valid_name": "Chromodoris annae",
+          "valid_authority": "Bergh, 1877",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Chromodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chromodoris colemani": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558301,
+          "scientificname": "Chromodoris colemani",
+          "authority": "Rudman, 1982",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558301,
+          "valid_name": "Chromodoris colemani",
+          "valid_authority": "Rudman, 1982",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Chromodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chromodoris elisabethina": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 527354,
+          "scientificname": "Chromodoris elisabethina",
+          "authority": "Bergh, 1877",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 527354,
+          "valid_name": "Chromodoris elisabethina",
+          "valid_authority": "Bergh, 1877",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Chromodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chromodoris hamiltoni": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 209587,
+          "scientificname": "Chromodoris hamiltoni",
+          "authority": "Rudman, 1977",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 209587,
+          "valid_name": "Chromodoris hamiltoni",
+          "valid_authority": "Rudman, 1977",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Chromodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chromodoris lochi": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558198,
+          "scientificname": "Chromodoris lochi",
+          "authority": "Rudman, 1982",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558198,
+          "valid_name": "Chromodoris lochi",
+          "valid_authority": "Rudman, 1982",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Chromodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chromodoris magnifica": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558230,
+          "scientificname": "Chromodoris magnifica",
+          "authority": "(Quoy \u0026 Gaimard, 1832)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558230,
+          "valid_name": "Chromodoris magnifica",
+          "valid_authority": "(Quoy \u0026 Gaimard, 1832)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Chromodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chromodoris quadricolor": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 139143,
+          "scientificname": "Chromodoris quadricolor",
+          "authority": "(Rüppell \u0026 Leuckart, 1830)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 139143,
+          "valid_name": "Chromodoris quadricolor",
+          "valid_authority": "(Rüppell \u0026 Leuckart, 1830)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Chromodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chromodoris strigata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558300,
+          "scientificname": "Chromodoris strigata",
+          "authority": "Rudman, 1982",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558300,
+          "valid_name": "Chromodoris strigata",
+          "valid_authority": "Rudman, 1982",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Chromodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Chromodoris willani": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558217,
+          "scientificname": "Chromodoris willani",
+          "authority": "Rudman, 1982",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558217,
+          "valid_name": "Chromodoris willani",
+          "valid_authority": "Rudman, 1982",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Chromodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Coryphellina rubrolineata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 534029,
+          "scientificname": "Coryphellina rubrolineata",
+          "authority": "O'Donoghue, 1929",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 534029,
+          "valid_name": "Coryphellina rubrolineata",
+          "valid_authority": "O'Donoghue, 1929",
+          "order": "Nudibranchia",
+          "family": "Flabellinidae",
+          "genus": "Coryphellina",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Costasiella kuroshimae": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 494655,
+          "scientificname": "Costasiella kuroshimae",
+          "authority": "M. Ichikawa, 1993",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 494655,
+          "valid_name": "Costasiella kuroshimae",
+          "valid_authority": "M. Ichikawa, 1993",
+          "order": "",
+          "family": "Costasiellidae",
+          "genus": "Costasiella",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Cratena peregrina": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 146862,
+          "scientificname": "Cratena peregrina",
+          "authority": "(Gmelin, 1791)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 146862,
+          "valid_name": "Cratena peregrina",
+          "valid_authority": "(Gmelin, 1791)",
+          "order": "Nudibranchia",
+          "family": "Facelinidae",
+          "genus": "Cratena",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Cyerce nigricans": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 494516,
+          "scientificname": "Cyerce nigricans",
+          "authority": "(Pease, 1866)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 494516,
+          "valid_name": "Cyerce nigricans",
+          "valid_authority": "(Pease, 1866)",
+          "order": "",
+          "family": "Caliphyllidae",
+          "genus": "Cyerce",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Dendrodoris nigra": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 139519,
+          "scientificname": "Dendrodoris nigra",
+          "authority": "(W. Stimpson, 1855)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 139519,
+          "valid_name": "Dendrodoris nigra",
+          "valid_authority": "(W. Stimpson, 1855)",
+          "order": "Nudibranchia",
+          "family": "Dendrodorididae",
+          "genus": "Dendrodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Dendronotus iris": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 548245,
+          "scientificname": "Dendronotus iris",
+          "authority": "J. G. Cooper, 1863",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 548245,
+          "valid_name": "Dendronotus iris",
+          "valid_authority": "J. G. Cooper, 1863",
+          "order": "Nudibranchia",
+          "family": "Dendronotidae",
+          "genus": "Dendronotus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Dermatobranchus ornatus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558945,
+          "scientificname": "Dermatobranchus ornatus",
+          "authority": "(Bergh, 1874)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558945,
+          "valid_name": "Dermatobranchus ornatus",
+          "valid_authority": "(Bergh, 1874)",
+          "order": "Nudibranchia",
+          "family": "Arminidae",
+          "genus": "Dermatobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Diaulula sandiegensis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 536817,
+          "scientificname": "Diaulula sandiegensis",
+          "authority": "(J. G. Cooper, 1863)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 536817,
+          "valid_name": "Diaulula sandiegensis",
+          "valid_authority": "(J. G. Cooper, 1863)",
+          "order": "Nudibranchia",
+          "family": "Discodorididae",
+          "genus": "Diaulula",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Dirona albolineata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 581837,
+          "scientificname": "Dirona albolineata",
+          "authority": "MacFarland, 1905",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 581837,
+          "valid_name": "Dirona albolineata",
+          "valid_authority": "MacFarland, 1905",
+          "order": "Nudibranchia",
+          "family": "Dironidae",
+          "genus": "Dirona",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Dondice occidentalis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 181246,
+          "scientificname": "Dondice occidentalis",
+          "authority": "(H. Engel, 1925)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 181246,
+          "valid_name": "Dondice occidentalis",
+          "valid_authority": "(H. Engel, 1925)",
+          "order": "Nudibranchia",
+          "family": "Myrrhinidae",
+          "genus": "Dondice",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Doriopsilla albopunctata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 537019,
+          "scientificname": "Doriopsilla albopunctata",
+          "authority": "(J. G. Cooper, 1863)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 537019,
+          "valid_name": "Doriopsilla albopunctata",
+          "valid_authority": "(J. G. Cooper, 1863)",
+          "order": "Nudibranchia",
+          "family": "Dendrodorididae",
+          "genus": "Doriopsilla",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Doriprismatica atromarginata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558499,
+          "scientificname": "Doriprismatica atromarginata",
+          "authority": "(Cuvier, 1804)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558499,
+          "valid_name": "Doriprismatica atromarginata",
+          "valid_authority": "(Cuvier, 1804)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Doriprismatica",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Doriprismatica rufomarginata": {
+      "fetchedAt": "2026-12-03",
+      "records": []
+    },
+    "Doriprismatica sibogae": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597381,
+          "scientificname": "Doriprismatica sibogae",
+          "authority": "(Bergh, 1905)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597381,
+          "valid_name": "Doriprismatica sibogae",
+          "valid_authority": "(Bergh, 1905)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Doriprismatica",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Doris montereyensis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 581816,
+          "scientificname": "Doris montereyensis",
+          "authority": "J. G. Cooper, 1863",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 581816,
+          "valid_name": "Doris montereyensis",
+          "valid_authority": "J. G. Cooper, 1863",
+          "order": "Nudibranchia",
+          "family": "Dorididae",
+          "genus": "Doris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Doris odhneri": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 581817,
+          "scientificname": "Doris odhneri",
+          "authority": "(MacFarland, 1966)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 581817,
+          "valid_name": "Doris odhneri",
+          "valid_authority": "(MacFarland, 1966)",
+          "order": "Nudibranchia",
+          "family": "Dorididae",
+          "genus": "Doris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Doris verrucosa": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 139623,
+          "scientificname": "Doris verrucosa",
+          "authority": "Linnaeus, 1758",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 139623,
+          "valid_name": "Doris verrucosa",
+          "valid_authority": "Linnaeus, 1758",
+          "order": "Nudibranchia",
+          "family": "Dorididae",
+          "genus": "Doris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Doto pinnatifida": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 139650,
+          "scientificname": "Doto pinnatifida",
+          "authority": "(Montagu, 1804)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 139650,
+          "valid_name": "Doto pinnatifida",
+          "valid_authority": "(Montagu, 1804)",
+          "order": "Nudibranchia",
+          "family": "Dotidae",
+          "genus": "Doto",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Edmundsella pedata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 1047602,
+          "scientificname": "Edmundsella pedata",
+          "authority": "(Montagu, 1816)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 1047602,
+          "valid_name": "Edmundsella pedata",
+          "valid_authority": "(Montagu, 1816)",
+          "order": "Nudibranchia",
+          "family": "Flabellinidae",
+          "genus": "Edmundsella",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Elysia chlorotica": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 160280,
+          "scientificname": "Elysia chlorotica",
+          "authority": "A. A. Gould, 1870",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 160280,
+          "valid_name": "Elysia chlorotica",
+          "valid_authority": "A. A. Gould, 1870",
+          "order": "",
+          "family": "Plakobranchidae",
+          "genus": "Elysia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Elysia crispata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 420572,
+          "scientificname": "Elysia crispata",
+          "authority": "Mörch, 1863",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 420572,
+          "valid_name": "Elysia crispata",
+          "valid_authority": "Mörch, 1863",
+          "order": "",
+          "family": "Plakobranchidae",
+          "genus": "Elysia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Felimare bayeri": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558625,
+          "scientificname": "Felimare bayeri",
+          "authority": "Ev. Marcus \u0026 Er. Marcus, 1967",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558625,
+          "valid_name": "Felimare bayeri",
+          "valid_authority": "Ev. Marcus \u0026 Er. Marcus, 1967",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Felimare",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Felimare picta": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597522,
+          "scientificname": "Felimare picta",
+          "authority": "(R. A. Philippi, 1836)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597522,
+          "valid_name": "Felimare picta",
+          "valid_authority": "(R. A. Philippi, 1836)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Felimare",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Felimare tricolor": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597530,
+          "scientificname": "Felimare tricolor",
+          "authority": "(Cantraine, 1835)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597530,
+          "valid_name": "Felimare tricolor",
+          "valid_authority": "(Cantraine, 1835)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Felimare",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Felimare villafranca": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597536,
+          "scientificname": "Felimare villafranca",
+          "authority": "(Risso, 1818)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597536,
+          "valid_name": "Felimare villafranca",
+          "valid_authority": "(Risso, 1818)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Felimare",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Felimare zebra": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597538,
+          "scientificname": "Felimare zebra",
+          "authority": "(Heilprin, 1889)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597538,
+          "valid_name": "Felimare zebra",
+          "valid_authority": "(Heilprin, 1889)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Felimare",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Felimida clenchi": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597396,
+          "scientificname": "Felimida clenchi",
+          "authority": "(H. D. Russell, 1935)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597396,
+          "valid_name": "Felimida clenchi",
+          "valid_authority": "(H. D. Russell, 1935)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Felimida",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Felimida krohni": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597400,
+          "scientificname": "Felimida krohni",
+          "authority": "(Vérany, 1846)",
+          "status": "superseded combination",
+          "rank": "Species",
+          "valid_AphiaID": 1860284,
+          "valid_name": "Rudmania krohni",
+          "valid_authority": "(Verany, 1846)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Felimida",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Felimida purpurea": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597409,
+          "scientificname": "Felimida purpurea",
+          "authority": "(Risso, 1831)",
+          "status": "superseded combination",
+          "rank": "Species",
+          "valid_AphiaID": 1860283,
+          "valid_name": "Rudmania purpurea",
+          "valid_authority": "(Risso, 1831)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Felimida",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Flabellina affinis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 139988,
+          "scientificname": "Flabellina affinis",
+          "authority": "(Gmelin, 1791)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 139988,
+          "valid_name": "Flabellina affinis",
+          "valid_authority": "(Gmelin, 1791)",
+          "order": "Nudibranchia",
+          "family": "Flabellinidae",
+          "genus": "Flabellina",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Flabellinopsis iodinea": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 1047483,
+          "scientificname": "Flabellinopsis iodinea",
+          "authority": "(J. G. Cooper, 1863)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 1047483,
+          "valid_name": "Flabellinopsis iodinea",
+          "valid_authority": "(J. G. Cooper, 1863)",
+          "order": "Nudibranchia",
+          "family": "Flabellinopsidae",
+          "genus": "Flabellinopsis",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Glaucus atlanticus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 140022,
+          "scientificname": "Glaucus atlanticus",
+          "authority": "Forster, 1777",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 140022,
+          "valid_name": "Glaucus atlanticus",
+          "valid_authority": "Forster, 1777",
+          "order": "Nudibranchia",
+          "family": "Glaucidae",
+          "genus": "Glaucus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Glossodoris cincta": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 214506,
+          "scientificname": "Glossodoris cincta",
+          "authority": "(Bergh, 1888)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 214506,
+          "valid_name": "Glossodoris cincta",
+          "valid_authority": "(Bergh, 1888)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Glossodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus annulatus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597348,
+          "scientificname": "Goniobranchus annulatus",
+          "authority": "(Eliot, 1904)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597348,
+          "valid_name": "Goniobranchus annulatus",
+          "valid_authority": "(Eliot, 1904)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus aureopurpureus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597350,
+          "scientificname": "Goniobranchus aureopurpureus",
+          "authority": "(Collingwood, 1881)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597350,
+          "valid_name": "Goniobranchus aureopurpureus",
+          "valid_authority": "(Collingwood, 1881)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus coi": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597329,
+          "scientificname": "Goniobranchus coi",
+          "authority": "(Risbec, 1956)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597329,
+          "valid_name": "Goniobranchus coi",
+          "valid_authority": "(Risbec, 1956)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus daphne": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597331,
+          "scientificname": "Goniobranchus daphne",
+          "authority": "(Angas, 1864)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597331,
+          "valid_name": "Goniobranchus daphne",
+          "valid_authority": "(Angas, 1864)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus fidelis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597334,
+          "scientificname": "Goniobranchus fidelis",
+          "authority": "(Kelaart, 1858)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597334,
+          "valid_name": "Goniobranchus fidelis",
+          "valid_authority": "(Kelaart, 1858)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus geminus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597335,
+          "scientificname": "Goniobranchus geminus",
+          "authority": "(Rudman, 1987)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597335,
+          "valid_name": "Goniobranchus geminus",
+          "valid_authority": "(Rudman, 1987)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus geometricus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597336,
+          "scientificname": "Goniobranchus geometricus",
+          "authority": "(Risbec, 1928)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597336,
+          "valid_name": "Goniobranchus geometricus",
+          "valid_authority": "(Risbec, 1928)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus gleniei": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597358,
+          "scientificname": "Goniobranchus gleniei",
+          "authority": "(Kelaart, 1858)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597358,
+          "valid_name": "Goniobranchus gleniei",
+          "valid_authority": "(Kelaart, 1858)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus hintuanensis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597338,
+          "scientificname": "Goniobranchus hintuanensis",
+          "authority": "(Gosliner \u0026 Behrens, 1998)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597338,
+          "valid_name": "Goniobranchus hintuanensis",
+          "valid_authority": "(Gosliner \u0026 Behrens, 1998)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus kuniei": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597339,
+          "scientificname": "Goniobranchus kuniei",
+          "authority": "(Pruvot-Fol, 1930)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597339,
+          "valid_name": "Goniobranchus kuniei",
+          "valid_authority": "(Pruvot-Fol, 1930)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus leopardus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 833143,
+          "scientificname": "Goniobranchus leopardus",
+          "authority": "(Rudman, 1987)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 833143,
+          "valid_name": "Goniobranchus leopardus",
+          "valid_authority": "(Rudman, 1987)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus preciosus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597340,
+          "scientificname": "Goniobranchus preciosus",
+          "authority": "(Kelaart, 1858)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597340,
+          "valid_name": "Goniobranchus preciosus",
+          "valid_authority": "(Kelaart, 1858)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus reticulatus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597341,
+          "scientificname": "Goniobranchus reticulatus",
+          "authority": "(Quoy \u0026 Gaimard, 1832)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597341,
+          "valid_name": "Goniobranchus reticulatus",
+          "valid_authority": "(Quoy \u0026 Gaimard, 1832)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        },
+        {
+          "AphiaID": 1519145,
+          "scientificname": "Goniobranchus reticulatus",
+          "authority": "Pease, 1866",
+          "status": "unreplaced junior homonym",
+          "rank": "Species",
+          "valid_AphiaID": 1519145,
+          "valid_name": "Goniobranchus reticulatus",
+          "valid_authority": "Pease, 1866",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus rubrocornutus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597370,
+          "scientificname": "Goniobranchus rubrocornutus",
+          "authority": "(Rudman, 1985)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597370,
+          "valid_name": "Goniobranchus rubrocornutus",
+          "valid_authority": "(Rudman, 1985)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Goniobranchus splendidus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 771431,
+          "scientificname": "Goniobranchus splendidus",
+          "authority": "(Angas, 1864)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 771431,
+          "valid_name": "Goniobranchus splendidus",
+          "valid_authority": "(Angas, 1864)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Goniobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Gymnodoris ceylonica": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 214544,
+          "scientificname": "Gymnodoris ceylonica",
+          "authority": "(Kelaart, 1858)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 214544,
+          "valid_name": "Gymnodoris ceylonica",
+          "valid_authority": "(Kelaart, 1858)",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Gymnodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Halgerda malesso": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 599504,
+          "scientificname": "Halgerda malesso",
+          "authority": "Carlson \u0026 Hoff, 1993",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 599504,
+          "valid_name": "Halgerda malesso",
+          "valid_authority": "Carlson \u0026 Hoff, 1993",
+          "order": "Nudibranchia",
+          "family": "Discodorididae",
+          "genus": "Halgerda",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Halgerda tessellata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 221080,
+          "scientificname": "Halgerda tessellata",
+          "authority": "(Bergh, 1880)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 221080,
+          "valid_name": "Halgerda tessellata",
+          "valid_authority": "(Bergh, 1880)",
+          "order": "Nudibranchia",
+          "family": "Discodorididae",
+          "genus": "Halgerda",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Halgerda willeyi": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 221077,
+          "scientificname": "Halgerda willeyi",
+          "authority": "Eliot, 1904",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 221077,
+          "valid_name": "Halgerda willeyi",
+          "valid_authority": "Eliot, 1904",
+          "order": "Nudibranchia",
+          "family": "Discodorididae",
+          "genus": "Halgerda",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hermissenda crassicornis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 367883,
+          "scientificname": "Hermissenda crassicornis",
+          "authority": "(Eschscholtz, 1831)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 367883,
+          "valid_name": "Hermissenda crassicornis",
+          "valid_authority": "(Eschscholtz, 1831)",
+          "order": "Nudibranchia",
+          "family": "Myrrhinidae",
+          "genus": "Hermissenda",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hermissenda opalescens": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 877759,
+          "scientificname": "Hermissenda opalescens",
+          "authority": "(J. G. Cooper, 1863)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 877759,
+          "valid_name": "Hermissenda opalescens",
+          "valid_authority": "(J. G. Cooper, 1863)",
+          "order": "Nudibranchia",
+          "family": "Myrrhinidae",
+          "genus": "Hermissenda",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hexabranchus sanguineus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 220381,
+          "scientificname": "Hexabranchus sanguineus",
+          "authority": "(Rüppell \u0026 Leuckart, 1830)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 220381,
+          "valid_name": "Hexabranchus sanguineus",
+          "valid_authority": "(Rüppell \u0026 Leuckart, 1830)",
+          "order": "Nudibranchia",
+          "family": "Hexabranchidae",
+          "genus": "Hexabranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hypselodoris apolegma": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 560044,
+          "scientificname": "Hypselodoris apolegma",
+          "authority": "(Yonow, 2001)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 560044,
+          "valid_name": "Hypselodoris apolegma",
+          "valid_authority": "(Yonow, 2001)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Hypselodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hypselodoris bennetti": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 458669,
+          "scientificname": "Hypselodoris bennetti",
+          "authority": "(Angas, 1864)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 458669,
+          "valid_name": "Hypselodoris bennetti",
+          "valid_authority": "(Angas, 1864)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Hypselodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hypselodoris bullockii": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 560043,
+          "scientificname": "Hypselodoris bullockii",
+          "authority": "(Collingwood, 1881)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 560043,
+          "valid_name": "Hypselodoris bullockii",
+          "valid_authority": "(Collingwood, 1881)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Hypselodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hypselodoris decorata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 565422,
+          "scientificname": "Hypselodoris decorata",
+          "authority": "(Risbec, 1928)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 565422,
+          "valid_name": "Hypselodoris decorata",
+          "valid_authority": "(Risbec, 1928)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Hypselodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hypselodoris emma": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 209596,
+          "scientificname": "Hypselodoris emma",
+          "authority": "Rudman, 1977",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 209596,
+          "valid_name": "Hypselodoris emma",
+          "valid_authority": "Rudman, 1977",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Hypselodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hypselodoris infucata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 139151,
+          "scientificname": "Hypselodoris infucata",
+          "authority": "(Rüppell \u0026 Leuckart, 1830)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 139151,
+          "valid_name": "Hypselodoris infucata",
+          "valid_authority": "(Rüppell \u0026 Leuckart, 1830)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Hypselodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hypselodoris kanga": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 209599,
+          "scientificname": "Hypselodoris kanga",
+          "authority": "Rudman, 1977",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 209599,
+          "valid_name": "Hypselodoris kanga",
+          "valid_authority": "Rudman, 1977",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Hypselodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hypselodoris maculosa": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 209597,
+          "scientificname": "Hypselodoris maculosa",
+          "authority": "(Pease, 1871)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 209597,
+          "valid_name": "Hypselodoris maculosa",
+          "valid_authority": "(Pease, 1871)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Hypselodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hypselodoris pulchella": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597870,
+          "scientificname": "Hypselodoris pulchella",
+          "authority": "(Rüppell \u0026 Leuckart, 1830)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597870,
+          "valid_name": "Hypselodoris pulchella",
+          "valid_authority": "(Rüppell \u0026 Leuckart, 1830)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Hypselodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hypselodoris tryoni": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558646,
+          "scientificname": "Hypselodoris tryoni",
+          "authority": "(Garrett, 1873)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558646,
+          "valid_name": "Hypselodoris tryoni",
+          "valid_authority": "(Garrett, 1873)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Hypselodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Hypselodoris zephyra": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 457531,
+          "scientificname": "Hypselodoris zephyra",
+          "authority": "Gosliner \u0026 R. F. Johnson, 1999",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 457531,
+          "valid_name": "Hypselodoris zephyra",
+          "valid_authority": "Gosliner \u0026 R. F. Johnson, 1999",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Hypselodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Janolus cristatus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 140855,
+          "scientificname": "Janolus cristatus",
+          "authority": "(Delle Chiaje, 1841)",
+          "status": "unaccepted",
+          "rank": "Species",
+          "valid_AphiaID": 162687,
+          "valid_name": "Antiopella cristata",
+          "valid_authority": "(Delle Chiaje, 1841)",
+          "order": "Nudibranchia",
+          "family": "Janolidae",
+          "genus": "Janolus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Janolus fuscus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 581840,
+          "scientificname": "Janolus fuscus",
+          "authority": "O'Donoghue, 1924",
+          "status": "unaccepted",
+          "rank": "Species",
+          "valid_AphiaID": 1340034,
+          "valid_name": "Antiopella fusca",
+          "valid_authority": "(O'Donoghue, 1924)",
+          "order": "Nudibranchia",
+          "family": "Janolidae",
+          "genus": "Janolus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Jorunna parva": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 534396,
+          "scientificname": "Jorunna parva",
+          "authority": "(Baba, 1938)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 534396,
+          "valid_name": "Jorunna parva",
+          "valid_authority": "(Baba, 1938)",
+          "order": "Nudibranchia",
+          "family": "Discodorididae",
+          "genus": "Jorunna",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Kalinga ornata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 531058,
+          "scientificname": "Kalinga ornata",
+          "authority": "Alder \u0026 Hancock, 1864",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 531058,
+          "valid_name": "Kalinga ornata",
+          "valid_authority": "Alder \u0026 Hancock, 1864",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Kalinga",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Limacia clavigera": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 140830,
+          "scientificname": "Limacia clavigera",
+          "authority": "(O. F. Müller, 1776)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 140830,
+          "valid_name": "Limacia clavigera",
+          "valid_authority": "(O. F. Müller, 1776)",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Limacia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Melibe colemani": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 708806,
+          "scientificname": "Melibe colemani",
+          "authority": "Gosliner \u0026 Pola, 2012",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 708806,
+          "valid_name": "Melibe colemani",
+          "valid_authority": "Gosliner \u0026 Pola, 2012",
+          "order": "Nudibranchia",
+          "family": "Tethydidae",
+          "genus": "Melibe",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Mexichromis mariei": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558352,
+          "scientificname": "Mexichromis mariei",
+          "authority": "(Crosse, 1872)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558352,
+          "valid_name": "Mexichromis mariei",
+          "valid_authority": "(Crosse, 1872)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Mexichromis",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Mexichromis multituberculata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558673,
+          "scientificname": "Mexichromis multituberculata",
+          "authority": "(Baba, 1953)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558673,
+          "valid_name": "Mexichromis multituberculata",
+          "valid_authority": "(Baba, 1953)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Mexichromis",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Miamira magnifica": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 597462,
+          "scientificname": "Miamira magnifica",
+          "authority": "Eliot, 1910",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 597462,
+          "valid_name": "Miamira magnifica",
+          "valid_authority": "Eliot, 1910",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Miamira",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Miamira sinuata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 567583,
+          "scientificname": "Miamira sinuata",
+          "authority": "(van Hasselt, 1824)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 567583,
+          "valid_name": "Miamira sinuata",
+          "valid_authority": "(van Hasselt, 1824)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Miamira",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Micromelo undatus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 140121,
+          "scientificname": "Micromelo undatus",
+          "authority": "(Bruguière, 1792)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 140121,
+          "valid_name": "Micromelo undatus",
+          "valid_authority": "(Bruguière, 1792)",
+          "order": "",
+          "family": "Aplustridae",
+          "genus": "Micromelo",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Nembrotha aurea": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 458156,
+          "scientificname": "Nembrotha aurea",
+          "authority": "Pola, Cervera \u0026 Gosliner, 2008",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 458156,
+          "valid_name": "Nembrotha aurea",
+          "valid_authority": "Pola, Cervera \u0026 Gosliner, 2008",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Nembrotha",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Nembrotha chamberlaini": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 527317,
+          "scientificname": "Nembrotha chamberlaini",
+          "authority": "Gosliner \u0026 Behrens, 1997",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 527317,
+          "valid_name": "Nembrotha chamberlaini",
+          "valid_authority": "Gosliner \u0026 Behrens, 1997",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Nembrotha",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Nembrotha cristata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 527320,
+          "scientificname": "Nembrotha cristata",
+          "authority": "Bergh, 1877",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 527320,
+          "valid_name": "Nembrotha cristata",
+          "valid_authority": "Bergh, 1877",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Nembrotha",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Nembrotha kubaryana": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 527322,
+          "scientificname": "Nembrotha kubaryana",
+          "authority": "Bergh, 1877",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 527322,
+          "valid_name": "Nembrotha kubaryana",
+          "valid_authority": "Bergh, 1877",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Nembrotha",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Nembrotha lineolata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 527325,
+          "scientificname": "Nembrotha lineolata",
+          "authority": "Bergh, 1905",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 527325,
+          "valid_name": "Nembrotha lineolata",
+          "valid_authority": "Bergh, 1905",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Nembrotha",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Nembrotha megalocera": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 527327,
+          "scientificname": "Nembrotha megalocera",
+          "authority": "Yonow, 1990",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 527327,
+          "valid_name": "Nembrotha megalocera",
+          "valid_authority": "Yonow, 1990",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Nembrotha",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Nembrotha purpureolineata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 527330,
+          "scientificname": "Nembrotha purpureolineata",
+          "authority": "O'Donoghue, 1924",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 527330,
+          "valid_name": "Nembrotha purpureolineata",
+          "valid_authority": "O'Donoghue, 1924",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Nembrotha",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Notodoris minor": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 531090,
+          "scientificname": "Notodoris minor",
+          "authority": "Eliot, 1904",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 531090,
+          "valid_name": "Notodoris minor",
+          "valid_authority": "Eliot, 1904",
+          "order": "Nudibranchia",
+          "family": "Aegiridae",
+          "genus": "Notodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Okenia rosacea": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 599485,
+          "scientificname": "Okenia rosacea",
+          "authority": "(MacFarland, 1905)",
+          "status": "unaccepted",
+          "rank": "Species",
+          "valid_AphiaID": 1723348,
+          "valid_name": "Ceratodoris rosacea",
+          "valid_authority": "(MacFarland, 1905)",
+          "order": "Nudibranchia",
+          "family": "Goniodorididae",
+          "genus": "Okenia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Onchidoris bilamellata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 150457,
+          "scientificname": "Onchidoris bilamellata",
+          "authority": "(Linnaeus, 1767)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 150457,
+          "valid_name": "Onchidoris bilamellata",
+          "valid_authority": "(Linnaeus, 1767)",
+          "order": "Nudibranchia",
+          "family": "Onchidorididae",
+          "genus": "Onchidoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Pectenodoris trilineata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558513,
+          "scientificname": "Pectenodoris trilineata",
+          "authority": "(A. Adams \u0026 Reeve, 1850)",
+          "status": "unaccepted",
+          "rank": "Species",
+          "valid_AphiaID": 597888,
+          "valid_name": "Mexichromis trilineata",
+          "valid_authority": "(A. Adams \u0026 Reeve, 1850)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Pectenodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Peltodoris atromaculata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 509315,
+          "scientificname": "Peltodoris atromaculata",
+          "authority": "Bergh, 1880",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 509315,
+          "valid_name": "Peltodoris atromaculata",
+          "valid_authority": "Bergh, 1880",
+          "order": "Nudibranchia",
+          "family": "Discodorididae",
+          "genus": "Peltodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Peltodoris nobilis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 594422,
+          "scientificname": "Peltodoris nobilis",
+          "authority": "(MacFarland, 1905)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 594422,
+          "valid_name": "Peltodoris nobilis",
+          "valid_authority": "(MacFarland, 1905)",
+          "order": "Nudibranchia",
+          "family": "Discodorididae",
+          "genus": "Peltodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phestilla melanobrachia": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 536543,
+          "scientificname": "Phestilla melanobrachia",
+          "authority": "Bergh, 1874",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 536543,
+          "valid_name": "Phestilla melanobrachia",
+          "valid_authority": "Bergh, 1874",
+          "order": "Nudibranchia",
+          "family": "Trinchesiidae",
+          "genus": "Phestilla",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phidiana hiltoni": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 578323,
+          "scientificname": "Phidiana hiltoni",
+          "authority": "(O'Donoghue, 1927)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 578323,
+          "valid_name": "Phidiana hiltoni",
+          "valid_authority": "(O'Donoghue, 1927)",
+          "order": "Nudibranchia",
+          "family": "Facelinidae",
+          "genus": "Phidiana",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phyllidia coelestis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 212836,
+          "scientificname": "Phyllidia coelestis",
+          "authority": "Bergh, 1905",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 212836,
+          "valid_name": "Phyllidia coelestis",
+          "valid_authority": "Bergh, 1905",
+          "order": "Nudibranchia",
+          "family": "Phyllidiidae",
+          "genus": "Phyllidia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phyllidia elegans": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 536617,
+          "scientificname": "Phyllidia elegans",
+          "authority": "Bergh, 1869",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 536617,
+          "valid_name": "Phyllidia elegans",
+          "valid_authority": "Bergh, 1869",
+          "order": "Nudibranchia",
+          "family": "Phyllidiidae",
+          "genus": "Phyllidia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phyllidia ocellata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 536623,
+          "scientificname": "Phyllidia ocellata",
+          "authority": "Cuvier, 1804",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 536623,
+          "valid_name": "Phyllidia ocellata",
+          "valid_authority": "Cuvier, 1804",
+          "order": "Nudibranchia",
+          "family": "Phyllidiidae",
+          "genus": "Phyllidia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phyllidia picta": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 536615,
+          "scientificname": "Phyllidia picta",
+          "authority": "Pruvot-Fol, 1957",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 536615,
+          "valid_name": "Phyllidia picta",
+          "valid_authority": "Pruvot-Fol, 1957",
+          "order": "Nudibranchia",
+          "family": "Phyllidiidae",
+          "genus": "Phyllidia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phyllidia varicosa": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 212835,
+          "scientificname": "Phyllidia varicosa",
+          "authority": "Lamarck, 1801",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 212835,
+          "valid_name": "Phyllidia varicosa",
+          "valid_authority": "Lamarck, 1801",
+          "order": "Nudibranchia",
+          "family": "Phyllidiidae",
+          "genus": "Phyllidia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phyllidiella nigra": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 536691,
+          "scientificname": "Phyllidiella nigra",
+          "authority": "(van Hasselt, 1824)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 536691,
+          "valid_name": "Phyllidiella nigra",
+          "valid_authority": "(van Hasselt, 1824)",
+          "order": "Nudibranchia",
+          "family": "Phyllidiidae",
+          "genus": "Phyllidiella",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phyllidiella pustulosa": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 536574,
+          "scientificname": "Phyllidiella pustulosa",
+          "authority": "(Cuvier, 1804)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 536574,
+          "valid_name": "Phyllidiella pustulosa",
+          "valid_authority": "(Cuvier, 1804)",
+          "order": "Nudibranchia",
+          "family": "Phyllidiidae",
+          "genus": "Phyllidiella",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phyllidiella zeylanica": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 221070,
+          "scientificname": "Phyllidiella zeylanica",
+          "authority": "(Kelaart, 1858)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 221070,
+          "valid_name": "Phyllidiella zeylanica",
+          "valid_authority": "(Kelaart, 1858)",
+          "order": "Nudibranchia",
+          "family": "Phyllidiidae",
+          "genus": "Phyllidiella",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phyllidiopsis shireenae": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 536717,
+          "scientificname": "Phyllidiopsis shireenae",
+          "authority": "Brunckhorst, 1990",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 536717,
+          "valid_name": "Phyllidiopsis shireenae",
+          "valid_authority": "Brunckhorst, 1990",
+          "order": "Nudibranchia",
+          "family": "Phyllidiidae",
+          "genus": "Phyllidiopsis",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Phyllodesmium longicirrum": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 548881,
+          "scientificname": "Phyllodesmium longicirrum",
+          "authority": "(Bergh, 1905)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 548881,
+          "valid_name": "Phyllodesmium longicirrum",
+          "valid_authority": "(Bergh, 1905)",
+          "order": "Nudibranchia",
+          "family": "Myrrhinidae",
+          "genus": "Phyllodesmium",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Plakobranchus ocellatus": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 451657,
+          "scientificname": "Plakobranchus ocellatus",
+          "authority": "van Hasselt, 1824",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 451657,
+          "valid_name": "Plakobranchus ocellatus",
+          "valid_authority": "van Hasselt, 1824",
+          "order": "",
+          "family": "Plakobranchidae",
+          "genus": "Plakobranchus",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Polycera capensis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 225509,
+          "scientificname": "Polycera capensis",
+          "authority": "Quoy \u0026 Gaimard, 1824",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 225509,
+          "valid_name": "Polycera capensis",
+          "valid_authority": "Quoy \u0026 Gaimard, 1824",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Polycera",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Polycera quadrilineata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 140838,
+          "scientificname": "Polycera quadrilineata",
+          "authority": "(O. F. Müller, 1776)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 140838,
+          "valid_name": "Polycera quadrilineata",
+          "valid_authority": "(O. F. Müller, 1776)",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Polycera",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Pteraeolidia semperi": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 764917,
+          "scientificname": "Pteraeolidia semperi",
+          "authority": "(Bergh, 1870)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 764917,
+          "valid_name": "Pteraeolidia semperi",
+          "valid_authority": "(Bergh, 1870)",
+          "order": "Nudibranchia",
+          "family": "Facelinidae",
+          "genus": "Pteraeolidia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Reticulidia halgerda": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 536733,
+          "scientificname": "Reticulidia halgerda",
+          "authority": "Brunckhorst \u0026 Burn, 1990",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 536733,
+          "valid_name": "Reticulidia halgerda",
+          "valid_authority": "Brunckhorst \u0026 Burn, 1990",
+          "order": "Nudibranchia",
+          "family": "Phyllidiidae",
+          "genus": "Reticulidia",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Roboastra luteolineata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 531381,
+          "scientificname": "Roboastra luteolineata",
+          "authority": "(Baba, 1936)",
+          "status": "superseded combination",
+          "rank": "Species",
+          "valid_AphiaID": 1036120,
+          "valid_name": "Tyrannodoris luteolineata",
+          "valid_authority": "(Baba, 1936)",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Roboastra",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Samla bicolor": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 766653,
+          "scientificname": "Samla bicolor",
+          "authority": "(Kelaart, 1858)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 766653,
+          "valid_name": "Samla bicolor",
+          "valid_authority": "(Kelaart, 1858)",
+          "order": "Nudibranchia",
+          "family": "Samlidae",
+          "genus": "Samla",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Spurilla braziliana": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 730440,
+          "scientificname": "Spurilla braziliana",
+          "authority": "MacFarland, 1909",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 730440,
+          "valid_name": "Spurilla braziliana",
+          "valid_authority": "MacFarland, 1909",
+          "order": "Nudibranchia",
+          "family": "Aeolidiidae",
+          "genus": "Spurilla",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Spurilla neapolitana": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 138722,
+          "scientificname": "Spurilla neapolitana",
+          "authority": "(Delle Chiaje, 1841)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 138722,
+          "valid_name": "Spurilla neapolitana",
+          "valid_authority": "(Delle Chiaje, 1841)",
+          "order": "Nudibranchia",
+          "family": "Aeolidiidae",
+          "genus": "Spurilla",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Tambja affinis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 531178,
+          "scientificname": "Tambja affinis",
+          "authority": "(Eliot, 1904)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 531178,
+          "valid_name": "Tambja affinis",
+          "valid_authority": "(Eliot, 1904)",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Tambja",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Tambja gabrielae": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 389378,
+          "scientificname": "Tambja gabrielae",
+          "authority": "Pola, Cervera \u0026 Gosliner, 2005",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 389378,
+          "valid_name": "Tambja gabrielae",
+          "valid_authority": "Pola, Cervera \u0026 Gosliner, 2005",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Tambja",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Tambja morosa": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 531173,
+          "scientificname": "Tambja morosa",
+          "authority": "(Bergh, 1877)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 531173,
+          "valid_name": "Tambja morosa",
+          "valid_authority": "(Bergh, 1877)",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Tambja",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Tambja verconis": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 531168,
+          "scientificname": "Tambja verconis",
+          "authority": "(Basedow \u0026 Hedley, 1905)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 531168,
+          "valid_name": "Tambja verconis",
+          "valid_authority": "(Basedow \u0026 Hedley, 1905)",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Tambja",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Thecacera pacifica": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 420618,
+          "scientificname": "Thecacera pacifica",
+          "authority": "(Bergh, 1884)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 420618,
+          "valid_name": "Thecacera pacifica",
+          "valid_authority": "(Bergh, 1884)",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Thecacera",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Thecacera pennigera": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 140840,
+          "scientificname": "Thecacera pennigera",
+          "authority": "(Montagu, 1813)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 140840,
+          "valid_name": "Thecacera pennigera",
+          "valid_authority": "(Montagu, 1813)",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Thecacera",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Thorunna daniellae": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558680,
+          "scientificname": "Thorunna daniellae",
+          "authority": "(Kay \u0026 D. K. Young, 1969)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558680,
+          "valid_name": "Thorunna daniellae",
+          "valid_authority": "(Kay \u0026 D. K. Young, 1969)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Thorunna",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Thorunna florens": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 558678,
+          "scientificname": "Thorunna florens",
+          "authority": "(Baba, 1949)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 558678,
+          "valid_name": "Thorunna florens",
+          "valid_authority": "(Baba, 1949)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Thorunna",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Triopha catalinae": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 531258,
+          "scientificname": "Triopha catalinae",
+          "authority": "(J. G. Cooper, 1863)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 531258,
+          "valid_name": "Triopha catalinae",
+          "valid_authority": "(J. G. Cooper, 1863)",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Triopha",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Triopha maculata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 531262,
+          "scientificname": "Triopha maculata",
+          "authority": "MacFarland, 1905",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 531262,
+          "valid_name": "Triopha maculata",
+          "valid_authority": "MacFarland, 1905",
+          "order": "Nudibranchia",
+          "family": "Polyceridae",
+          "genus": "Triopha",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Tylodina perversa": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 141877,
+          "scientificname": "Tylodina perversa",
+          "authority": "(Gmelin, 1791)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 141877,
+          "valid_name": "Tylodina perversa",
+          "valid_authority": "(Gmelin, 1791)",
+          "order": "Umbraculida",
+          "family": "Tylodinidae",
+          "genus": "Tylodina",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Verconia norba": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 866658,
+          "scientificname": "Verconia norba",
+          "authority": "(Er. Marcus \u0026 Ev. Marcus, 1970)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 866658,
+          "valid_name": "Verconia norba",
+          "valid_authority": "(Er. Marcus \u0026 Ev. Marcus, 1970)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Verconia",
+          "match_type": "exact"
+        }
+      ]
+    }
+  }
+}
