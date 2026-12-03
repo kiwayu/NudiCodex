@@ -4,6 +4,7 @@ package store
 import (
 	"context"
 	"errors"
+	"slices"
 
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
@@ -62,11 +63,17 @@ type SpeciesSummary struct {
 	CommonName     string   `json:"commonName"`
 	Family         *string  `json:"family,omitempty"`
 	Order          *string  `json:"order,omitempty"`
+	Group          string   `json:"group"`
 	Regions        []string `json:"regions"`
 	Image          *Image   `json:"image,omitempty"`
 	SizeMm         Range    `json:"sizeMm"`
 	DepthM         Range    `json:"depthM"`
+	WaterTempC     Range    `json:"waterTempC"`
 }
+
+// groupRanks are tried in turn to name a species' group: its order, or where
+// WoRMS assigns none, the nearest rank above.
+var groupRanks = [...]string{"Order", "Superorder", "Subterclass", "Subclass"}
 
 type SpeciesPage struct {
 	Items []SpeciesSummary `json:"items"`
@@ -89,6 +96,7 @@ type SpeciesDetail struct {
 	ScientificName    string     `json:"scientificName"`
 	Authority         string     `json:"authority"`
 	CommonName        string     `json:"commonName"`
+	Group             string     `json:"group"`
 	Regions           []string   `json:"regions"`
 	SizeMm            Range      `json:"sizeMm"`
 	DepthM            Range      `json:"depthM"`
@@ -142,7 +150,7 @@ func (s *Store) ListRegions(ctx context.Context) ([]Region, error) {
 const listSpecies = `
 with recursive page as (
 	select s.aphia_id, s.slug, s.dex_number, s.common_name,
-		s.size_min_mm, s.size_max_mm, s.depth_min_m, s.depth_max_m,
+		s.size_min_mm, s.size_max_mm, s.depth_min_m, s.depth_max_m, s.temp_min_c, s.temp_max_c,
 		t.scientific_name, t.authority, t.parent_aphia_id
 	from species s
 	join taxon t using (aphia_id)
@@ -159,13 +167,16 @@ with recursive page as (
 ), ranks as (
 	select species,
 		max(name) filter (where rank = 'Family') as family,
-		max(name) filter (where rank = 'Order') as "order"
+		max(name) filter (where rank = 'Order') as "order",
+		max(name) filter (where rank = 'Superorder') as superorder,
+		max(name) filter (where rank = 'Subterclass') as subterclass,
+		max(name) filter (where rank = 'Subclass') as subclass
 	from up group by species
 )
 select p.slug, p.dex_number, p.aphia_id, p.scientific_name, p.authority, p.common_name,
-	r.family, r."order",
+	r.family, r."order", r.superorder, r.subterclass, r.subclass,
 	array(select region_id from species_region sr where sr.aphia_id = p.aphia_id order by region_id),
-	p.size_min_mm, p.size_max_mm, p.depth_min_m::float8, p.depth_max_m::float8,
+	p.size_min_mm, p.size_max_mm, p.depth_min_m::float8, p.depth_max_m::float8, p.temp_min_c, p.temp_max_c,
 	i.url, i.credit, i.source_id, l.id, l.name, l.url
 from page p
 join ranks r on r.species = p.aphia_id
@@ -181,10 +192,18 @@ func (s *Store) ListSpecies(ctx context.Context, p ListParams) (SpeciesPage, err
 	items, err := pgx.CollectRows(rows, func(row pgx.CollectableRow) (SpeciesSummary, error) {
 		var sp SpeciesSummary
 		var img struct{ url, credit, source, licenceID, licenceName, licenceURL *string }
+		// The ranks above order, in the order of groupRanks.
+		var above [len(groupRanks) - 1]*string
 		err := row.Scan(&sp.Slug, &sp.DexNumber, &sp.AphiaID, &sp.ScientificName, &sp.Authority, &sp.CommonName,
-			&sp.Family, &sp.Order, &sp.Regions,
-			&sp.SizeMm.Min, &sp.SizeMm.Max, &sp.DepthM.Min, &sp.DepthM.Max,
+			&sp.Family, &sp.Order, &above[0], &above[1], &above[2], &sp.Regions,
+			&sp.SizeMm.Min, &sp.SizeMm.Max, &sp.DepthM.Min, &sp.DepthM.Max, &sp.WaterTempC.Min, &sp.WaterTempC.Max,
 			&img.url, &img.credit, &img.source, &img.licenceID, &img.licenceName, &img.licenceURL)
+		for _, name := range append([]*string{sp.Order}, above[:]...) {
+			if name != nil {
+				sp.Group = *name
+				break
+			}
+		}
 		if img.url != nil {
 			sp.Image = &Image{
 				URL: *img.url, Credit: *img.credit, Source: *img.source,
@@ -271,6 +290,12 @@ func (s *Store) GetSpecies(ctx context.Context, slug string) (SpeciesDetail, err
 	rows, _ := results.Query()
 	if d.Classification, err = pgx.CollectRows(rows, pgx.RowToStructByPos[TaxonRef]); err != nil {
 		return d, err
+	}
+	for _, rank := range groupRanks {
+		if i := slices.IndexFunc(d.Classification, func(t TaxonRef) bool { return t.Rank == rank }); i >= 0 {
+			d.Group = d.Classification[i].ScientificName
+			break
+		}
 	}
 	rows, _ = results.Query()
 	if d.Synonyms, err = pgx.CollectRows(rows, pgx.RowToStructByPos[Synonym]); err != nil {
