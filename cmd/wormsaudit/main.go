@@ -52,16 +52,29 @@ func run() error {
 		return err
 	}
 
+	// Names that have left the curated list leave the cache too.
+	listed := make(map[string]bool, len(species))
+	for _, s := range species {
+		listed[s.ScientificName] = true
+	}
+	pruned := 0
+	for name := range c.Matches {
+		if !listed[name] {
+			delete(c.Matches, name)
+			pruned++
+		}
+	}
+
 	var missing []string
 	for _, s := range species {
 		if _, ok := c.Matches[s.ScientificName]; !ok || *refresh {
 			missing = append(missing, s.ScientificName)
 		}
 	}
+	if *offline && pruned+len(missing) > 0 {
+		return fmt.Errorf("%s is out of date: %d names to fetch, %d to remove", *cachePath, len(missing), pruned)
+	}
 	if len(missing) > 0 {
-		if *offline {
-			return fmt.Errorf("%d names are not in %s, first: %q", len(missing), *cachePath, missing[0])
-		}
 		ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt)
 		defer stop()
 		fetched, err := client.MatchNames(ctx, missing)
@@ -72,10 +85,12 @@ func run() error {
 		for name, records := range fetched {
 			c.Matches[name] = worms.Entry{FetchedAt: today, Records: records}
 		}
+		fmt.Printf("fetched %d names from WoRMS\n", len(missing))
+	}
+	if pruned+len(missing) > 0 {
 		if err := c.Save(*cachePath); err != nil {
 			return err
 		}
-		fmt.Printf("fetched %d names from WoRMS\n", len(missing))
 	}
 
 	matches := make(map[string][]worms.Record, len(species))

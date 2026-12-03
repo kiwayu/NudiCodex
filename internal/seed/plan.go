@@ -54,7 +54,9 @@ type Taxon struct {
 	Rank            string
 	Status          string
 	AcceptedAphiaID int
-	FetchedOn       string
+	// ParentAphiaID is the next rank up, or nil when WoRMS gave no lineage.
+	ParentAphiaID *int
+	FetchedOn     string
 }
 
 // Species is a curated entry resolved to the AphiaID of its accepted name.
@@ -81,7 +83,10 @@ type Plan struct {
 // Build resolves each curated entry through the WoRMS cache. An entry whose
 // name is a synonym is attached to the accepted name, and both names become
 // taxon rows. Entries that cannot be keyed are reported, never guessed.
-func Build(curated []Curated, cache worms.Cache) Plan {
+//
+// Each accepted name is preceded by the ranks above it, taken from lineages,
+// so every taxon row is written after its parent.
+func Build(curated []Curated, cache worms.Cache, lineages worms.Lineages) Plan {
 	var plan Plan
 	taxa := map[int]bool{}
 	owner := map[int]string{}
@@ -114,14 +119,30 @@ func Build(curated []Curated, cache worms.Cache) Plan {
 		}
 		owner[rec.ValidAphiaID] = c.ID
 
+		var parent *int
+		if lineage := lineages.Lineages[rec.ValidAphiaID]; len(lineage.Steps) > 1 {
+			for _, step := range lineage.Steps[:len(lineage.Steps)-1] {
+				// The classification endpoint does not return authorities.
+				addTaxon(Taxon{
+					AphiaID: step.AphiaID, ScientificName: step.ScientificName, Rank: step.Rank,
+					Status: "accepted", AcceptedAphiaID: step.AphiaID, ParentAphiaID: parent,
+					FetchedOn: lineage.FetchedAt,
+				})
+				parent = &step.AphiaID
+			}
+		}
+
 		// The accepted name goes first so that a synonym's reference resolves.
-		if rec.ValidAphiaID == rec.AphiaID {
-			addTaxon(taxonOf(rec, entry.FetchedAt))
-		} else {
-			addTaxon(Taxon{
+		accepted := taxonOf(rec, entry.FetchedAt)
+		if rec.ValidAphiaID != rec.AphiaID {
+			accepted = Taxon{
 				AphiaID: rec.ValidAphiaID, ScientificName: rec.ValidName, Authority: rec.ValidAuthority,
 				Rank: rec.Rank, Status: "accepted", AcceptedAphiaID: rec.ValidAphiaID, FetchedOn: entry.FetchedAt,
-			})
+			}
+		}
+		accepted.ParentAphiaID = parent
+		addTaxon(accepted)
+		if rec.ValidAphiaID != rec.AphiaID {
 			addTaxon(taxonOf(rec, entry.FetchedAt))
 		}
 		plan.Species = append(plan.Species, Species{
