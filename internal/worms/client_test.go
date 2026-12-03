@@ -103,3 +103,35 @@ func TestMatchNamesNoContentMeansNoMatches(t *testing.T) {
 		t.Errorf("got %v, want the name present with no records", got)
 	}
 }
+
+func TestClassificationFlattensTheNestedLineageAndRetries(t *testing.T) {
+	var requests atomic.Int32
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if requests.Add(1) == 1 {
+			http.Error(w, "busy", http.StatusServiceUnavailable)
+			return
+		}
+		fmt.Fprint(w, `{"AphiaID":1762,"rank":"Order","scientificname":"Nudibranchia","child":
+			{"AphiaID":137782,"rank":"Genus","scientificname":"Chromodoris","child":
+			{"AphiaID":558229,"rank":"Species","scientificname":"Chromodoris annae","child":null}}}`)
+	}))
+	t.Cleanup(srv.Close)
+
+	got, err := testClient(srv.URL).Classification(context.Background(), 558229)
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := []Step{
+		{1762, "Order", "Nudibranchia"},
+		{137782, "Genus", "Chromodoris"},
+		{558229, "Species", "Chromodoris annae"},
+	}
+	if fmt.Sprint(got) != fmt.Sprint(want) {
+		t.Errorf("lineage = %v, want %v", got, want)
+	}
+
+	// A lineage for some other taxon is an error, not a silent mismatch.
+	if _, err := testClient(srv.URL).Classification(context.Background(), 1); err == nil {
+		t.Error("no error for a lineage that does not end at the requested taxon")
+	}
+}

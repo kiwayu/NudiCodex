@@ -57,7 +57,11 @@ func (c *Client) MatchNames(ctx context.Context, names []string) (map[string][]R
 	out := make(map[string][]Record, len(names))
 	for start := 0; start < len(names); start += maxNamesPerRequest {
 		batch := names[start:min(start+maxNamesPerRequest, len(names))]
-		matches, err := c.matchBatchWithRetry(ctx, batch)
+		var matches [][]Record
+		err := c.retry(ctx, func() (err error) {
+			matches, err = c.matchBatch(ctx, batch)
+			return err
+		})
 		if err != nil {
 			return nil, fmt.Errorf("match names %d-%d: %w", start, start+len(batch)-1, err)
 		}
@@ -68,20 +72,20 @@ func (c *Client) MatchNames(ctx context.Context, names []string) (map[string][]R
 	return out, nil
 }
 
-func (c *Client) matchBatchWithRetry(ctx context.Context, batch []string) ([][]Record, error) {
-	var err error
+// retry runs call until it succeeds, the attempts run out or ctx ends.
+func (c *Client) retry(ctx context.Context, call func() error) error {
 	backoff := c.Backoff
 	for attempt := 1; ; attempt++ {
-		var matches [][]Record
-		if matches, err = c.matchBatch(ctx, batch); err == nil {
-			return matches, nil
+		err := call()
+		if err == nil {
+			return nil
 		}
 		if attempt >= c.Attempts {
-			return nil, fmt.Errorf("after %d attempts: %w", attempt, err)
+			return fmt.Errorf("after %d attempts: %w", attempt, err)
 		}
 		select {
 		case <-ctx.Done():
-			return nil, ctx.Err()
+			return ctx.Err()
 		case <-time.After(backoff):
 		}
 		backoff *= 2
