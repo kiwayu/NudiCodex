@@ -24,11 +24,10 @@ species you've logged across the world's dive regions.
   (a giant, a tiny species, a deep-water one, a sacoglossan, a cold-water one).
 - **Favourites & bucket-list**: heart the species you love and star the ones you want to see,
   from the grid card or the detail page.
-- **Accounts & profile** *(optional)*: sign up to save your collection to the cloud and sync it
-  across devices. Your profile shows metrics and graphs: sightings over time, a breakdown by
+- **Profile**: metrics and graphs for your collection: sightings over time, a breakdown by
   order, per-region progress, and your favourites and bucket-list galleries.
-- **Offline-first**: ships with a curated 150-species dataset and needs no backend to run. Guests
-  keep their collection in the browser (localStorage); signing in merges it into the account.
+- **No sign-up**: ships with a curated 150-species dataset and keeps your collection in the
+  browser (localStorage). Accounts return with the API, see the roadmap.
 
 ## Project status
 
@@ -44,8 +43,8 @@ Regenerate the reconciliation report with `go run ./cmd/wormsaudit` (Go 1.27).
 
 ## Tech stack
 
-React 18 · TypeScript (strict) · Vite · React Router · TanStack Query · Zustand · Recharts ·
-Supabase (auth + Postgres, optional).
+React 18 · TypeScript (strict) · Vite · React Router · TanStack Query · Zustand · Recharts.
+Go for the data tooling.
 
 ## Quick start
 
@@ -63,37 +62,20 @@ Open http://localhost:3000.
 cd frontend
 npm run type-check
 npm run lint
+npm test
 npm run build
 ```
-
-## Accounts & cloud sync (optional)
-
-The app runs fully as a guest with no setup. To enable sign-up, cloud-saved profiles,
-favourites and bucket-list:
-
-1. Create a free project at [supabase.com](https://supabase.com).
-2. In the Supabase **SQL editor**, run [`supabase/migrations/0001_init.sql`](supabase/migrations/0001_init.sql).
-   It creates the `profiles`, `sightings`, `favourites` and `bucket_list` tables with
-   Row-Level Security so each user can only see their own data.
-3. Copy `frontend/.env.example` to `frontend/.env` and fill in your project URL and anon key
-   (Project Settings → API). The anon key is safe to ship. RLS enforces access.
-4. Restart `npm run dev`. A **Log in** link appears; guests' local collections merge into the
-   account on first sign-in.
 
 ## Project structure
 
 ```
 NudiCodex/
-├── frontend/              # The NudiCodex app (React + TypeScript)
-│   └── src/
-│       ├── data/          # species.ts dataset, regions, achievements, attribution
-│       ├── pages/         # DexGrid, SpeciesDetail, Progress, Auth, Profile, NotFound
-│       ├── components/    # Cards, filter bar, specimen readout, collection buttons…
-│       ├── store/         # collectionStore (seen/favourites/bucket), authStore
-│       ├── auth/          # Supabase session wiring + auth service
-│       ├── lib/           # supabase client
-│       └── hooks/         # TanStack Query hooks
-└── supabase/migrations/   # SQL schema + Row-Level Security for accounts
+├── frontend/src/      # the app: data, pages, components, store, hooks
+├── cmd/wormsaudit/    # reconciles the curated species with WoRMS
+├── internal/          # Go packages: WoRMS client, taxonomy audit
+├── data/              # exported species list and cached WoRMS answers
+├── scripts/           # export-species.mjs
+└── docs/              # audit, roadmap, decision records
 ```
 
 ## Data & credits
