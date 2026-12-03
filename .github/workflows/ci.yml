@@ -6,7 +6,27 @@ on:
   pull_request:
 
 jobs:
-  build:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Format
+        run: test -z "$(gofmt -l cmd internal)"
+      - run: go vet ./cmd/... ./internal/...
+      - run: go test -race ./cmd/... ./internal/...
+      - name: Generated files are current
+        run: |
+          node scripts/export-species.mjs
+          go run ./cmd/wormsaudit -offline
+          git diff --exit-code -- data docs/audit
+
+  frontend:
     runs-on: ubuntu-latest
     defaults:
       run:
