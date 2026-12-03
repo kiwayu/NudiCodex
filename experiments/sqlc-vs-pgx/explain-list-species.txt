@@ -1,0 +1,83 @@
+ANALYZE
+                                                                              QUERY PLAN                                                                               
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sort  (cost=755.19..755.31 rows=51 width=443) (actual time=2.669..2.679 rows=51.00 loops=1)
+   Sort Key: p.dex_number
+   Sort Method: quicksort  Memory: 44kB
+   Buffers: shared hit=218
+   CTE page
+     ->  Limit  (cost=0.29..25.53 rows=51 width=92) (actual time=0.032..0.163 rows=51.00 loops=1)
+           Buffers: shared hit=107
+           ->  Nested Loop  (cost=0.29..74.52 rows=150 width=92) (actual time=0.029..0.157 rows=51.00 loops=1)
+                 Buffers: shared hit=107
+                 ->  Index Scan using species_dex_number_key on species s  (cost=0.14..25.77 rows=150 width=64) (actual time=0.015..0.032 rows=51.00 loops=1)
+                       Index Cond: (dex_number > 0)
+                       Index Searches: 1
+                       Buffers: shared hit=5
+                 ->  Index Scan using taxon_aphia_id_accepted_aphia_id_key on taxon t  (cost=0.15..0.33 rows=1 width=32) (actual time=0.001..0.001 rows=1.00 loops=51)
+                       Index Cond: (aphia_id = s.aphia_id)
+                       Index Searches: 51
+                       Buffers: shared hit=102
+   CTE up
+     ->  Recursive Union  (cost=0.00..276.77 rows=5151 width=72) (actual time=0.002..0.334 rows=772.00 loops=1)
+           Storage: Memory  Maximum Storage: 38kB
+           Buffers: shared hit=4
+           ->  CTE Scan on page  (cost=0.00..1.02 rows=51 width=72) (actual time=0.001..0.009 rows=51.00 loops=1)
+                 Storage: Memory  Maximum Storage: 23kB
+           ->  Hash Join  (cost=10.86..22.42 rows=510 width=30) (actual time=0.007..0.015 rows=45.06 loops=16)
+                 Hash Cond: (up_1.parent = t_1.aphia_id)
+                 Buffers: shared hit=4
+                 ->  WorkTable Scan on up up_1  (cost=0.00..10.20 rows=510 width=8) (actual time=0.000..0.002 rows=48.25 loops=16)
+                 ->  Hash  (cost=7.05..7.05 rows=305 width=30) (actual time=0.091..0.091 rows=305.00 loops=1)
+                       Buckets: 1024  Batches: 1  Memory Usage: 28kB
+                       Buffers: shared hit=4
+                       ->  Seq Scan on taxon t_1  (cost=0.00..7.05 rows=305 width=30) (actual time=0.018..0.049 rows=305.00 loops=1)
+                             Buffers: shared hit=4
+   ->  Hash Left Join  (cost=176.16..451.45 rows=51 width=443) (actual time=1.083..2.622 rows=51.00 loops=1)
+         Hash Cond: (i.licence_id = l.id)
+         Buffers: shared hit=218
+         ->  Hash Right Join  (cost=174.96..181.91 rows=51 width=366) (actual time=0.936..1.007 rows=51.00 loops=1)
+               Hash Cond: (i.aphia_id = p.aphia_id)
+               Buffers: shared hit=115
+               ->  Seq Scan on image i  (cost=0.00..5.88 rows=150 width=134) (actual time=0.021..0.046 rows=150.00 loops=1)
+                     Filter: ("position" = 0)
+                     Buffers: shared hit=4
+               ->  Hash  (cost=174.32..174.32 rows=51 width=236) (actual time=0.907..0.908 rows=51.00 loops=1)
+                     Buckets: 1024  Batches: 1  Memory Usage: 17kB
+                     Buffers: shared hit=111
+                     ->  Hash Join  (cost=169.06..174.32 rows=51 width=236) (actual time=0.843..0.881 rows=51.00 loops=1)
+                           Hash Cond: (up.species = p.aphia_id)
+                           Buffers: shared hit=111
+                           ->  HashAggregate  (cost=167.41..169.41 rows=200 width=68) (actual time=0.607..0.624 rows=51.00 loops=1)
+                                 Group Key: up.species
+                                 Batches: 1  Memory Usage: 32kB
+                                 Buffers: shared hit=4
+                                 ->  CTE Scan on up  (cost=0.00..103.02 rows=5151 width=68) (actual time=0.005..0.476 rows=772.00 loops=1)
+                                       Storage: Memory  Maximum Storage: 57kB
+                                       Buffers: shared hit=4
+                           ->  Hash  (cost=1.02..1.02 rows=51 width=172) (actual time=0.229..0.230 rows=51.00 loops=1)
+                                 Buckets: 1024  Batches: 1  Memory Usage: 15kB
+                                 Buffers: shared hit=107
+                                 ->  CTE Scan on page p  (cost=0.00..1.02 rows=51 width=172) (actual time=0.036..0.205 rows=51.00 loops=1)
+                                       Storage: Memory  Maximum Storage: 23kB
+                                       Buffers: shared hit=107
+         ->  Hash  (cost=1.09..1.09 rows=9 width=68) (actual time=0.018..0.019 rows=9.00 loops=1)
+               Buckets: 1024  Batches: 1  Memory Usage: 9kB
+               Buffers: shared hit=1
+               ->  Seq Scan on licence l  (cost=0.00..1.09 rows=9 width=68) (actual time=0.012..0.013 rows=9.00 loops=1)
+                     Buffers: shared hit=1
+         SubPlan 3
+           ->  Sort  (cost=5.25..5.25 rows=2 width=13) (actual time=0.027..0.027 rows=1.73 loops=51)
+                 Sort Key: sr.region_id
+                 Sort Method: quicksort  Memory: 25kB
+                 Buffers: shared hit=102
+                 ->  Seq Scan on species_region sr  (cost=0.00..5.24 rows=2 width=13) (actual time=0.007..0.023 rows=1.73 loops=51)
+                       Filter: (aphia_id = p.aphia_id)
+                       Rows Removed by Filter: 257
+                       Buffers: shared hit=102
+ Planning:
+   Buffers: shared hit=234
+ Planning Time: 3.223 ms
+ Execution Time: 2.981 ms
+(78 rows)
+
