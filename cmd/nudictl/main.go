@@ -9,10 +9,8 @@ package main
 
 import (
 	"context"
-	"encoding/json"
 	"errors"
 	"fmt"
-	"io/fs"
 	"os"
 	"time"
 
@@ -51,35 +49,12 @@ func run(ctx context.Context, args []string) error {
 	}
 }
 
-const lineagesPath = "data/worms/classification.json"
-
-// loadPlan builds the seed plan from the data files in the repository.
-func loadPlan() ([]seed.Region, seed.Plan, worms.Lineages, error) {
-	var curated []seed.Curated
-	if err := readJSON("data/legacy/species.json", &curated); err != nil {
-		return nil, seed.Plan{}, worms.Lineages{}, err
-	}
-	var regions []seed.Region
-	if err := readJSON("data/legacy/regions.json", &regions); err != nil {
-		return nil, seed.Plan{}, worms.Lineages{}, err
-	}
-	cache, err := worms.LoadCache("data/worms/matches.json")
-	if err != nil {
-		return nil, seed.Plan{}, worms.Lineages{}, err
-	}
-	lineages, err := worms.LoadLineages(lineagesPath)
-	if err != nil && !errors.Is(err, fs.ErrNotExist) {
-		return nil, seed.Plan{}, worms.Lineages{}, err
-	}
-	return regions, seed.Build(curated, cache, lineages), lineages, nil
-}
-
 // runLineages brings the classification cache in line with the seed plan:
 // it fetches the species the cache lacks and drops the ones no longer seeded.
 // What was fetched is saved even when a later request fails, so a rerun
 // resumes instead of starting over.
 func runLineages(ctx context.Context) error {
-	_, plan, lineages, err := loadPlan()
+	_, plan, lineages, err := seed.Load(".")
 	if err != nil {
 		return err
 	}
@@ -106,7 +81,7 @@ func runLineages(ctx context.Context) error {
 			fetched++
 		}
 	}
-	if err := lineages.Save(lineagesPath); err != nil {
+	if err := lineages.Save(seed.LineagesFile); err != nil {
 		return err
 	}
 	fmt.Printf("fetched %d lineages, %d of %d species cached\n", fetched, len(lineages.Lineages), len(plan.Species))
@@ -114,7 +89,7 @@ func runLineages(ctx context.Context) error {
 }
 
 func runSeed(ctx context.Context, url string) error {
-	regions, plan, _, err := loadPlan()
+	regions, plan, _, err := seed.Load(".")
 	if err != nil {
 		return err
 	}
@@ -130,17 +105,6 @@ func runSeed(ctx context.Context, url string) error {
 	fmt.Printf("seeded %d species and %d taxa\n", len(plan.Species), len(plan.Taxa))
 	for _, s := range plan.Skipped {
 		fmt.Printf("skipped %s (%s): %s\n", s.Slug, s.ScientificName, s.Reason)
-	}
-	return nil
-}
-
-func readJSON(path string, v any) error {
-	data, err := os.ReadFile(path)
-	if err != nil {
-		return err
-	}
-	if err := json.Unmarshal(data, v); err != nil {
-		return fmt.Errorf("%s: %w", path, err)
 	}
 	return nil
 }

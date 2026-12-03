@@ -2,56 +2,20 @@ package seed_test
 
 import (
 	"context"
-	"encoding/json"
 	"fmt"
-	"net/url"
-	"os"
 	"strings"
 	"testing"
-	"time"
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/kiwayu/nudicodex/internal/db"
+	"github.com/kiwayu/nudicodex/internal/dbtest"
 	"github.com/kiwayu/nudicodex/internal/seed"
-	"github.com/kiwayu/nudicodex/internal/worms"
 )
 
-// freshDatabase creates an empty, migrated database on the server named by
-// NUDICODEX_TEST_DATABASE_URL and drops it when the test ends.
 func freshDatabase(t *testing.T) *pgx.Conn {
 	t.Helper()
-	base := os.Getenv("NUDICODEX_TEST_DATABASE_URL")
-	if base == "" {
-		if os.Getenv("CI") != "" {
-			t.Fatal("NUDICODEX_TEST_DATABASE_URL must be set in CI")
-		}
-		t.Skip("set NUDICODEX_TEST_DATABASE_URL to run database tests")
-	}
 	ctx := context.Background()
-
-	admin, err := pgx.Connect(ctx, base)
-	if err != nil {
-		t.Fatal(err)
-	}
-	name := fmt.Sprintf("nudicodex_test_%d", time.Now().UnixNano())
-	if _, err := admin.Exec(ctx, "create database "+name); err != nil {
-		t.Fatal(err)
-	}
-	t.Cleanup(func() {
-		_, _ = admin.Exec(ctx, "drop database "+name+" with (force)")
-		admin.Close(ctx)
-	})
-
-	u, err := url.Parse(base)
-	if err != nil {
-		t.Fatal(err)
-	}
-	u.Path = "/" + name
-	if err := db.Migrate(ctx, u.String()); err != nil {
-		t.Fatal(err)
-	}
-	conn, err := pgx.Connect(ctx, u.String())
+	conn, err := pgx.Connect(ctx, dbtest.Fresh(t))
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -59,33 +23,14 @@ func freshDatabase(t *testing.T) *pgx.Conn {
 	return conn
 }
 
-func load(t *testing.T, path string, v any) {
-	t.Helper()
-	data, err := os.ReadFile(path)
-	if err != nil {
-		t.Fatal(err)
-	}
-	if err := json.Unmarshal(data, v); err != nil {
-		t.Fatal(err)
-	}
-}
-
 // committedPlan builds the plan from the data files in the repository.
 func committedPlan(t *testing.T) ([]seed.Region, seed.Plan) {
 	t.Helper()
-	var curated []seed.Curated
-	load(t, "../../data/legacy/species.json", &curated)
-	var regions []seed.Region
-	load(t, "../../data/legacy/regions.json", &regions)
-	cache, err := worms.LoadCache("../../data/worms/matches.json")
+	regions, plan, _, err := seed.Load("../..")
 	if err != nil {
 		t.Fatal(err)
 	}
-	lineages, err := worms.LoadLineages("../../data/worms/classification.json")
-	if err != nil {
-		t.Fatal(err)
-	}
-	return regions, seed.Build(curated, cache, lineages)
+	return regions, plan
 }
 
 var seededTables = []string{"region", "taxon", "species", "species_region", "image"}
