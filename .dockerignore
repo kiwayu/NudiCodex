@@ -1,0 +1,7 @@
+# The image is built from the Go sources and the data files only.
+*
+!go.mod
+!go.sum
+!cmd
+!internal
+!data
