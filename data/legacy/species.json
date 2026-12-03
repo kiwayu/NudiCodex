@@ -1,0 +1,6111 @@
+[
+  {
+    "id": "chromodoris-annae",
+    "dexNumber": 1,
+    "commonName": "Anna's Chromodoris",
+    "scientificName": "Chromodoris annae",
+    "authority": "Bergh, 1877",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Chromodoris"
+    },
+    "description": "A vivid blue dorid with a fine black net and a warm orange border. One of the most photographed reef nudibranchs across the tropical west Pacific.",
+    "idCharacteristics": [
+      "Azure-blue body broken by irregular black lines",
+      "Bright orange marginal band around the mantle and foot",
+      "Orange-tipped rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and walls, often in the open on sponges.",
+    "diet": "Sponges (chiefly Chromodorididae prey sponges of genus Dysidea).",
+    "distribution": "Western Pacific, from Malaysia and Indonesia to the Solomon Islands.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It sequesters distasteful compounds from its sponge food to make itself unpalatable to fish.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Chromodoris_annae.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "hypselodoris-bullockii",
+    "dexNumber": 2,
+    "commonName": "Bullock's Hypselodoris",
+    "scientificName": "Hypselodoris bullockii",
+    "authority": "(Collingwood, 1881)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Hypselodoris"
+    },
+    "description": "A pastel pink-to-purple dorid with a thin white margin. Colour varies widely across its range from near-white to deep rose.",
+    "idCharacteristics": [
+      "Pink to lilac body with a pale mantle edge",
+      "Orange-banded rhinophores",
+      "A tuft of pale gills tipped with orange"
+    ],
+    "habitat": "Sheltered reefs and rubble slopes.",
+    "diet": "Sponges.",
+    "distribution": "Widespread in the tropical western Pacific and eastern Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its gills flare and retract rhythmically, pumping seawater to breathe.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hypselodoris_bullockii.JPG",
+    "imageCredit": "Chika Watanabe",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "nembrotha-kubaryana",
+    "dexNumber": 3,
+    "commonName": "Variable Neon Slug",
+    "scientificName": "Nembrotha kubaryana",
+    "authority": "Bergh, 1877",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Nembrotha"
+    },
+    "description": "A large, muscular slug in near-black green with electric orange ridges and lips. Bold and often seen grazing in the open by day.",
+    "idCharacteristics": [
+      "Dark green-black body with orange or red ridges",
+      "Bright orange mouth and foot margin",
+      "Green-based rhinophores"
+    ],
+    "habitat": "Reef flats and slopes rich in colonial ascidians.",
+    "diet": "Colonial tunicates (sea squirts).",
+    "distribution": "Tropical western Pacific, centred on the Coral Triangle.",
+    "regions": [
+      "coral-triangle",
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 80,
+      "maxMm": 120
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It can reuse the stinging toxins of its prey, secreting them in its skin mucus for defence.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Nembrotha_kubaryana.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "phyllidia-varicosa",
+    "dexNumber": 4,
+    "commonName": "Scrambled Egg Nudibranch",
+    "scientificName": "Phyllidia varicosa",
+    "authority": "Lamarck, 1801",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Phyllidiidae",
+      "genus": "Phyllidia"
+    },
+    "description": "A firm, warty dorid patterned in blue-grey ridges tipped with yellow. Breathes through side gills rather than a dorsal plume.",
+    "idCharacteristics": [
+      "Hard, tubercled body with blue-grey longitudinal ridges",
+      "Yellow-tipped tubercles",
+      "No visible dorsal gill — gills lie beneath the mantle edge"
+    ],
+    "habitat": "Reef and rubble, often exposed on hard substrate.",
+    "diet": "Sponges.",
+    "distribution": "Widespread across the Indo-Pacific and Red Sea.",
+    "regions": [
+      "indo-pacific",
+      "red-sea"
+    ],
+    "size": {
+      "minMm": 60,
+      "maxMm": 115
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "It exudes a toxic mucus that can kill fish and other slugs kept with it in a confined space.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Phyllidia.jpg",
+    "imageCredit": "Jens Petersen",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "flabellinopsis-iodinea",
+    "dexNumber": 5,
+    "commonName": "Spanish Shawl",
+    "scientificName": "Flabellinopsis iodinea",
+    "authority": "(J. G. Cooper, 1863)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Flabellinidae",
+      "genus": "Flabellinopsis"
+    },
+    "description": "An unmistakable purple aeolid with brilliant orange cerata and crimson rhinophores. A temperate-water jewel of the eastern Pacific.",
+    "idCharacteristics": [
+      "Deep purple body",
+      "Bright orange cerata covering the back",
+      "Scarlet rhinophores"
+    ],
+    "habitat": "Rocky reefs and kelp forests.",
+    "diet": "Hydroids, especially Eudendrium.",
+    "distribution": "Eastern Pacific, from British Columbia to the Galápagos.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 70
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 10,
+      "maxC": 21
+    },
+    "funFact": "When disturbed it can swim by flexing its body in dramatic side-to-side loops.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Spanish_shawl.JPG",
+    "imageCredit": "Magnus Kjaergaard",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "hypselodoris-apolegma",
+    "dexNumber": 6,
+    "commonName": "Purple-edged Hypselodoris",
+    "scientificName": "Hypselodoris apolegma",
+    "authority": "(Yonow, 2001)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Hypselodoris"
+    },
+    "description": "A rich magenta dorid whose colour fades into a stippled white margin, as if dipped in frost. Rhinophores and gills are golden.",
+    "idCharacteristics": [
+      "Deep pink-purple body",
+      "Diffuse, speckled white mantle edge",
+      "Yellow-orange rhinophores and gills"
+    ],
+    "habitat": "Coral reefs and adjacent rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Long confused with Hypselodoris bullockii until described as its own species in 2001.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hypselodoris_apolegma_at_Bima_bay.JPG",
+    "imageCredit": "Alexander Vasenin",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "chromodoris-willani",
+    "dexNumber": 7,
+    "commonName": "Willan's Chromodoris",
+    "scientificName": "Chromodoris willani",
+    "authority": "Rudman, 1982",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Chromodoris"
+    },
+    "description": "A pale blue dorid ringed by black lines, distinguished by rows of opaque white flecks on its rhinophores and gills.",
+    "idCharacteristics": [
+      "Translucent blue-grey body with black lines",
+      "White pearly speckling on gills and rhinophores",
+      "No orange margin (unlike C. annae)"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Western Pacific, especially the Philippines and Indonesia.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The white flecks are a reliable way to separate it from its near-identical blue relatives.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Babosa_de_mar_%28Chromodoris_willani%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_34.jpg",
+    "imageCredit": "Diego Delso",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "nembrotha-cristata",
+    "dexNumber": 8,
+    "commonName": "Crested Nembrotha",
+    "scientificName": "Nembrotha cristata",
+    "authority": "Bergh, 1877",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Nembrotha"
+    },
+    "description": "A black-bodied slug streaked with vivid green ridges, gills and rhinophores. Elegant and high-contrast against the reef.",
+    "idCharacteristics": [
+      "Black body with green longitudinal ridges",
+      "Green gills and rhinophores",
+      "No orange (unlike N. kubaryana)"
+    ],
+    "habitat": "Reef slopes with abundant ascidians.",
+    "diet": "Colonial tunicates.",
+    "distribution": "Tropical western Pacific and eastern Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 80
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Often found in pairs or small groups feeding on the same tunicate colony.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Nembrotha_cristata_2.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "elysia-crispata",
+    "dexNumber": 9,
+    "commonName": "Lettuce Sea Slug",
+    "scientificName": "Elysia crispata",
+    "authority": "Mörch, 1863",
+    "taxonomy": {
+      "order": "Sacoglossa",
+      "family": "Plakobranchidae",
+      "genus": "Elysia"
+    },
+    "description": "A frilly sacoglossan whose ruffled folds look like curled lettuce. Colours range from green to blue, purple and gold.",
+    "idCharacteristics": [
+      "Densely ruffled, leaf-like body folds (parapodia)",
+      "Highly variable green, blue and gold colouring",
+      "No dorsal gill plume"
+    ],
+    "habitat": "Shallow Caribbean reefs and rubble.",
+    "diet": "Algae — it pierces cells and swallows the sap.",
+    "distribution": "Caribbean Sea and tropical western Atlantic.",
+    "regions": [
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 80
+    },
+    "depth": {
+      "minM": 0.5,
+      "maxM": 12
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "It keeps stolen chloroplasts alive in its tissues and photosynthesises like a plant — \"kleptoplasty\".",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lettuce_Sea_Slug_11-03-2006.jpg",
+    "imageCredit": "Laszlo Ilyes",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "goniobranchus-kuniei",
+    "dexNumber": 10,
+    "commonName": "Kune's Chromodoris",
+    "scientificName": "Goniobranchus kuniei",
+    "authority": "(Pruvot-Fol, 1930)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A pale violet dorid patterned with purple ringed spots and a frilly, wavy purple margin fringed in white.",
+    "idCharacteristics": [
+      "Lilac body with purple-ringed spots",
+      "Undulating, ruffled mantle skirt",
+      "Purple and white banded margin"
+    ],
+    "habitat": "Clear-water coral reefs.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 8,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It ripples the edge of its mantle as it crawls, giving it a dancing silhouette.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Kuni%27s_chromodoris%2C_fan_38_west%2C_wakatobi%2C_2018_%2845763962462%29_%28cropped%29.jpg",
+    "imageCredit": "Rickard Zerpe",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "hexabranchus-sanguineus",
+    "dexNumber": 11,
+    "commonName": "Spanish Dancer",
+    "scientificName": "Hexabranchus sanguineus",
+    "authority": "(Rüppell & Leuckart, 1830)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Hexabranchidae",
+      "genus": "Hexabranchus"
+    },
+    "description": "One of the largest nudibranchs, a broad blood-red animal that swims by rippling its mantle like a flamenco dress.",
+    "idCharacteristics": [
+      "Very large, deep red to orange body",
+      "Broad mantle that unfurls when swimming",
+      "Six separate gill tufts"
+    ],
+    "habitat": "Reefs and lagoons, active at night.",
+    "diet": "Sponges.",
+    "distribution": "Throughout the Indo-Pacific and Red Sea.",
+    "regions": [
+      "indo-pacific",
+      "red-sea"
+    ],
+    "size": {
+      "minMm": 200,
+      "maxMm": 520
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 50
+    },
+    "waterTemp": {
+      "minC": 22,
+      "maxC": 29
+    },
+    "funFact": "Emperor shrimp often hitch a ride on its back, feeding on scraps as it grazes.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Spanish_dancer_Dahab.jpg",
+    "imageCredit": "Alexander Vasenin",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "jorunna-parva",
+    "dexNumber": 12,
+    "commonName": "Sea Bunny",
+    "scientificName": "Jorunna parva",
+    "authority": "(Baba, 1938)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Discodorididae",
+      "genus": "Jorunna"
+    },
+    "description": "A tiny, fluffy dorid that went viral for looking like a rabbit — its \"ears\" are rhinophores and its \"fur\" is clusters of tiny spicules.",
+    "idCharacteristics": [
+      "Small, rounded white-to-yellow body",
+      "Dense black-tipped tufts (caryophyllidia) giving a furry look",
+      "Two upright rhinophores resembling ears"
+    ],
+    "habitat": "Shallow reefs and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Western Pacific, especially Japan and the Philippines.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 15,
+      "maxMm": 25
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 20
+    },
+    "waterTemp": {
+      "minC": 20,
+      "maxC": 27
+    },
+    "funFact": "The \"fur\" is actually rings of hard spicule-bearing knobs that sense the surrounding water.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Jorunna_parva%2C_Osezaki.jpg",
+    "imageCredit": "Izuzuki Diver",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "cadlina-luteomarginata",
+    "dexNumber": 13,
+    "commonName": "Yellow-edged Cadlina",
+    "scientificName": "Cadlina luteomarginata",
+    "authority": "MacFarland, 1966",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Cadlinidae",
+      "genus": "Cadlina"
+    },
+    "description": "A translucent white dorid rimmed and dotted with yellow. A common, cold-water species of the North American west coast.",
+    "idCharacteristics": [
+      "Pale, translucent white body",
+      "Bright yellow marginal band and low tubercles",
+      "White gills and rhinophores"
+    ],
+    "habitat": "Rocky subtidal reefs.",
+    "diet": "Sponges.",
+    "distribution": "Eastern Pacific, from Alaska to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 18
+    },
+    "funFact": "It stores defensive chemicals from many different sponges, mixing its own chemical arsenal.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Cadlina_luteomarginata.jpg",
+    "imageCredit": "Jerry Kirkhart",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "dirona-albolineata",
+    "dexNumber": 14,
+    "commonName": "Alabaster Nudibranch",
+    "scientificName": "Dirona albolineata",
+    "authority": "Cockerell & Eliot, 1905",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Dironidae",
+      "genus": "Dirona"
+    },
+    "description": "A ghostly, translucent slug whose pointed cerata are each outlined in a crisp white line, like frosted glass.",
+    "idCharacteristics": [
+      "Translucent white, pink or lilac body",
+      "Flattened, pointed cerata each edged in opaque white",
+      "Overall crystalline appearance"
+    ],
+    "habitat": "Rocky reefs and eelgrass.",
+    "diet": "Bryozoans, small snails and other invertebrates.",
+    "distribution": "Eastern Pacific, from Alaska to southern California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 17
+    },
+    "funFact": "Unusually for a nudibranch, it can crush shelled snails with a hardened crushing gizzard.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Dirona_albolineata.jpg",
+    "imageCredit": "Jerry Kirkhart",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "hermissenda-crassicornis",
+    "dexNumber": 15,
+    "commonName": "Opalescent Nudibranch",
+    "scientificName": "Hermissenda crassicornis",
+    "authority": "(Eschscholtz, 1831)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Facelinidae",
+      "genus": "Hermissenda"
+    },
+    "description": "A dazzling aeolid with electric-blue lines, an orange back stripe and cerata tipped in blue and gold. Feisty and often cannibalistic.",
+    "idCharacteristics": [
+      "Translucent body with bright blue lines",
+      "Orange median stripe on the back",
+      "Cerata with orange-brown cores and blue-white tips"
+    ],
+    "habitat": "Docks, eelgrass, mudflats and reefs.",
+    "diet": "Hydroids, anemones, small colonial animals and even its own kind.",
+    "distribution": "Eastern Pacific, from Alaska to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 80
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 18
+    },
+    "funFact": "A classic lab animal for neuroscience — its simple nervous system helped map how memories form.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Nudibranchia_%283486753501%29.jpg",
+    "imageCredit": "Ed Bierman",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "chromodoris-magnifica",
+    "dexNumber": 16,
+    "commonName": "Magnificent Chromodoris",
+    "scientificName": "Chromodoris magnifica",
+    "authority": "Quoy & Gaimard, 1832",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Chromodoris"
+    },
+    "description": "A striking dorid banded in white, black and orange along its length, with a bright orange skirt. A confident, showy reef species.",
+    "idCharacteristics": [
+      "White body with bold black longitudinal lines",
+      "Orange marginal band",
+      "Orange-tipped rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Part of a \"mimicry ring\" of similar-looking chromodorids that share warning colours.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Chromagn_2-1.jpg",
+    "imageCredit": "Richard Ling",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "berghia-stephanieae",
+    "dexNumber": 17,
+    "commonName": "Berghia Nudibranch",
+    "scientificName": "Berghia stephanieae",
+    "authority": "(Valdés, 2005)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Aeolidiidae",
+      "genus": "Berghia"
+    },
+    "description": "A small, hardy aeolid famous in the aquarium trade for eating pest anemones. Pale with fine cerata that shimmer under light.",
+    "idCharacteristics": [
+      "Small translucent-white to grey body",
+      "Slender cerata in neat rows",
+      "Long, fine oral tentacles"
+    ],
+    "habitat": "Shallow tropical reef and aquaria.",
+    "diet": "Aiptasia glass anemones — exclusively.",
+    "distribution": "Western Atlantic; widely captive-bred worldwide.",
+    "regions": [
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 15,
+      "maxMm": 30
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 10
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 28
+    },
+    "funFact": "Reef keepers buy them as a living, self-replicating cure for Aiptasia outbreaks.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Berghia_stephanieae_18.png",
+    "imageCredit": "Haeckelfan16",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "aeolidia-papillosa",
+    "dexNumber": 18,
+    "commonName": "Shag-rug Nudibranch",
+    "scientificName": "Aeolidia papillosa",
+    "authority": "(Linnaeus, 1761)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Aeolidiidae",
+      "genus": "Aeolidia"
+    },
+    "description": "A large, plush aeolid whose densely packed cerata give it a shaggy, carpet-like back in muted grey, brown and pink.",
+    "idCharacteristics": [
+      "Broad body covered in dense, flattened cerata",
+      "A bare mid-line stripe running down the back",
+      "Muted grey-brown to pinkish colouring"
+    ],
+    "habitat": "Rocky shores, tide pools and pilings.",
+    "diet": "Sea anemones.",
+    "distribution": "North Atlantic and North Pacific temperate coasts.",
+    "regions": [
+      "atlantic",
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 120
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 6,
+      "maxC": 16
+    },
+    "funFact": "It coats itself in mucus that stops its anemone prey from firing their stinging cells.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Aeolidia_papillosa_2.jpg",
+    "imageCredit": "Rickard Zerpe",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "chromodoris-lochi",
+    "dexNumber": 19,
+    "commonName": "Loch's Chromodoris",
+    "scientificName": "Chromodoris lochi",
+    "authority": "Rudman, 1982",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Chromodoris"
+    },
+    "description": "A soft blue-grey dorid with a thin black margin and a single dark line down the back. Quietly elegant compared with its flashier cousins.",
+    "idCharacteristics": [
+      "Pale blue-grey body",
+      "Fine black median line and mantle border",
+      "Pale orange-brown rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and walls.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Frequently mistaken for C. willani, but lacks that species’ white speckling.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Chromodoris_lochi_%28AA1%29.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "goniobranchus-geometricus",
+    "dexNumber": 20,
+    "commonName": "Geometric Chromodoris",
+    "scientificName": "Goniobranchus geometricus",
+    "authority": "(Risbec, 1928)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A pale green-white dorid stippled with grey-blue spots and a green-and-white beaded margin. Small but intricately patterned.",
+    "idCharacteristics": [
+      "Whitish body with blue-grey speckled patches",
+      "Green-tipped tubercles along the margin",
+      "Green-banded rhinophores"
+    ],
+    "habitat": "Shallow reef flats and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Indo-Pacific.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 20
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "The beaded margin is packed with defensive glands that deter would-be predators.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Chromodoris_geometrica_1.jpg",
+    "imageCredit": "Sylke Rohrlach",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "thecacera-pacifica",
+    "dexNumber": 21,
+    "commonName": "Pikachu Nudibranch",
+    "scientificName": "Thecacera pacifica",
+    "authority": "(Bergh, 1883)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Thecacera"
+    },
+    "description": "A cartoonishly cute yellow slug with black spots and blue-tipped appendages — beloved by divers who nicknamed it after Pikachu.",
+    "idCharacteristics": [
+      "Bright yellow body with scattered black spots",
+      "Two black-and-blue tipped rhinophore sheaths",
+      "A pair of upright posterior appendages"
+    ],
+    "habitat": "Sandy and rubble slopes near reefs.",
+    "diet": "Bryozoans.",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 25,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its Pokémon-like looks make it one of the most requested critters on muck dives.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Thecacera_pacifica_%28Polyceridae_Nudibranch%29.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "costasiella-kuroshimae",
+    "dexNumber": 22,
+    "commonName": "Leaf Sheep",
+    "scientificName": "Costasiella kuroshimae",
+    "authority": "Ichikawa, 1993",
+    "taxonomy": {
+      "order": "Sacoglossa",
+      "family": "Costasiellidae",
+      "genus": "Costasiella"
+    },
+    "description": "A minuscule sacoglossan that looks like a tiny cartoon sheep, its back covered in leaf-shaped, chloroplast-filled cerata.",
+    "idCharacteristics": [
+      "Very small body under a centimetre long",
+      "Rows of green, leaf-shaped cerata tipped white and pink",
+      "Black-and-white eyespots between the rhinophores"
+    ],
+    "habitat": "Films of Avrainvillea algae on shallow substrate.",
+    "diet": "Algae sap.",
+    "distribution": "Western Pacific, especially Japan, the Philippines and Indonesia.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 5,
+      "maxMm": 10
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 15
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "Like the lettuce slug, it farms stolen chloroplasts and can photosynthesise — a solar-powered animal.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Costasiella_sp_%2819797152176%29.jpg",
+    "imageCredit": "Rickard Zerpe",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "elysia-chlorotica",
+    "dexNumber": 23,
+    "commonName": "Eastern Emerald Elysia",
+    "scientificName": "Elysia chlorotica",
+    "authority": "Gould, 1870",
+    "taxonomy": {
+      "order": "Sacoglossa",
+      "family": "Plakobranchidae",
+      "genus": "Elysia"
+    },
+    "description": "A leaf-green sacoglossan of salt marshes that is, functionally, part plant — it runs on solar power for months at a time.",
+    "idCharacteristics": [
+      "Flat, leaf-like emerald-green body",
+      "Fine red and white flecks",
+      "Wing-like parapodia held over the back"
+    ],
+    "habitat": "Shallow salt marshes and tidal pools.",
+    "diet": "The alga Vaucheria litorea.",
+    "distribution": "Atlantic coast of North America.",
+    "regions": [
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 1
+    },
+    "waterTemp": {
+      "minC": 5,
+      "maxC": 24
+    },
+    "funFact": "It can survive months without eating by living off chloroplasts stolen from its algal food.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Elysia-chlorotica-body.jpg",
+    "imageCredit": "Patrick Krug",
+    "imageLicense": "CC BY 3.0"
+  },
+  {
+    "id": "phyllodesmium-longicirrum",
+    "dexNumber": 24,
+    "commonName": "Solar-powered Phyllodesmium",
+    "scientificName": "Phyllodesmium longicirrum",
+    "authority": "(Bergh, 1905)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Facelinidae",
+      "genus": "Phyllodesmium"
+    },
+    "description": "The largest aeolid nudibranch, draped in broad, sail-like cerata packed with symbiotic algae. Looks more like soft coral than an animal.",
+    "idCharacteristics": [
+      "Very large body with wide, flattened cerata",
+      "Translucent gold-brown colouring",
+      "Cerata resemble the soft coral it feeds on"
+    ],
+    "habitat": "Reefs with abundant soft coral.",
+    "diet": "Soft corals (Sarcophyton).",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 80,
+      "maxMm": 140
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 25
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It hosts living algae from its coral prey and basks to let them photosynthesise inside its body.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Phyllodesmium_longicirrum.jpg",
+    "imageCredit": "Rickard Zerpe",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "nembrotha-lineolata",
+    "dexNumber": 25,
+    "commonName": "Lined Nembrotha",
+    "scientificName": "Nembrotha lineolata",
+    "authority": "Bergh, 1905",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Nembrotha"
+    },
+    "description": "A cream-bodied slug ruled with fine dark green-brown lines and orange accents on its gills and rhinophores.",
+    "idCharacteristics": [
+      "Pale body with dense fine dark lines",
+      "Orange-red gills and rhinophores",
+      "Orange foot margin"
+    ],
+    "habitat": "Reef slopes rich in tunicates.",
+    "diet": "Colonial tunicates.",
+    "distribution": "Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 70
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Colour and line density vary enough that it is often confused with other Nembrotha species.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Nembrotha_lineolata_B.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "chromodoris-quadricolor",
+    "dexNumber": 26,
+    "commonName": "Pyjama Nudibranch",
+    "scientificName": "Chromodoris quadricolor",
+    "authority": "(Rüppell & Leuckart, 1831)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Chromodoris"
+    },
+    "description": "A crisply striped Red Sea dorid in black and white with an orange border — as neat as a set of pyjamas.",
+    "idCharacteristics": [
+      "White body with bold black stripes",
+      "Orange marginal band",
+      "Orange gills and rhinophores"
+    ],
+    "habitat": "Coral reefs, often on its red sponge prey.",
+    "diet": "Sponges (Latrunculia).",
+    "distribution": "Red Sea and western Indian Ocean.",
+    "regions": [
+      "red-sea",
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 50
+    },
+    "waterTemp": {
+      "minC": 22,
+      "maxC": 28
+    },
+    "funFact": "It is often found sitting directly on the bright red sponge it eats.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/PikiWiki_Israel_37509_Nudibranch_on_sponge.jpg",
+    "imageCredit": "Yatzek (PikiWiki Israel)",
+    "imageLicense": "CC BY 2.5"
+  },
+  {
+    "id": "felimare-picta",
+    "dexNumber": 27,
+    "commonName": "Painted Felimare",
+    "scientificName": "Felimare picta",
+    "authority": "(Schultz in Philippi, 1836)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Felimare"
+    },
+    "description": "A large blue dorid marbled with yellow lines and spots — the Mediterranean’s most spectacular nudibranch.",
+    "idCharacteristics": [
+      "Deep blue body with a network of yellow lines",
+      "Yellow-flecked mantle margin",
+      "Large size for a Mediterranean slug"
+    ],
+    "habitat": "Rocky reefs and caves.",
+    "diet": "Sponges.",
+    "distribution": "Mediterranean Sea and adjacent eastern Atlantic.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 100,
+      "maxMm": 200
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 50
+    },
+    "waterTemp": {
+      "minC": 13,
+      "maxC": 24
+    },
+    "funFact": "The largest chromodorid in the Mediterranean, occasionally reaching the length of a hand.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Hypselodoris_picta_on_SS_Rosslyn%2C_300412.JPG",
+    "imageCredit": "Yehud",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "polycera-quadrilineata",
+    "dexNumber": 28,
+    "commonName": "Fourline Polycera",
+    "scientificName": "Polycera quadrilineata",
+    "authority": "(O. F. Müller, 1776)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Polycera"
+    },
+    "description": "A small translucent-white slug marked with yellow-orange lines, spots and finger-like head and tail projections.",
+    "idCharacteristics": [
+      "White body with variable yellow-orange markings",
+      "Finger-like projections around the head (oral veil)",
+      "Yellow-tipped rhinophores and gills"
+    ],
+    "habitat": "Rocky reefs and kelp holdfasts.",
+    "diet": "Bryozoans (Membranipora).",
+    "distribution": "North-eastern Atlantic and Mediterranean.",
+    "regions": [
+      "atlantic",
+      "mediterranean"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 45
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 8,
+      "maxC": 18
+    },
+    "funFact": "Numbers boom in spring when its favourite encrusting bryozoan carpets the kelp.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Polycera_quadrilineata_%28M%C3%BCeller_O.F.%2C_1776%29.jpg",
+    "imageCredit": "Alexander Semenov",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "chromodoris-elisabethina",
+    "dexNumber": 29,
+    "commonName": "Elisabeth’s Chromodoris",
+    "scientificName": "Chromodoris elisabethina",
+    "authority": "Bergh, 1877",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Chromodoris"
+    },
+    "description": "A blue dorid with clean black stripes and a bright orange margin, similar to C. magnifica but with a broader blue centre.",
+    "idCharacteristics": [
+      "Blue body with straight black longitudinal lines",
+      "Orange marginal band",
+      "Orange-tipped rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "A core member of the blue-and-orange chromodorid mimicry ring that shares a warning pattern.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Chromodoris_elisabethina.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "goniobranchus-reticulatus",
+    "dexNumber": 30,
+    "commonName": "Reticulated Goniobranchus",
+    "scientificName": "Goniobranchus reticulatus",
+    "authority": "(Quoy & Gaimard, 1832)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A rosy-pink dorid overlaid with a fine red reticulated net and a white margin. It can furl its mantle edge while crawling.",
+    "idCharacteristics": [
+      "Pink to red body with a fine reticulated pattern",
+      "White mantle margin",
+      "Red-based rhinophores and gills"
+    ],
+    "habitat": "Coral reefs.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It rolls up the edges of its mantle when it moves, then spreads them flat again at rest.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Babosa_de_mar_%28Goniobranchus_reticulatus%29%2C_Anilao%2C_Filipinas%2C_2023-08-25%2C_DD_240.jpg",
+    "imageCredit": "Diego Delso",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "glaucus-atlanticus",
+    "dexNumber": 31,
+    "commonName": "Blue Dragon",
+    "scientificName": "Glaucus atlanticus",
+    "authority": "Forster, 1777",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Glaucidae",
+      "genus": "Glaucus"
+    },
+    "description": "A tiny pelagic aeolid that floats upside down at the ocean surface, its silver belly and blue back camouflaging it from above and below. Feeds on the Portuguese man o’ war.",
+    "idCharacteristics": [
+      "Silver-and-blue body with finger-like cerata clusters",
+      "Floats upside down on the surface film",
+      "Only 3–4 cm long"
+    ],
+    "habitat": "Open-ocean surface (neuston) in warm and temperate seas.",
+    "diet": "Siphonophores, including the Portuguese man o’ war.",
+    "distribution": "Circumglobal in tropical and temperate surface waters.",
+    "regions": [
+      "atlantic",
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 1
+    },
+    "waterTemp": {
+      "minC": 15,
+      "maxC": 27
+    },
+    "funFact": "It stores the stinging cells of the man o’ war it eats, concentrating them to deliver a sting more painful than its prey’s.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Glaucus_atlanticus_1_cropped.jpg",
+    "imageCredit": "Sylke Rohrlach",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "goniobranchus-leopardus",
+    "dexNumber": 32,
+    "commonName": "Leopard Goniobranchus",
+    "scientificName": "Goniobranchus leopardus",
+    "authority": "(Rudman, 1987)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A white dorid scattered with purple-ringed spots like a leopard’s rosettes, edged with a pale yellow margin.",
+    "idCharacteristics": [
+      "White body with purple-ringed leopard spots",
+      "Pale yellow mantle margin",
+      "Orange-brown rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific and eastern Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The size and spacing of its spots vary so much that no two individuals look quite alike.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chromodoris_leopardus2.jpg",
+    "imageCredit": "Jim Anderson",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "ceratosoma-trilobatum",
+    "dexNumber": 33,
+    "commonName": "Three-lobed Ceratosoma",
+    "scientificName": "Ceratosoma trilobatum",
+    "authority": "(J. E. Gray, 1827)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Ceratosoma"
+    },
+    "description": "A large orange-brown dorid with a purple-lined margin and a curved dorsal horn that leans over its gills.",
+    "idCharacteristics": [
+      "Orange to reddish body with a purple margin",
+      "A backward-curving dorsal horn behind the gills",
+      "Lobed, sculpted mantle"
+    ],
+    "habitat": "Coral reefs and rubble slopes.",
+    "diet": "Sponges.",
+    "distribution": "Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 60,
+      "maxMm": 150
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The dorsal horn is loaded with defensive chemicals, steering attacks toward a part the slug can afford to lose.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Ceratosoma_trilobatum.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "ceratosoma-tenue",
+    "dexNumber": 34,
+    "commonName": "Slender Ceratosoma",
+    "scientificName": "Ceratosoma tenue",
+    "authority": "Abraham, 1876",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Ceratosoma"
+    },
+    "description": "A sculpted orange dorid with tall side lobes and a dorsal horn, its whole margin traced in vivid purple.",
+    "idCharacteristics": [
+      "Orange body with raised lateral lobes",
+      "Purple-blue margin along the lobes and horn",
+      "Prominent dorsal horn behind the gills"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 60,
+      "maxMm": 120
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Emperor shrimp sometimes ride on its lobes, snacking on scraps as it grazes.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ceratosoma_tenue.jpg",
+    "imageCredit": "Rickard Zerpe",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "hypselodoris-tryoni",
+    "dexNumber": 35,
+    "commonName": "Tryon's Risbecia",
+    "scientificName": "Hypselodoris tryoni",
+    "authority": "(Garrett, 1873)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Hypselodoris"
+    },
+    "description": "A pale grey-lavender dorid dotted with dark purple spots and edged in cream. Often seen following another of its kind nose-to-tail.",
+    "idCharacteristics": [
+      "Grey to lavender body with scattered dark purple spots",
+      "Cream to pale yellow margin",
+      "Purple-based rhinophores and gills"
+    ],
+    "habitat": "Sandy reef margins and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 60,
+      "maxMm": 90
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It \"tailgates\", trailing another individual by touching its tail with its rhinophores.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Risbecia_tryoni.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "phyllidiella-pustulosa",
+    "dexNumber": 36,
+    "commonName": "Pustulose Phyllidiella",
+    "scientificName": "Phyllidiella pustulosa",
+    "authority": "(Cuvier, 1804)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Phyllidiidae",
+      "genus": "Phyllidiella"
+    },
+    "description": "A firm black slug studded with clusters of pink pustules. One of the most common reef nudibranchs of the Indo-Pacific.",
+    "idCharacteristics": [
+      "Black body with clustered pink to grey pustules",
+      "Hard, leathery texture",
+      "Gills hidden beneath the mantle edge"
+    ],
+    "habitat": "Reefs and rubble, often in the open by day.",
+    "diet": "Sponges.",
+    "distribution": "Widespread across the Indo-Pacific and Red Sea.",
+    "regions": [
+      "indo-pacific",
+      "red-sea"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "It advertises its toxicity so boldly that several harmless species mimic its colours.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/B150304.jpg",
+    "imageCredit": "Philippe Bourjon",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "phyllidia-ocellata",
+    "dexNumber": 37,
+    "commonName": "Ocellate Phyllidia",
+    "scientificName": "Phyllidia ocellata",
+    "authority": "Cuvier, 1804",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Phyllidiidae",
+      "genus": "Phyllidia"
+    },
+    "description": "A warty yellow-orange slug ringed with black eyespots, as if painted with dark haloes on a golden ground.",
+    "idCharacteristics": [
+      "Yellow to orange body with black rings (ocelli)",
+      "Rounded tubercles across the back",
+      "No dorsal gill plume"
+    ],
+    "habitat": "Coral reef and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "red-sea"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "Colour and ring pattern vary widely, so field guides show many \"forms\" of this one species.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Babosa_de_mar_%28Phyllidia_ocellata%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-05-31%2C_DD_18.jpg",
+    "imageCredit": "Diego Delso",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "doriprismatica-atromarginata",
+    "dexNumber": 38,
+    "commonName": "Black-margined Nudibranch",
+    "scientificName": "Doriprismatica atromarginata",
+    "authority": "(Cuvier, 1804)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Doriprismatica"
+    },
+    "description": "A cream to pale-brown dorid with a crisp, wavy black margin and black-tipped gills that it furls as it crawls.",
+    "idCharacteristics": [
+      "Cream to tan body with a black, undulating margin",
+      "Black-edged gill plume and rhinophores",
+      "Ruffled mantle skirt"
+    ],
+    "habitat": "Coral reefs and sponge-rich slopes.",
+    "diet": "Sponges.",
+    "distribution": "Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It waves the frilly black edge of its mantle up and down as it moves across the reef.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Doriprismatica_atromarginata.JPG",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "bornella-anguilla",
+    "dexNumber": 39,
+    "commonName": "Eel Bornella",
+    "scientificName": "Bornella anguilla",
+    "authority": "Johnson, 1984",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Bornellidae",
+      "genus": "Bornella"
+    },
+    "description": "A slender orange-striped slug with branched appendages that swims with eel-like undulations when it needs to escape.",
+    "idCharacteristics": [
+      "Elongate body with orange and white striping",
+      "Branched, antler-like cerata along the sides",
+      "Swims by flexing side to side"
+    ],
+    "habitat": "Reef and rubble, often active at night.",
+    "diet": "Hydroids.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 80
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its species name, anguilla, means \"eel\" — a nod to the way it swims off the bottom.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bornella_anguilla.JPG",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "notodoris-minor",
+    "dexNumber": 40,
+    "commonName": "Banana Nudibranch",
+    "scientificName": "Notodoris minor",
+    "authority": "Eliot, 1904",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Aegiridae",
+      "genus": "Notodoris"
+    },
+    "description": "A long, bright yellow slug traced with fine black lines, coloured to vanish against the yellow sponge it eats.",
+    "idCharacteristics": [
+      "Elongate, ridged yellow body",
+      "Thin black lines along the ridges",
+      "Blends in with its yellow sponge prey"
+    ],
+    "habitat": "Coral reef caves and overhangs.",
+    "diet": "Yellow calcareous sponges (Leucetta).",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 60,
+      "maxMm": 100
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It is so well matched to its sponge that divers often spot the sponge first and the slug second.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Notodoris_minor_cropped.jpg",
+    "imageCredit": "Rickard Zerpe",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "triopha-catalinae",
+    "dexNumber": 41,
+    "commonName": "Clown Nudibranch",
+    "scientificName": "Triopha catalinae",
+    "authority": "(J. G. Cooper, 1863)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Triopha"
+    },
+    "description": "A translucent white slug decorated with bright orange-red knobs on its head appendages, gills and body papillae.",
+    "idCharacteristics": [
+      "White to grey translucent body",
+      "Orange-red tips on papillae and oral appendages",
+      "Branched, orange-tipped gill plume"
+    ],
+    "habitat": "Rocky reefs and kelp forests.",
+    "diet": "Bryozoans.",
+    "distribution": "Eastern Pacific, from Alaska to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 150
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 18
+    },
+    "funFact": "The orange trim comes from pigments in the bryozoans it grazes on.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Triopha_catalinae%2C_Monterey.jpg",
+    "imageCredit": "Ed Bierman",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "peltodoris-nobilis",
+    "dexNumber": 42,
+    "commonName": "Noble Sea Lemon",
+    "scientificName": "Peltodoris nobilis",
+    "authority": "(MacFarland, 1905)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Discodorididae",
+      "genus": "Peltodoris"
+    },
+    "description": "A big lemon-yellow dorid mottled with dark blotches, named for the fruity scent it gives off when handled.",
+    "idCharacteristics": [
+      "Yellow to orange body with irregular brown blotches",
+      "Firm, tubercled mantle",
+      "Pale yellow gill plume"
+    ],
+    "habitat": "Rocky subtidal reefs.",
+    "diet": "Sponges.",
+    "distribution": "Eastern Pacific, from British Columbia to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 60,
+      "maxMm": 200
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 17
+    },
+    "funFact": "Handled divers report a distinct fruity, sulphurous smell — hence the \"sea lemon\" name.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Diaulula_nobilis.JPG",
+    "imageCredit": "Jerry Kirkhart",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "okenia-rosacea",
+    "dexNumber": 43,
+    "commonName": "Hopkins' Rose",
+    "scientificName": "Okenia rosacea",
+    "authority": "(MacFarland, 1905)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Goniodorididae",
+      "genus": "Okenia"
+    },
+    "description": "An electric-pink slug crowned with dense finger-like papillae, unmistakable against the dark rock of a tide pool.",
+    "idCharacteristics": [
+      "Vivid rose-pink all over",
+      "Ring of long, slender papillae covering the back",
+      "Small, rarely over 3 cm"
+    ],
+    "habitat": "Rocky intertidal and shallow subtidal.",
+    "diet": "A single bryozoan, Integripelta bilabiata.",
+    "distribution": "Eastern Pacific, from Oregon to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 30
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 10
+    },
+    "waterTemp": {
+      "minC": 10,
+      "maxC": 19
+    },
+    "funFact": "Its pink comes straight from its bryozoan food; numbers surge northward in warm-water years.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Okenia_rosacea_%28Hopkinsia_rosacea%29_Hopkins_Rose_%287541139858%29.jpg",
+    "imageCredit": "Robin Agarwal",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "phidiana-hiltoni",
+    "dexNumber": 44,
+    "commonName": "Hilton's Aeolid",
+    "scientificName": "Phidiana hiltoni",
+    "authority": "(O’Donoghue, 1927)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Facelinidae",
+      "genus": "Phidiana"
+    },
+    "description": "A pugnacious aeolid with orange-tipped cerata and bright orange lines on its face. Known for biting rivals on the reef.",
+    "idCharacteristics": [
+      "Grey-brown body with orange-tipped cerata",
+      "Orange lines on the head and rhinophores",
+      "A white line down the back"
+    ],
+    "habitat": "Rocky reefs and dock pilings.",
+    "diet": "Hydroids and other nudibranchs.",
+    "distribution": "Eastern Pacific, from central California to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 55
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 10,
+      "maxC": 18
+    },
+    "funFact": "One of the few aggressive nudibranchs — it lunges at and bites neighbours that crowd it.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Phidiana_hiltoni.jpg",
+    "imageCredit": "Robin Agarwal",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "cratena-peregrina",
+    "dexNumber": 45,
+    "commonName": "Wandering Cratena",
+    "scientificName": "Cratena peregrina",
+    "authority": "(Gmelin, 1791)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Facelinidae",
+      "genus": "Cratena"
+    },
+    "description": "A slim white aeolid marked by two orange spots on its head and rows of brown, orange-based cerata. A Mediterranean favourite.",
+    "idCharacteristics": [
+      "Translucent white body with two orange head spots",
+      "Cerata with brown cores and pale tips",
+      "Long, orange-flecked oral tentacles"
+    ],
+    "habitat": "Rocky reefs with hydroid growth.",
+    "diet": "Hydroids, especially Eudendrium.",
+    "distribution": "Mediterranean Sea and adjacent eastern Atlantic.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 50
+    },
+    "waterTemp": {
+      "minC": 13,
+      "maxC": 25
+    },
+    "funFact": "It gains toxins from its Eudendrium prey and even the hydroid’s own stinging cells for defence.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Cratena_peregrina_%28Gmelin%2C_1791%29_1.jpg",
+    "imageCredit": "Roberto Pillon",
+    "imageLicense": "CC BY 3.0"
+  },
+  {
+    "id": "felimare-villafranca",
+    "dexNumber": 46,
+    "commonName": "Villafranca Felimare",
+    "scientificName": "Felimare villafranca",
+    "authority": "(Risso, 1818)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Felimare"
+    },
+    "description": "A deep blue dorid speckled with bright yellow dots and a yellow margin, a smaller cousin of the painted Felimare.",
+    "idCharacteristics": [
+      "Dark blue body with scattered yellow spots",
+      "Yellow marginal line",
+      "Blue-and-yellow rhinophores and gills"
+    ],
+    "habitat": "Rocky reefs and caves.",
+    "diet": "Sponges.",
+    "distribution": "Mediterranean Sea and adjacent eastern Atlantic.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 13,
+      "maxC": 24
+    },
+    "funFact": "Its blue-and-yellow warning colours are shared by several Mediterranean Felimare species.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Hypselodoris_villafranca.JPG",
+    "imageCredit": "Parent Géry",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "flabellina-affinis",
+    "dexNumber": 47,
+    "commonName": "Purple Flabellina",
+    "scientificName": "Flabellina affinis",
+    "authority": "(Gmelin, 1791)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Flabellinidae",
+      "genus": "Flabellina"
+    },
+    "description": "A translucent pink-purple aeolid with clustered cerata, one of the most common and photogenic slugs of Mediterranean reefs.",
+    "idCharacteristics": [
+      "Pink to purple translucent body",
+      "Cerata grouped in distinct clusters",
+      "Long, purple-tinged oral tentacles"
+    ],
+    "habitat": "Rocky reefs with hydroid growth.",
+    "diet": "Hydroids, especially Eudendrium.",
+    "distribution": "Mediterranean Sea and adjacent eastern Atlantic.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 13,
+      "maxC": 24
+    },
+    "funFact": "It often lays its pink spiral egg ribbons on the very hydroid colonies it grazes.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/B10_9443-1.jpg",
+    "imageCredit": "Philippe Bourjon",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "janolus-cristatus",
+    "dexNumber": 48,
+    "commonName": "Crystal Tips",
+    "scientificName": "Janolus cristatus",
+    "authority": "(Delle Chiaje, 1841)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Proctonotidae",
+      "genus": "Janolus"
+    },
+    "description": "A shimmering slug whose translucent cerata glow with iridescent blue-and-gold tips, with a distinctive crest between the rhinophores.",
+    "idCharacteristics": [
+      "Translucent body packed with fine cerata",
+      "Iridescent blue and orange ceratal tips",
+      "A raised crest (caruncle) between the rhinophores"
+    ],
+    "habitat": "Rocky reefs and harbour walls.",
+    "diet": "Bryozoans.",
+    "distribution": "North-eastern Atlantic and Mediterranean.",
+    "regions": [
+      "atlantic",
+      "mediterranean"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 75
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 10,
+      "maxC": 20
+    },
+    "funFact": "The crest between its rhinophores is thought to be a sense organ unique to its family.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Antiopella_Cristata.jpg",
+    "imageCredit": "Bernard Picton",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "nembrotha-chamberlaini",
+    "dexNumber": 49,
+    "commonName": "Chamberlain's Nembrotha",
+    "scientificName": "Nembrotha chamberlaini",
+    "authority": "Gosliner & Behrens, 1997",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Nembrotha"
+    },
+    "description": "A dark blue-green slug studded with tubercles ringed in vivid red-orange, with matching red gills. One of the showiest Coral Triangle species.",
+    "idCharacteristics": [
+      "Dark green-black body with red-orange ringed tubercles",
+      "Red gills and rhinophore tips",
+      "Orange foot margin"
+    ],
+    "habitat": "Reef slopes rich in colonial tunicates.",
+    "diet": "Colonial tunicates.",
+    "distribution": "Tropical western Pacific, centred on the Coral Triangle.",
+    "regions": [
+      "coral-triangle",
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 80
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The red-ringed spots advertise toxins it recycles from the ascidians it eats.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Nembrotha_chamberlaini_%28AA1%29.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "chromodoris-strigata",
+    "dexNumber": 50,
+    "commonName": "Striped Chromodoris",
+    "scientificName": "Chromodoris strigata",
+    "authority": "Rudman, 1982",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Chromodoris"
+    },
+    "description": "A grey-white dorid ruled with unbroken black lines and bordered by a bright yellow-orange band.",
+    "idCharacteristics": [
+      "Pale grey body with fine continuous black stripes",
+      "Yellow to orange marginal band",
+      "Orange-tipped rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its black lines run in an unbroken pattern from the head right to the tail.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Chromodoris_strigata.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "goniobranchus-coi",
+    "dexNumber": 51,
+    "commonName": "Co's Goniobranchus",
+    "scientificName": "Goniobranchus coi",
+    "authority": "(Risbec, 1956)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A cream dorid with broad pink-purple margins in nested bands, its wide mantle skirt rippling as it moves.",
+    "idCharacteristics": [
+      "Cream centre framed by pink-purple bands",
+      "Very broad, ruffled mantle margin",
+      "Purple-based rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and walls.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It flaps the wide edges of its mantle like a skirt, possibly to aid breathing or swimming.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Chromodoris_coi.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "goniobranchus-splendidus",
+    "dexNumber": 52,
+    "commonName": "Splendid Goniobranchus",
+    "scientificName": "Goniobranchus splendidus",
+    "authority": "(Angas, 1864)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A white dorid scattered with blood-red spots and edged in a bright yellow band. An icon of temperate and subtropical eastern Australia.",
+    "idCharacteristics": [
+      "White body with round red spots",
+      "Solid yellow marginal band",
+      "Red-flecked rhinophores and gills"
+    ],
+    "habitat": "Rocky and coral reefs.",
+    "diet": "Sponges.",
+    "distribution": "Subtropical and tropical western Pacific, especially Australia.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 18,
+      "maxC": 27
+    },
+    "funFact": "It concentrates a sponge toxin and can release it into the water when strongly disturbed.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Chromodoris_splendida.jpg",
+    "imageCredit": "Sylke Rohrlach",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "goniobranchus-fidelis",
+    "dexNumber": 53,
+    "commonName": "Faithful Goniobranchus",
+    "scientificName": "Goniobranchus fidelis",
+    "authority": "(Kelaart, 1858)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A dorid with a white centre ringed by orange-red and a fine purple margin, like a target painted on the reef.",
+    "idCharacteristics": [
+      "White centre with a concentric orange-red band",
+      "Thin purple marginal line",
+      "Orange rhinophores and gills"
+    ],
+    "habitat": "Coral reefs and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Indo-Pacific, from the Red Sea to the western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "red-sea"
+    ],
+    "size": {
+      "minMm": 25,
+      "maxMm": 45
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "Its concentric colour rings make it one of the easier chromodorids to name on sight.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Chromodoris_fidelis.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "hypselodoris-maculosa",
+    "dexNumber": 54,
+    "commonName": "Spotted Hypselodoris",
+    "scientificName": "Hypselodoris maculosa",
+    "authority": "(Pease, 1871)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Hypselodoris"
+    },
+    "description": "A small pinkish-cream dorid dusted with purple spots and fine lines, its colour shifting from lilac to brown across its range.",
+    "idCharacteristics": [
+      "Small body, pale pink to lilac",
+      "Scattered purple spots and broken lines",
+      "Orange-banded rhinophores"
+    ],
+    "habitat": "Coral reef slopes and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 15,
+      "maxMm": 30
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Colour varies so much between reefs that early naturalists described it several times over.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Hypselodoris_maculosa.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "hypselodoris-infucata",
+    "dexNumber": 55,
+    "commonName": "Painted Hypselodoris",
+    "scientificName": "Hypselodoris infucata",
+    "authority": "(Rüppell & Leuckart, 1830)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Hypselodoris"
+    },
+    "description": "A bluish-white dorid peppered with yellow and orange spots, with vivid blue-edged rhinophores and gills.",
+    "idCharacteristics": [
+      "Blue-white body with yellow-orange speckling",
+      "Blue-lined mantle edge",
+      "Orange rhinophores and gills"
+    ],
+    "habitat": "Reef flats, seagrass and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Indo-Pacific, from the Red Sea and East Africa to the western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "red-sea"
+    ],
+    "size": {
+      "minMm": 25,
+      "maxMm": 45
+    },
+    "depth": {
+      "minM": 2,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "It has spread through the eastern Mediterranean after migrating up through the Suez Canal.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/20170121-B177382-Hypselodoris_infucata.jpg",
+    "imageCredit": "Philippe Bourjon",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "miamira-magnifica",
+    "dexNumber": 56,
+    "commonName": "Magnificent Miamira",
+    "scientificName": "Miamira magnifica",
+    "authority": "Eliot, 1910",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Miamira"
+    },
+    "description": "A sculpted green dorid ridged with orange and pink, so lumpy and leaf-like it can pass for a scrap of algae-covered rubble.",
+    "idCharacteristics": [
+      "Green body with raised orange-pink ridges",
+      "Knobbly, sculpted mantle",
+      "Feather-like gills set in a pocket"
+    ],
+    "habitat": "Coral reef and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 70
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its lumpy green shape is camouflage, letting it hide in plain sight on the reef floor.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ceratosoma_magnificum.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "miamira-sinuata",
+    "dexNumber": 57,
+    "commonName": "Sinuous Miamira",
+    "scientificName": "Miamira sinuata",
+    "authority": "(Alder & Hancock, 1864)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Miamira"
+    },
+    "description": "An ornate dorid whose green body is folded into wavy orange-edged ridges, an elaborate reef gem.",
+    "idCharacteristics": [
+      "Green body with sinuous, orange-edged ridges",
+      "Highly folded, sculpted mantle",
+      "Gills tucked into a dorsal pocket"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The wavy ridges break up its outline against the textured reef, a form of disruptive camouflage.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ceratosoma_sinuatum.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "tambja-morosa",
+    "dexNumber": 58,
+    "commonName": "Gloomy Tambja",
+    "scientificName": "Tambja morosa",
+    "authority": "(Bergh, 1877)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Tambja"
+    },
+    "description": "A slug that looks near-black in shade but flashes deep blue-green under light, with black-edged gills and rhinophores.",
+    "idCharacteristics": [
+      "Dark blue-green to almost black body",
+      "Black-edged blue-green gills and rhinophores",
+      "Smooth, firm body"
+    ],
+    "habitat": "Reef slopes with bryozoan growth.",
+    "diet": "Bryozoans.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 70
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "What reads as black in the shade lights up an iridescent blue-green in a diver’s torch beam.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Tambja_morosa_1.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "gymnodoris-ceylonica",
+    "dexNumber": 59,
+    "commonName": "Orange-spotted Gymnodoris",
+    "scientificName": "Gymnodoris ceylonica",
+    "authority": "(Kelaart, 1858)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Gymnodorididae",
+      "genus": "Gymnodoris"
+    },
+    "description": "A translucent pink-white slug speckled with orange, and a voracious hunter that swallows other sea slugs whole.",
+    "idCharacteristics": [
+      "Translucent white to pink body with orange spots",
+      "Orange-flecked gills set well back on the body",
+      "Broad, mobile mouth"
+    ],
+    "habitat": "Sandy and seagrass flats near reefs.",
+    "diet": "Other sea slugs, including sea hares.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 70
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 25
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "It is a specialist predator of other sea slugs, sometimes tackling prey larger than itself.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Gymnodoris_ceylonica.jpg",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "chelidonura-varians",
+    "dexNumber": 60,
+    "commonName": "Blue Velvet Headshield Slug",
+    "scientificName": "Chelidonura varians",
+    "authority": "Eliot, 1903",
+    "taxonomy": {
+      "order": "Cephalaspidea",
+      "family": "Aglajidae",
+      "genus": "Chelidonura"
+    },
+    "description": "A glossy black headshield slug traced with electric-blue lines and a forked tail — a sea slug that is not a nudibranch.",
+    "idCharacteristics": [
+      "Velvety black body with bright blue lines",
+      "Two unequal tail lobes (forked tail)",
+      "A flattened head shield for burrowing"
+    ],
+    "habitat": "Sandy reef flats and rubble.",
+    "diet": "Flatworms.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 25
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It tracks flatworm prey by following their slime trails across the sand.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Chelidonura_varians.JPG",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "micromelo-undatus",
+    "dexNumber": 61,
+    "commonName": "Wavy Bubble Snail",
+    "scientificName": "Micromelo undatus",
+    "authority": "(Bruguière, 1792)",
+    "taxonomy": {
+      "order": "Cephalaspidea",
+      "family": "Aplustridae",
+      "genus": "Micromelo"
+    },
+    "description": "A jewel-like sea slug with a fragile bubble shell, its body pink-edged and painted with fine brown wavy lines.",
+    "idCharacteristics": [
+      "Thin, partly external bubble shell",
+      "White body with fine brown wavy lines",
+      "Pink to red mantle edge"
+    ],
+    "habitat": "Sandy and rubble flats near reefs.",
+    "diet": "Cirratulid bristle worms.",
+    "distribution": "Circumtropical; common across the Indo-Pacific.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 12,
+      "maxMm": 25
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 20
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "Its delicate bubble shell is a living reminder that sea slugs evolved from shelled snails.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Micromelo_undatus_R%C3%A9union_2.JPG",
+    "imageCredit": "Philippe Bourjon",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "cyerce-nigricans",
+    "dexNumber": 62,
+    "commonName": "Black-margined Cyerce",
+    "scientificName": "Cyerce nigricans",
+    "authority": "(Pease, 1866)",
+    "taxonomy": {
+      "order": "Sacoglossa",
+      "family": "Caliphyllidae",
+      "genus": "Cyerce"
+    },
+    "description": "A sacoglossan cloaked in leaf-shaped flaps patterned in black, gold and white, which it can shed to escape a predator.",
+    "idCharacteristics": [
+      "Body covered in broad, leaf-like cerata",
+      "Black-and-gold reticulated pattern on each flap",
+      "Flaps wobble as it crawls"
+    ],
+    "habitat": "Shallow reef flats with green algae.",
+    "diet": "Green algae (Chlorodesmis).",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 25,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 20
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It can drop its leaf-like flaps to distract an attacker, then slowly regrow them.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Cyerce_nigricans.png",
+    "imageCredit": "Bernard DUPONT",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "goniobranchus-hintuanensis",
+    "dexNumber": 63,
+    "commonName": "Hintuan Goniobranchus",
+    "scientificName": "Goniobranchus hintuanensis",
+    "authority": "(Gosliner & Behrens, 1998)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A translucent pink dorid with a whitish, opaque-spotted margin that ripples gently as it crawls over the reef.",
+    "idCharacteristics": [
+      "Translucent pink to purple body",
+      "White-spotted, undulating margin",
+      "Pink-based rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and walls.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific, especially the Philippines.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 8,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its see-through pink mantle can reveal the coloured internal organs beneath.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Babosa_de_mar_%28Goniobranchus_hintuanensis%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_109.jpg",
+    "imageCredit": "Diego Delso",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "hypselodoris-bennetti",
+    "dexNumber": 64,
+    "commonName": "Bennett's Hypselodoris",
+    "scientificName": "Hypselodoris bennetti",
+    "authority": "(Angas, 1864)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Hypselodoris"
+    },
+    "description": "A deep blue dorid crowned with bright orange-yellow gills and rhinophores and a fine gold marginal line — a favourite of eastern Australian divers.",
+    "idCharacteristics": [
+      "Rich blue body",
+      "Vivid orange-yellow gills and rhinophores",
+      "Thin gold marginal line"
+    ],
+    "habitat": "Rocky and coral reefs.",
+    "diet": "Sponges.",
+    "distribution": "Subtropical western Pacific, especially eastern Australia.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 17,
+      "maxC": 26
+    },
+    "funFact": "A common sight on Sydney’s rocky reefs, where divers treat it as a local mascot.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Hypselodoris_bennetti.jpg",
+    "imageCredit": "Sascha Schulz",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "pteraeolidia-semperi",
+    "dexNumber": 65,
+    "commonName": "Blue Dragon",
+    "scientificName": "Pteraeolidia semperi",
+    "authority": "(Bergh, 1870)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Facelinidae",
+      "genus": "Pteraeolidia"
+    },
+    "description": "A long, slender aeolid with rows of brown-banded cerata and a blue-grey sheen. It farms symbiotic algae in its body and can survive largely on sunlight.",
+    "idCharacteristics": [
+      "Long, tapering body up to 15 cm",
+      "Dense rows of brown-banded cerata",
+      "Bluish-purple tint on the head and tentacles"
+    ],
+    "habitat": "Coral reefs and rubble in sunlit shallows.",
+    "diet": "Hydroids.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 80,
+      "maxMm": 150
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "It cultures algae (zooxanthellae) from its hydroid food inside its cerata and basks to let them photosynthesise, much like a coral.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Pteraeolidia_ianthina.jpg",
+    "imageCredit": "Richard Ling",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "coryphellina-rubrolineata",
+    "dexNumber": 66,
+    "commonName": "Red-lined Flabellina",
+    "scientificName": "Coryphellina rubrolineata",
+    "authority": "O'Donoghue, 1929",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Samlidae",
+      "genus": "Coryphellina"
+    },
+    "description": "A translucent magenta aeolid streaked with bright red lines, its clustered cerata tipped in white and purple.",
+    "idCharacteristics": [
+      "Purple-pink translucent body with fine red lines",
+      "Cerata grouped in clusters",
+      "White-and-purple ceratal tips"
+    ],
+    "habitat": "Reef and rubble with hydroid growth.",
+    "diet": "Hydroids.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 25,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The number and shade of its red lines vary enough that it was long treated as several species.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Flabellina_rubrolineata_1.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "caloria-indica",
+    "dexNumber": 67,
+    "commonName": "Indian Caloria",
+    "scientificName": "Caloria indica",
+    "authority": "(Bergh, 1896)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Facelinidae",
+      "genus": "Caloria"
+    },
+    "description": "A slim aeolid whose translucent cerata are ringed with orange and topped by vivid blue-white tips, arranged in neat rows.",
+    "idCharacteristics": [
+      "Translucent body with orange-banded cerata",
+      "Bright blue-white ceratal tips",
+      "A red-orange line along the foot"
+    ],
+    "habitat": "Reef flats and rubble with hydroids.",
+    "diet": "Hydroids.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 25,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 25
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The glowing ceratal tips store stinging cells salvaged from the hydroids it eats.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Phidiana_indica.jpg",
+    "imageCredit": "James P. McVey, NOAA Sea Grant",
+    "imageLicense": "Public domain"
+  },
+  {
+    "id": "dendrodoris-nigra",
+    "dexNumber": 68,
+    "commonName": "Black Dendrodoris",
+    "scientificName": "Dendrodoris nigra",
+    "authority": "(Stimpson, 1855)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Dendrodorididae",
+      "genus": "Dendrodoris"
+    },
+    "description": "A soft, smooth-bodied dorid, usually velvety black and sometimes edged or flecked with red. Juveniles often carry scattered red spots.",
+    "idCharacteristics": [
+      "Soft black body with a smooth mantle",
+      "Often a fine red marginal line",
+      "Bushy black gill plume"
+    ],
+    "habitat": "Reef flats, rubble and rocky shores.",
+    "diet": "Sponges.",
+    "distribution": "Widespread across the tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 20
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "It has no rasping radula — it digests sponges externally with secreted enzymes and sucks up the liquid.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Dendrodoris_Nigra.JPG",
+    "imageCredit": "Sylke Rohrlach",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "kalinga-ornata",
+    "dexNumber": 69,
+    "commonName": "Ornate Kalinga",
+    "scientificName": "Kalinga ornata",
+    "authority": "Alder & Hancock, 1864",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Kalinga"
+    },
+    "description": "A spectacular sand-dwelling slug fringed with orange-tipped spikes over a white body streaked with pink and purple. An unusual hunter of brittle stars.",
+    "idCharacteristics": [
+      "White body streaked with pink and purple",
+      "Rows of long, orange-tipped papillae along the sides",
+      "Frilly oral tentacles for probing the sand"
+    ],
+    "habitat": "Open sand and silt flats near reefs.",
+    "diet": "Brittle stars (ophiuroids).",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 60,
+      "maxMm": 150
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Unusually for a nudibranch, it hunts brittle stars, engulfing their thrashing arms whole.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Kalinga_ornata-003.jpg",
+    "imageCredit": "Vincent C. Chen",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "bornella-stellifer",
+    "dexNumber": 70,
+    "commonName": "Star Bornella",
+    "scientificName": "Bornella stellifer",
+    "authority": "(Adams & Reeve, 1848)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Bornellidae",
+      "genus": "Bornella"
+    },
+    "description": "An orange slug overlaid with a fine white star-like network and branched appendages, able to swim off the bottom when disturbed.",
+    "idCharacteristics": [
+      "Orange body with a white reticulated (star-like) pattern",
+      "Branched, antler-like cerata",
+      "Slender oral tentacles"
+    ],
+    "habitat": "Reef and rubble, often active at night.",
+    "diet": "Hydroids.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Like its relative the eel bornella, it can swim with side-to-side flexes of its body.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Bornella_stellifer.jpg",
+    "imageCredit": "Heike Wägele & Annette Klussmann-Kolb",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "halgerda-willeyi",
+    "dexNumber": 71,
+    "commonName": "Willey's Halgerda",
+    "scientificName": "Halgerda willeyi",
+    "authority": "Eliot, 1904",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Discodorididae",
+      "genus": "Halgerda"
+    },
+    "description": "A firm white dorid sculpted with a raised network of orange-yellow ridges and fine black lines, giving it a faceted, carved look.",
+    "idCharacteristics": [
+      "White body with raised ridges edged in yellow-orange",
+      "Fine black lines tracing the ridge network",
+      "Yellow-tipped gills and rhinophores"
+    ],
+    "habitat": "Coral reef slopes and caves.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The raised ridges make it look faceted, like a piece of carved crystal on the reef.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Halgerda_willeyi_2.jpg",
+    "imageCredit": "Chad Ordelheide",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "phyllidiopsis-shireenae",
+    "dexNumber": 72,
+    "commonName": "Shireen's Phyllidiopsis",
+    "scientificName": "Phyllidiopsis shireenae",
+    "authority": "Brunckhorst, 1990",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Phyllidiidae",
+      "genus": "Phyllidiopsis"
+    },
+    "description": "A large, firm slug in pale pink to white, ruled by bold black lines and low rounded tubercles.",
+    "idCharacteristics": [
+      "Pink-white body with strong black longitudinal lines",
+      "Low, rounded pink tubercles",
+      "Gills hidden beneath the mantle edge"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 90
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It is one of the larger phyllidiids, sometimes reaching the length of an adult hand.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Phyllidiopsis_shireenae.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "chromodoris-africana",
+    "dexNumber": 73,
+    "commonName": "African Chromodoris",
+    "scientificName": "Chromodoris africana",
+    "authority": "Eliot, 1904",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Chromodoris"
+    },
+    "description": "A blue-white dorid ruled with black lines and rimmed by a bright orange band — the East African and Red Sea member of the blue chromodorid look-alikes.",
+    "idCharacteristics": [
+      "Blue-white body with black longitudinal lines",
+      "Broad orange marginal band",
+      "Orange-tipped rhinophores and gills"
+    ],
+    "habitat": "Coral reefs and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Red Sea and western Indian Ocean, along the East African coast.",
+    "regions": [
+      "red-sea",
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 28
+    },
+    "funFact": "It belongs to a cluster of near-identical blue-and-orange dorids that share the same warning pattern.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chromodoris_africana.jpg",
+    "imageCredit": "Chad Ordelheide",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "goniobranchus-annulatus",
+    "dexNumber": 74,
+    "commonName": "Ringed Goniobranchus",
+    "scientificName": "Goniobranchus annulatus",
+    "authority": "(Eliot, 1904)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A pale pink dorid dotted with purple-ringed spots and edged by a fine purple line, a jewel of Red Sea and Indian Ocean reefs.",
+    "idCharacteristics": [
+      "Pale pink to white body with purple-ringed spots",
+      "Thin purple marginal line",
+      "Purple-based rhinophores and gills"
+    ],
+    "habitat": "Coral reefs and walls.",
+    "diet": "Sponges.",
+    "distribution": "Red Sea and western Indian Ocean.",
+    "regions": [
+      "red-sea",
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 28
+    },
+    "funFact": "Its ringed spots recall an octopus’s warning rings, though the resemblance is coincidental.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/ChromodorisAnnulataJI1.jpg",
+    "imageCredit": "Joi Ito",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "hypselodoris-pulchella",
+    "dexNumber": 75,
+    "commonName": "Pretty Hypselodoris",
+    "scientificName": "Hypselodoris pulchella",
+    "authority": "(Rüppell & Leuckart, 1830)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Hypselodoris"
+    },
+    "description": "A cream dorid overlaid with a fine brown reticulated net and scattered purple and orange spots, its margin traced in pale blue.",
+    "idCharacteristics": [
+      "Cream body with a brown reticulated pattern",
+      "Purple and orange spots along the back",
+      "Pale blue marginal line"
+    ],
+    "habitat": "Coral reefs and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Indo-Pacific, from the Red Sea to the western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "red-sea"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "The fine brown net over its back is as individual as a fingerprint between animals.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Hypselodoris-pulchella.jpg",
+    "imageCredit": "Bernard Picton",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "felimare-zebra",
+    "dexNumber": 76,
+    "commonName": "Zebra Doris",
+    "scientificName": "Felimare zebra",
+    "authority": "(Heilprin, 1888)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Felimare"
+    },
+    "description": "A dark blue dorid streaked with unbroken golden-yellow lines from head to tail, the Caribbean answer to the Mediterranean blue dorids.",
+    "idCharacteristics": [
+      "Deep blue to black body",
+      "Continuous yellow longitudinal lines",
+      "Yellow-flecked mantle margin"
+    ],
+    "habitat": "Rocky and coral reefs.",
+    "diet": "Sponges.",
+    "distribution": "Caribbean Sea and warm western Atlantic.",
+    "regions": [
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 28
+    },
+    "funFact": "Its bold stripes advertise the sponge toxins it stores, warning fish to keep away.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Hypselodoris_zebra_001.jpg",
+    "imageCredit": "Brian Gratwicke",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "felimare-bayeri",
+    "dexNumber": 77,
+    "commonName": "Bayer's Felimare",
+    "scientificName": "Felimare bayeri",
+    "authority": "(Ev. Marcus, 1965)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Felimare"
+    },
+    "description": "A small, electric-blue dorid marked with darker blue and a bright yellow marginal line — a vivid Caribbean reef gem.",
+    "idCharacteristics": [
+      "Bright blue body with darker blue markings",
+      "Solid yellow marginal band",
+      "Blue-and-yellow rhinophores and gills"
+    ],
+    "habitat": "Coral reefs and walls.",
+    "diet": "Sponges.",
+    "distribution": "Caribbean Sea and warm western Atlantic.",
+    "regions": [
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 28
+    },
+    "funFact": "Its intense blue comes from pigment in its skin, not from any structural or borrowed colour.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Felimare_bayeri_1.jpg",
+    "imageCredit": "millerse",
+    "imageLicense": "CC BY 3.0"
+  },
+  {
+    "id": "spurilla-neapolitana",
+    "dexNumber": 78,
+    "commonName": "Neapolitan Spurilla",
+    "scientificName": "Spurilla neapolitana",
+    "authority": "(Delle Chiaje, 1841)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Aeolidiidae",
+      "genus": "Spurilla"
+    },
+    "description": "A stout brown aeolid whose curved, inflated cerata are packed with symbiotic algae, letting it draw energy from sunlight.",
+    "idCharacteristics": [
+      "Brown to orange body with curved, swollen cerata",
+      "Cerata arranged in dense rows",
+      "Long, curved oral tentacles"
+    ],
+    "habitat": "Shallow rocky reefs, lagoons and seagrass.",
+    "diet": "Sea anemones.",
+    "distribution": "Mediterranean and both sides of the temperate Atlantic.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 70
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 13,
+      "maxC": 25
+    },
+    "funFact": "It keeps algae harvested from the anemones it eats and, like a coral, gains energy from their photosynthesis.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Spurilla_neapolitana_Cap_Ferret.png",
+    "imageCredit": "Marina Poddubetskaia",
+    "imageLicense": "CC BY 2.5"
+  },
+  {
+    "id": "dondice-occidentalis",
+    "dexNumber": 79,
+    "commonName": "Caribbean Aeolid",
+    "scientificName": "Dondice occidentalis",
+    "authority": "(Engel, 1925)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Facelinidae",
+      "genus": "Dondice"
+    },
+    "description": "A slender translucent aeolid glowing orange-red, with cerata tipped in blue and gold. Often found near upside-down jellyfish in Caribbean shallows.",
+    "idCharacteristics": [
+      "Translucent orange-red body",
+      "Cerata with orange cores and blue-white tips",
+      "A pale line running down the back"
+    ],
+    "habitat": "Mangrove lagoons and shallow reefs.",
+    "diet": "Cnidarians, including upside-down jellyfish.",
+    "distribution": "Caribbean Sea and warm western Atlantic.",
+    "regions": [
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 20
+    },
+    "waterTemp": {
+      "minC": 22,
+      "maxC": 28
+    },
+    "funFact": "It is often found on upside-down (Cassiopea) jellyfish, feeding on their young.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Dondice_occidentalis_2.jpg",
+    "imageCredit": "Anne Dupont",
+    "imageLicense": "CC BY 3.0"
+  },
+  {
+    "id": "peltodoris-atromaculata",
+    "dexNumber": 80,
+    "commonName": "Dalmatian Doris",
+    "scientificName": "Peltodoris atromaculata",
+    "authority": "Bergh, 1880",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Discodorididae",
+      "genus": "Peltodoris"
+    },
+    "description": "A firm white dorid blotched with dark chocolate spots like a Dalmatian, one of the most recognisable slugs on Mediterranean reefs.",
+    "idCharacteristics": [
+      "Cream-white body with round dark-brown blotches",
+      "Firm, slightly translucent mantle",
+      "White gill plume and rhinophores"
+    ],
+    "habitat": "Rocky reefs and caves, on or beside its food sponge.",
+    "diet": "The sponge Petrosia ficiformis.",
+    "distribution": "Mediterranean Sea and adjacent eastern Atlantic.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 120
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 50
+    },
+    "waterTemp": {
+      "minC": 13,
+      "maxC": 22
+    },
+    "funFact": "It is nearly always found on or beside a single sponge, Petrosia ficiformis, its only food.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Discodoris_atromaculata.jpg",
+    "imageCredit": "Anders Finn Jørgensen",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "felimida-purpurea",
+    "dexNumber": 81,
+    "commonName": "Purple Felimida",
+    "scientificName": "Felimida purpurea",
+    "authority": "(Risso, 1831)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Felimida"
+    },
+    "description": "A small purple-brown dorid ringed with a white-spotted margin and a fine yellow line, common on shaded Mediterranean rock.",
+    "idCharacteristics": [
+      "Purple to reddish-brown body",
+      "White-flecked margin with a thin yellow line",
+      "Purple-based rhinophores and gills"
+    ],
+    "habitat": "Shaded rocky reefs and overhangs.",
+    "diet": "Sponges.",
+    "distribution": "Mediterranean Sea and adjacent eastern Atlantic.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 35
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 13,
+      "maxC": 23
+    },
+    "funFact": "It belongs to a cluster of small purple Felimida species that can be hard to tell apart.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Chromodoris_purpurea_%28Risso_in_Gu%C3%A9rin%2C_1831%29.jpg",
+    "imageCredit": "Parent Géry",
+    "imageLicense": "Public domain"
+  },
+  {
+    "id": "felimida-krohni",
+    "dexNumber": 82,
+    "commonName": "Krohn's Felimida",
+    "scientificName": "Felimida krohni",
+    "authority": "(Vérany, 1846)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Felimida"
+    },
+    "description": "A pale violet dorid edged with a red-and-white banded margin and a bright yellow submarginal line — a jewel of Mediterranean walls.",
+    "idCharacteristics": [
+      "Pale lilac to white body",
+      "Red and white banded margin",
+      "Yellow submarginal line"
+    ],
+    "habitat": "Rocky reefs, walls and caves.",
+    "diet": "Sponges.",
+    "distribution": "Mediterranean Sea and adjacent eastern Atlantic.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 35
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 13,
+      "maxC": 23
+    },
+    "funFact": "Its red-white-yellow margin is a reliable way to separate it from other Mediterranean dorids.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Chromodoris_krohni_4_%28V%C3%A9rany%2C_1846%29.jpg",
+    "imageCredit": "Parent Géry",
+    "imageLicense": "Public domain"
+  },
+  {
+    "id": "edmundsella-pedata",
+    "dexNumber": 83,
+    "commonName": "Violet Aeolid",
+    "scientificName": "Edmundsella pedata",
+    "authority": "(Montagu, 1815)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Samlidae",
+      "genus": "Edmundsella"
+    },
+    "description": "A vivid violet aeolid with clusters of purple cerata tipped in white, one of the most colourful sea slugs of north-east Atlantic reefs.",
+    "idCharacteristics": [
+      "Bright violet-purple body",
+      "Cerata in distinct clusters with white tips",
+      "Long purple oral tentacles"
+    ],
+    "habitat": "Rocky reefs and harbour walls with hydroids.",
+    "diet": "Hydroids.",
+    "distribution": "North-eastern Atlantic and Mediterranean.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 15,
+      "maxMm": 35
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 20
+    },
+    "funFact": "Its intense purple makes it a favourite subject for divers photographing cool-water reefs.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Edmundsella_pedata_%28Montagu%2C_1815%29.jpg",
+    "imageCredit": "Géry Parent",
+    "imageLicense": "Public domain"
+  },
+  {
+    "id": "limacia-clavigera",
+    "dexNumber": 84,
+    "commonName": "Orange-clubbed Sea Slug",
+    "scientificName": "Limacia clavigera",
+    "authority": "(O. F. Müller, 1776)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Limacia"
+    },
+    "description": "A small white slug fringed with orange-tipped clubs along its sides and around its head, common on north-east Atlantic reefs.",
+    "idCharacteristics": [
+      "White body with orange-tipped club-like papillae",
+      "A ring of papillae around the head",
+      "Orange-dusted gills"
+    ],
+    "habitat": "Rocky reefs and kelp with encrusting bryozoans.",
+    "diet": "Bryozoans.",
+    "distribution": "North-eastern Atlantic and Mediterranean.",
+    "regions": [
+      "atlantic",
+      "mediterranean"
+    ],
+    "size": {
+      "minMm": 10,
+      "maxMm": 20
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 8,
+      "maxC": 18
+    },
+    "funFact": "The orange-tipped clubs down its flanks give the species both its look and its name.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Limacia_clavigera-JR01.jpg",
+    "imageCredit": "Joroland",
+    "imageLicense": "Public domain"
+  },
+  {
+    "id": "onchidoris-bilamellata",
+    "dexNumber": 85,
+    "commonName": "Barnacle-eating Doris",
+    "scientificName": "Onchidoris bilamellata",
+    "authority": "(Linnaeus, 1767)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Onchidorididae",
+      "genus": "Onchidoris"
+    },
+    "description": "A small, tubercled brown-and-white doris of cold rocky shores that gathers in numbers to feed on barnacles.",
+    "idCharacteristics": [
+      "Oval body mottled brown and white",
+      "Dense rounded tubercles across the back",
+      "A horseshoe of small gills around the anus"
+    ],
+    "habitat": "Rocky intertidal and shallow subtidal.",
+    "diet": "Barnacles.",
+    "distribution": "Cold temperate North Atlantic and North Pacific.",
+    "regions": [
+      "atlantic",
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 20
+    },
+    "waterTemp": {
+      "minC": 6,
+      "maxC": 16
+    },
+    "funFact": "It feeds almost only on barnacles, massing to spawn in winter and dying soon after.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Onchidoris_bilamellata.jpg",
+    "imageCredit": "Minette Layne",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "acanthodoris-pilosa",
+    "dexNumber": 86,
+    "commonName": "Hairy Doris",
+    "scientificName": "Acanthodoris pilosa",
+    "authority": "(Abildgaard in Müller, 1789)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Onchidorididae",
+      "genus": "Acanthodoris"
+    },
+    "description": "A soft doris cloaked in slender pointed papillae that give it a furry look, ranging from white and grey to purple and brown.",
+    "idCharacteristics": [
+      "Soft body covered in fine, pointed papillae",
+      "Highly variable colour (white, grey, purple, brown)",
+      "Tall gill plume and clubbed rhinophores"
+    ],
+    "habitat": "Rocky shores, kelp and eelgrass.",
+    "diet": "Bryozoans.",
+    "distribution": "Cold temperate North Atlantic and north-eastern Pacific.",
+    "regions": [
+      "atlantic",
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 30
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 6,
+      "maxC": 16
+    },
+    "funFact": "Crushed or handled, it gives off a sharp cedar-like scent thought to deter predators.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Acanthodoris_pilosa.jpg",
+    "imageCredit": "Minette Layne",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "doris-verrucosa",
+    "dexNumber": 87,
+    "commonName": "Warty Doris",
+    "scientificName": "Doris verrucosa",
+    "authority": "Linnaeus, 1758",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Dorididae",
+      "genus": "Doris"
+    },
+    "description": "A drab, warty greenish-brown dorid that blends almost perfectly into the encrusting sponges it grazes on.",
+    "idCharacteristics": [
+      "Greenish-brown body covered in low warts",
+      "Gills ringed by raised tubercles",
+      "Excellent camouflage against sponge"
+    ],
+    "habitat": "Shallow rocky reefs, lagoons and estuaries.",
+    "diet": "Sponges (Hymeniacidon).",
+    "distribution": "Both sides of the temperate Atlantic and the Mediterranean.",
+    "regions": [
+      "atlantic",
+      "mediterranean"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 70
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 20
+    },
+    "waterTemp": {
+      "minC": 12,
+      "maxC": 24
+    },
+    "funFact": "Its drab, lumpy body is camouflage — it can be almost invisible on its sponge food.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Doris_verucosa.jpg",
+    "imageCredit": "AndyT",
+    "imageLicense": "CC BY 3.0"
+  },
+  {
+    "id": "chromodoris-colemani",
+    "dexNumber": 88,
+    "commonName": "Coleman's Chromodoris",
+    "scientificName": "Chromodoris colemani",
+    "authority": "Rudman, 1982",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Chromodoris"
+    },
+    "description": "A translucent white dorid dusted with fine purple spots and edged by a soft purple margin, delicate against the reef.",
+    "idCharacteristics": [
+      "Translucent white body with purple speckling",
+      "Diffuse purple mantle margin",
+      "Purple-based rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and walls.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 25,
+      "maxMm": 45
+    },
+    "depth": {
+      "minM": 8,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its see-through mantle sometimes reveals the coloured organs beneath the skin.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Chromodoris_colemani_%2827799593395%29.jpg",
+    "imageCredit": "Rickard Zerpe",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "doriprismatica-sibogae",
+    "dexNumber": 89,
+    "commonName": "Siboga Doriprismatica",
+    "scientificName": "Doriprismatica sibogae",
+    "authority": "(Bergh, 1905)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Doriprismatica"
+    },
+    "description": "A cream-white dorid rimmed by a bright orange margin, with a dark, contrasting gill plume held high on its back.",
+    "idCharacteristics": [
+      "Cream-white body with an orange margin",
+      "Dark grey to black gill plume",
+      "Orange-tipped rhinophores"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The dark gill plume stands out sharply against its pale body, unusual among white dorids.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Doriprismatica_sibogae.jpg",
+    "imageCredit": "Debra Baker",
+    "imageLicense": "CC BY 4.0"
+  },
+  {
+    "id": "nembrotha-purpureolineata",
+    "dexNumber": 90,
+    "commonName": "Purple-lined Nembrotha",
+    "scientificName": "Nembrotha purpureolineata",
+    "authority": "O'Donoghue, 1924",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Nembrotha"
+    },
+    "description": "A pale slug ruled with fine purple lines and lit by orange-red gills and rhinophores, grazing tunicates in the open by day.",
+    "idCharacteristics": [
+      "Cream to green body with purple longitudinal lines",
+      "Orange-red gills and rhinophores",
+      "Orange foot margin"
+    ],
+    "habitat": "Reef slopes rich in colonial tunicates.",
+    "diet": "Colonial tunicates.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 70
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Like other Nembrotha, it recycles distasteful compounds from the ascidians it eats.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Nembrotha_purpureolineata_1.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "melibe-colemani",
+    "dexNumber": 91,
+    "commonName": "Ghost Melibe",
+    "scientificName": "Melibe colemani",
+    "authority": "Gosliner & Smith, 2003",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Tethydidae",
+      "genus": "Melibe"
+    },
+    "description": "An almost fully transparent slug so cryptic that only its internal organs give it away. It catches prey by casting a net-like oral hood.",
+    "idCharacteristics": [
+      "Near-transparent body with visible internal organs",
+      "A large, fringed oral hood",
+      "Branched, see-through cerata"
+    ],
+    "habitat": "Silty slopes and rubble, often on soft coral.",
+    "diet": "Small crustaceans, caught with the oral hood.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "So transparent it is nearly invisible; it feeds by throwing out a hood like a cast net.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Melibe_colemani_11096464.jpg",
+    "imageCredit": "Bernard Picton",
+    "imageLicense": "CC BY 4.0"
+  },
+  {
+    "id": "dermatobranchus-ornatus",
+    "dexNumber": 92,
+    "commonName": "Ornate Dermatobranchus",
+    "scientificName": "Dermatobranchus ornatus",
+    "authority": "(Bergh, 1874)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Arminidae",
+      "genus": "Dermatobranchus"
+    },
+    "description": "A ridged slug striped in grey-blue and white with orange accents on its head and tail, a specialist hunter of sea pens.",
+    "idCharacteristics": [
+      "Body with raised longitudinal ridges",
+      "Grey-blue and white striping",
+      "Orange marks on the head and tail"
+    ],
+    "habitat": "Sand and silt flats near reefs.",
+    "diet": "Sea pens.",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It follows sea pens as they withdraw into the sand, feeding on them as they retract.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Dermatobranchus_ornatus_%28Arminidae_nudibranch%29.jpg",
+    "imageCredit": "Nick Hobgood",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "tambja-gabrielae",
+    "dexNumber": 93,
+    "commonName": "Gabriela's Tambja",
+    "scientificName": "Tambja gabrielae",
+    "authority": "Pola, Cervera & Gosliner, 2005",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Tambja"
+    },
+    "description": "A blue-green slug boldly marked with black and orange lines, a striking bryozoan-grazer of the Coral Triangle.",
+    "idCharacteristics": [
+      "Blue-green body with black and orange lines",
+      "Orange-edged gills and rhinophores",
+      "Smooth, firm body"
+    ],
+    "habitat": "Reef slopes with bryozoan growth.",
+    "diet": "Bryozoans.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It is prey for the larger Roboastra, a slug that hunts other polycerids like this one.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Tambja_gabrielae.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "roboastra-luteolineata",
+    "dexNumber": 94,
+    "commonName": "Yellow-lined Roboastra",
+    "scientificName": "Roboastra luteolineata",
+    "authority": "(Baba, 1936)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Roboastra"
+    },
+    "description": "A large dark blue-black slug ruled with electric yellow lines — a fast-moving predator that hunts other polycerid sea slugs.",
+    "idCharacteristics": [
+      "Dark blue to black body with bright yellow lines",
+      "Long, muscular and fast-moving",
+      "Yellow-marked gills and rhinophores"
+    ],
+    "habitat": "Reef slopes with tunicates and other slugs.",
+    "diet": "Other polycerid sea slugs (Nembrotha, Tambja).",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 80
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It tracks and swallows other Nembrotha and Tambja slugs, following their slime trails.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Roboastra_luteolineata_2_%28Komodo%29.jpg",
+    "imageCredit": "Alexander R. Jenner",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "chromodoris-hamiltoni",
+    "dexNumber": 95,
+    "commonName": "Hamilton's Chromodoris",
+    "scientificName": "Chromodoris hamiltoni",
+    "authority": "Rudman, 1977",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Chromodoris"
+    },
+    "description": "A blue dorid patterned with black lines and rows of white spots, edged in a fine white margin. A signature species of East African and South African reefs.",
+    "idCharacteristics": [
+      "Blue body with black lines and white spots",
+      "White marginal line",
+      "Orange-tipped rhinophores and gills"
+    ],
+    "habitat": "Coral and rocky reefs.",
+    "diet": "Sponges.",
+    "distribution": "Western Indian Ocean, from East Africa to South Africa.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 18,
+      "maxC": 27
+    },
+    "funFact": "The pattern of white spots varies enough that no two individuals match exactly.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Chromodoris_hamiltoni-1.jpg",
+    "imageCredit": "Bernard Picton",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "goniobranchus-geminus",
+    "dexNumber": 96,
+    "commonName": "Twin-spot Goniobranchus",
+    "scientificName": "Goniobranchus geminus",
+    "authority": "(Rudman, 1987)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A white dorid dotted with orange spots ringed in purple, its margin banded purple and white. A jewel of Red Sea and Indian Ocean reefs.",
+    "idCharacteristics": [
+      "White body with purple-ringed orange spots",
+      "Purple-and-white banded margin",
+      "Orange gills and rhinophores"
+    ],
+    "habitat": "Coral reefs and walls.",
+    "diet": "Sponges.",
+    "distribution": "Red Sea and western Indian Ocean.",
+    "regions": [
+      "red-sea",
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 28
+    },
+    "funFact": "Each orange spot sits inside its own purple ring, giving the species its neat, jewelled look.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Chromodoris_geminus.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "goniobranchus-daphne",
+    "dexNumber": 97,
+    "commonName": "Daphne Goniobranchus",
+    "scientificName": "Goniobranchus daphne",
+    "authority": "(Angas, 1864)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A cream dorid speckled with red-brown spots and edged by a soft purple margin, common on subtropical reefs.",
+    "idCharacteristics": [
+      "Cream body with red-brown spots",
+      "Purple mantle margin",
+      "Red-brown rhinophores and gills"
+    ],
+    "habitat": "Rocky and coral reefs.",
+    "diet": "Sponges.",
+    "distribution": "Western Indian Ocean and subtropical western Pacific.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 45
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 18,
+      "maxC": 27
+    },
+    "funFact": "It is one of several look-alike spotted Goniobranchus that share subtropical reefs.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Goniobranchus_daphne.jpg",
+    "imageCredit": "Taso Viglas",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "goniobranchus-preciosus",
+    "dexNumber": 98,
+    "commonName": "Precious Goniobranchus",
+    "scientificName": "Goniobranchus preciosus",
+    "authority": "(Kelaart, 1858)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A pale dorid framed by nested pink-purple bands and a fine white edge, its mantle skirt rippling as it crawls.",
+    "idCharacteristics": [
+      "Cream centre with concentric pink-purple bands",
+      "Ruffled, undulating margin",
+      "Purple-based rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 45
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its rippling banded margin is a hallmark of the Goniobranchus dorids.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Chromodoris_preciosa.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "goniobranchus-rubrocornutus",
+    "dexNumber": 99,
+    "commonName": "Red-horned Goniobranchus",
+    "scientificName": "Goniobranchus rubrocornutus",
+    "authority": "(Rudman, 1985)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A white dorid ringed by a red-brown submarginal band and topped with striking red rhinophores and gills, from Australian reefs.",
+    "idCharacteristics": [
+      "White body with a red-brown submarginal band",
+      "Bright red rhinophores and gills",
+      "Fine white margin"
+    ],
+    "habitat": "Rocky and coral reefs.",
+    "diet": "Sponges.",
+    "distribution": "Subtropical western Pacific, especially eastern Australia.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 35
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 17,
+      "maxC": 26
+    },
+    "funFact": "Its Latin name means \"red-horned\", for the vivid red rhinophores that top its head.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Chromodoris_rubrocornuta-1.jpg",
+    "imageCredit": "Bernard Picton",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "hypselodoris-kanga",
+    "dexNumber": 100,
+    "commonName": "Kanga Hypselodoris",
+    "scientificName": "Hypselodoris kanga",
+    "authority": "Rudman, 1977",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Hypselodoris"
+    },
+    "description": "A purple-brown dorid ruled by fine white lines and lit by bright orange gills and rhinophores, from western Indian Ocean reefs.",
+    "idCharacteristics": [
+      "Purple-brown body with thin white lines",
+      "Bright orange gills and rhinophores",
+      "Pale marginal band"
+    ],
+    "habitat": "Coral and rocky reefs.",
+    "diet": "Sponges.",
+    "distribution": "Western Indian Ocean, along the East African coast.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 22,
+      "maxC": 28
+    },
+    "funFact": "Named for Kanga Reef in Tanzania, where it was first described.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Hypselodoris_kanga.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "hypselodoris-zephyra",
+    "dexNumber": 101,
+    "commonName": "Zephyr Hypselodoris",
+    "scientificName": "Hypselodoris zephyra",
+    "authority": "Gosliner & R. F. Johnson, 1999",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Hypselodoris"
+    },
+    "description": "A cream dorid marbled with pale blue and purple spots and broken lines, with orange-banded rhinophores.",
+    "idCharacteristics": [
+      "Cream body with blue-purple spots and broken lines",
+      "Orange-banded rhinophores",
+      "Orange-tipped gills"
+    ],
+    "habitat": "Coral reef slopes and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 45
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It is easily confused with several other blue-spotted Hypselodoris on the same reefs.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Hypselodoris_zephyra.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "hypselodoris-emma",
+    "dexNumber": 102,
+    "commonName": "Emma Hypselodoris",
+    "scientificName": "Hypselodoris emma",
+    "authority": "Rudman, 1977",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Hypselodoris"
+    },
+    "description": "A cream dorid ruled by bold red-brown lines and rimmed in blue, its gills a vivid orange plume.",
+    "idCharacteristics": [
+      "Cream body with strong red-brown longitudinal lines",
+      "Blue marginal line",
+      "Bright orange gills"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific and eastern Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its bold brown pinstripes make it one of the easier Hypselodoris to name underwater.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Babosa_de_mar_%28Hypselodoris_emma%29%2C_Anilao%2C_Filipinas%2C_2023-08-23%2C_DD_77-78_FS.jpg",
+    "imageCredit": "Diego Delso",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "hypselodoris-decorata",
+    "dexNumber": 103,
+    "commonName": "Decorated Hypselodoris",
+    "scientificName": "Hypselodoris decorata",
+    "authority": "(Risbec, 1928)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Hypselodoris"
+    },
+    "description": "A pale dorid finely decorated with purple spots and broken lines and edged in a soft blue margin.",
+    "idCharacteristics": [
+      "Pale grey-cream body with purple markings",
+      "Blue marginal line",
+      "Orange rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 45
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "One of a group of delicately marked Hypselodoris that can be hard to tell apart.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/20150914-B150043-Hypselodoris_decorata.jpg",
+    "imageCredit": "Bernard Picton",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "thorunna-florens",
+    "dexNumber": 104,
+    "commonName": "Flowering Thorunna",
+    "scientificName": "Thorunna florens",
+    "authority": "(Baba, 1949)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Thorunna"
+    },
+    "description": "A small, smooth dorid in glowing magenta with a white and orange margin, delicate as a petal on the reef.",
+    "idCharacteristics": [
+      "Small magenta-pink body",
+      "White margin edged with orange",
+      "Orange rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 12,
+      "maxMm": 20
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "At barely over a centimetre, it is easy to overlook despite its intense colour.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Thorunna_florens.jpg",
+    "imageCredit": "Izuzuki Diver",
+    "imageLicense": "CC BY-SA 2.5"
+  },
+  {
+    "id": "phyllidiella-zeylanica",
+    "dexNumber": 105,
+    "commonName": "Zeylan Phyllidiella",
+    "scientificName": "Phyllidiella zeylanica",
+    "authority": "(Kelaart, 1859)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Phyllidiidae",
+      "genus": "Phyllidiella"
+    },
+    "description": "A firm black slug crossed by rows of raised pink ridges, one of many warty phyllidiids that graze reef sponges.",
+    "idCharacteristics": [
+      "Black body with rows of pink tubercle ridges",
+      "Hard, leathery texture",
+      "Gills hidden beneath the mantle edge"
+    ],
+    "habitat": "Reefs and rubble, often in the open by day.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "Its bold black-and-pink pattern warns predators of the toxins in its skin.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Babosa_de_mar_%28Phyllidiella_zeylanica%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-05-29%2C_DD_07.jpg",
+    "imageCredit": "Diego Delso",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "reticulidia-halgerda",
+    "dexNumber": 106,
+    "commonName": "Reticulated Phyllidiid",
+    "scientificName": "Reticulidia halgerda",
+    "authority": "Brunckhorst, 1993",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Phyllidiidae",
+      "genus": "Reticulidia"
+    },
+    "description": "A striking slug with a black body crossed by a raised orange net of ridges, like molten lines over dark rock.",
+    "idCharacteristics": [
+      "Black body with raised orange-red ridge network",
+      "Firm, hard texture",
+      "Gills beneath the mantle edge"
+    ],
+    "habitat": "Coral reef slopes and walls.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 80
+    },
+    "depth": {
+      "minM": 8,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The glowing orange ridge network makes it look like cooling lava on the reef.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Reticulidia_halgerda.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "tambja-affinis",
+    "dexNumber": 107,
+    "commonName": "Green Tambja",
+    "scientificName": "Tambja affinis",
+    "authority": "(Eliot, 1904)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Tambja"
+    },
+    "description": "A green slug traced with blue-black lines, a bryozoan-grazer of Indian Ocean and Coral Triangle reefs.",
+    "idCharacteristics": [
+      "Green body with blue-black lines",
+      "Blue-edged gills and rhinophores",
+      "Smooth, firm body"
+    ],
+    "habitat": "Reef slopes with bryozoan growth.",
+    "diet": "Bryozoans.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Like other Tambja, it can release a coloured chemical when attacked.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tambja_affinis.jpg",
+    "imageCredit": "Bernard Picton",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "nembrotha-aurea",
+    "dexNumber": 108,
+    "commonName": "Golden-gilled Nembrotha",
+    "scientificName": "Nembrotha aurea",
+    "authority": "Pola, Cervera & Gosliner, 2008",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Nembrotha"
+    },
+    "description": "A pale slug ruled with fine blue-purple lines and crowned with glowing golden-orange gills.",
+    "idCharacteristics": [
+      "Cream-green body with fine blue-purple lines",
+      "Golden-orange gills",
+      "Orange-marked rhinophores"
+    ],
+    "habitat": "Reef slopes rich in colonial tunicates.",
+    "diet": "Colonial tunicates.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 80
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its golden gills and fine lines set it apart from the darker Nembrotha species.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Nembrotha_aurea_B.jpg",
+    "imageCredit": "Bernard Picton",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "samla-bicolor",
+    "dexNumber": 109,
+    "commonName": "Two-coloured Aeolid",
+    "scientificName": "Samla bicolor",
+    "authority": "(Kelaart, 1858)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Samlidae",
+      "genus": "Samla"
+    },
+    "description": "A translucent white aeolid whose slender cerata are banded orange and tipped white, held in tidy rows.",
+    "idCharacteristics": [
+      "Translucent white body",
+      "Cerata banded orange with white tips",
+      "Long, fine oral tentacles"
+    ],
+    "habitat": "Reef and rubble with hydroids.",
+    "diet": "Hydroids.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It was long known as Flabellina bicolor before the genus was split.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Flabellina_bicolor_%286847601073%29.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "phestilla-melanobrachia",
+    "dexNumber": 110,
+    "commonName": "Cup-coral Aeolid",
+    "scientificName": "Phestilla melanobrachia",
+    "authority": "Bergh, 1874",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Trinchesiidae",
+      "genus": "Phestilla"
+    },
+    "description": "A coral-eating aeolid that takes on the colour of its prey, black or bright orange to match the cup coral it lives on.",
+    "idCharacteristics": [
+      "Body colour matches its coral prey (black or orange)",
+      "Dense cerata over the back",
+      "Cryptic against the coral"
+    ],
+    "habitat": "Reef ledges and caves, on its cup-coral prey.",
+    "diet": "Cup corals (Tubastraea).",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "It matches the colour of the Tubastraea coral it eats, black on black colonies, orange on orange ones.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Phestilla_melanobranchia%2C_Osezaki.jpg",
+    "imageCredit": "Izuzuki Diver",
+    "imageLicense": "CC BY-SA 2.5"
+  },
+  {
+    "id": "plakobranchus-ocellatus",
+    "dexNumber": 111,
+    "commonName": "Ocellate Sap-sucker",
+    "scientificName": "Plakobranchus ocellatus",
+    "authority": "van Hasselt, 1824",
+    "taxonomy": {
+      "order": "Sacoglossa",
+      "family": "Plakobranchidae",
+      "genus": "Plakobranchus"
+    },
+    "description": "A flattened, sand-coloured sacoglossan speckled with eye-like spots that lies half-buried, running partly on solar power.",
+    "idCharacteristics": [
+      "Flat, oval body speckled with pale ocelli",
+      "Parapodial flaps folded over the back",
+      "Sand-matching camouflage"
+    ],
+    "habitat": "Sandy and silty flats in shallow water.",
+    "diet": "Algae — it keeps their chloroplasts alive to photosynthesise.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 20
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It can live for months on stolen chloroplasts, a champion of the solar-powered sea slugs.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Placobranchus_ocellatus002.jpg",
+    "imageCredit": "Nick Hobgood",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "chelidonura-hirundinina",
+    "dexNumber": 112,
+    "commonName": "Swallowtail Headshield Slug",
+    "scientificName": "Chelidonura hirundinina",
+    "authority": "(Quoy & Gaimard, 1833)",
+    "taxonomy": {
+      "order": "Cephalaspidea",
+      "family": "Aglajidae",
+      "genus": "Chelidonura"
+    },
+    "description": "A colourful headshield slug patterned in black, blue and orange with a forked, swallow-like tail. A sea slug, but not a nudibranch.",
+    "idCharacteristics": [
+      "Black body with blue and orange lines",
+      "Forked, unequal tail lobes",
+      "Flattened head shield for burrowing"
+    ],
+    "habitat": "Sandy reef flats and rubble.",
+    "diet": "Flatworms.",
+    "distribution": "Circumtropical, in both the Indo-Pacific and the Caribbean.",
+    "regions": [
+      "indo-pacific",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 15,
+      "maxMm": 30
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 25
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "Its forked tail earns it the name swallowtail; it hunts flatworms across the sand.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Nudibranch_-_Chelinodura_hirundinina_17_good_3.jpg",
+    "imageCredit": "Chad Ordelheide",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "doto-pinnatifida",
+    "dexNumber": 113,
+    "commonName": "Bushy Doto",
+    "scientificName": "Doto pinnatifida",
+    "authority": "(Montagu, 1804)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Dotidae",
+      "genus": "Doto"
+    },
+    "description": "A small slug whose club-shaped cerata are studded with rounded knobs, grazing hydroids on north-east Atlantic reefs.",
+    "idCharacteristics": [
+      "Small pinkish body",
+      "Club-like cerata covered in rounded tubercles",
+      "Sheathed rhinophores"
+    ],
+    "habitat": "Rocky reefs and hydroid turf.",
+    "diet": "Hydroids.",
+    "distribution": "North-eastern Atlantic and Mediterranean.",
+    "regions": [
+      "atlantic",
+      "mediterranean"
+    ],
+    "size": {
+      "minMm": 15,
+      "maxMm": 30
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 18
+    },
+    "funFact": "The knobbly cerata are thought to mimic the reproductive buds of its hydroid food.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Doto_pinnatifida_01.jpg",
+    "imageCredit": "Bernard Picton",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "antiopella-barbarensis",
+    "dexNumber": 114,
+    "commonName": "Santa Barbara Janolus",
+    "scientificName": "Antiopella barbarensis",
+    "authority": "(Cooper, 1863)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Proctonotidae",
+      "genus": "Antiopella"
+    },
+    "description": "A translucent slug whose cerata glow with iridescent orange cores and blue tips, with a small crest between the rhinophores. The Pacific cousin of the crystal tips.",
+    "idCharacteristics": [
+      "Translucent body packed with fine cerata",
+      "Orange cores and iridescent blue ceratal tips",
+      "A raised crest (caruncle) between the rhinophores"
+    ],
+    "habitat": "Rocky reefs and kelp with bryozoans.",
+    "diet": "Bryozoans.",
+    "distribution": "Eastern Pacific, from Oregon to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 70
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 10,
+      "maxC": 18
+    },
+    "funFact": "Like its Atlantic relative, it carries a fleshy crest thought to be a sense organ.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Janolus_barbarensis_from_Santa_Cruz%2C_California_02.jpg",
+    "imageCredit": "Robin Agarwal",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "ardeadoris-egretta",
+    "dexNumber": 115,
+    "commonName": "Egret Nudibranch",
+    "scientificName": "Ardeadoris egretta",
+    "authority": "Rudman, 1984",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Ardeadoris"
+    },
+    "description": "A pure white dorid with a ruffled, yellow-edged margin, as clean and elegant as the egret it is named for.",
+    "idCharacteristics": [
+      "Pure white body",
+      "Ruffled margin edged in yellow",
+      "White gills and rhinophores"
+    ],
+    "habitat": "Coral reef slopes and walls.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 70
+    },
+    "depth": {
+      "minM": 8,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its scientific name, egretta, honours the snow-white egret it resembles.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Ardeadoris_egretta.jpg",
+    "imageCredit": "Shek Graham",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "glossodoris-cincta",
+    "dexNumber": 116,
+    "commonName": "Girdled Glossodoris",
+    "scientificName": "Glossodoris cincta",
+    "authority": "(Bergh, 1888)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Glossodoris"
+    },
+    "description": "A large olive-brown dorid whose margin is banded white, black and blue, rippling like a hem as it crawls.",
+    "idCharacteristics": [
+      "Olive to brown body",
+      "Margin banded white, black and blue",
+      "Dark gill plume"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 60,
+      "maxMm": 90
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It waves the banded edge of its mantle in slow ripples as it moves.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Glossodoris_cincta_-_Zenopontonia_rex_-_%2816705358184%29_%28cropped%29.jpg",
+    "imageCredit": "Christian Gloor",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "doriprismatica-rufomarginata",
+    "dexNumber": 117,
+    "commonName": "Red-margined Doriprismatica",
+    "scientificName": "Doriprismatica rufomarginata",
+    "authority": "(Bergh, 1890)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Doriprismatica"
+    },
+    "description": "A cream-white dorid trimmed with a rich red-brown margin and a matching dark gill plume held high on the back.",
+    "idCharacteristics": [
+      "Cream-white body with a red-brown margin",
+      "Dark red-brown gill plume",
+      "Red-brown rhinophores"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The dark gill plume against the pale body makes it stand out among white dorids.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Glossodoris_rufomarginata.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "ceratosoma-gracillimum",
+    "dexNumber": 118,
+    "commonName": "Graceful Ceratosoma",
+    "scientificName": "Ceratosoma gracillimum",
+    "authority": "Semper in Bergh, 1876",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Ceratosoma"
+    },
+    "description": "A sculpted orange-brown dorid with a purple-edged margin and a curved dorsal horn leaning over its gills.",
+    "idCharacteristics": [
+      "Orange-brown body with a purple margin",
+      "A backward-curving dorsal horn",
+      "Lobed, sculpted mantle"
+    ],
+    "habitat": "Coral reef slopes.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 100
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Like its Ceratosoma kin, its dorsal horn concentrates defensive chemicals.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Lembeh_Dec0661.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "mexichromis-multituberculata",
+    "dexNumber": 119,
+    "commonName": "Warty Mexichromis",
+    "scientificName": "Mexichromis multituberculata",
+    "authority": "(Baba, 1953)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Mexichromis"
+    },
+    "description": "A small pink-purple dorid studded with yellow-tipped tubercles and rimmed by a purple margin.",
+    "idCharacteristics": [
+      "Pink to purple body",
+      "Rows of yellow-tipped tubercles",
+      "Purple marginal band"
+    ],
+    "habitat": "Coral reef slopes and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 35
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The yellow-tipped bumps that dot its back give the species its name.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Mexichromis_multituberculata.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "mexichromis-mariei",
+    "dexNumber": 120,
+    "commonName": "Marie's Mexichromis",
+    "scientificName": "Mexichromis mariei",
+    "authority": "(Crosse, 1872)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Mexichromis"
+    },
+    "description": "A pink dorid dotted with purple spots and low tubercles, edged in a yellow margin — a delicate Coral Triangle species.",
+    "idCharacteristics": [
+      "Pink body with purple spots and tubercles",
+      "Yellow marginal band",
+      "Purple-based rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 35
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Small and easily missed, it is a favourite find for macro photographers.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mexichromis_mariei.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "halgerda-malesso",
+    "dexNumber": 121,
+    "commonName": "Malesso Halgerda",
+    "scientificName": "Halgerda malesso",
+    "authority": "Carlson & Hoff, 1993",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Discodorididae",
+      "genus": "Halgerda"
+    },
+    "description": "A firm white dorid with a raised ridge network traced in black and topped with yellow, faceted like carved ivory.",
+    "idCharacteristics": [
+      "White body with raised ridges",
+      "Black lines along the ridges, yellow tips",
+      "Yellow-tipped gills and rhinophores"
+    ],
+    "habitat": "Coral reef slopes and caves.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It is named for Malesso in Guam, where the species was first found.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Halgerda_malesso_2.jpg",
+    "imageCredit": "Chad Ordelheide",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "phyllidia-picta",
+    "dexNumber": 122,
+    "commonName": "Painted Phyllidia",
+    "scientificName": "Phyllidia picta",
+    "authority": "Pruvot-Fol, 1957",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Phyllidiidae",
+      "genus": "Phyllidia"
+    },
+    "description": "A warty slug patterned in blue-grey ridges and black lines with yellow-tipped tubercles, firm and toxic like its Phyllidia kin.",
+    "idCharacteristics": [
+      "Blue-grey body with black lines",
+      "Yellow-tipped tubercles",
+      "Gills beneath the mantle edge"
+    ],
+    "habitat": "Reefs and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Like other phyllidiids, it can release a toxic mucus when threatened.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Phyllidia_picta_B150039.jpg",
+    "imageCredit": "Bernard Picton",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "phyllidia-coelestis",
+    "dexNumber": 123,
+    "commonName": "Celestial Phyllidia",
+    "scientificName": "Phyllidia coelestis",
+    "authority": "Bergh, 1905",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Phyllidiidae",
+      "genus": "Phyllidia"
+    },
+    "description": "A firm slug ridged in sky-blue and black with rows of yellow-tipped tubercles, one of the most elegant of the warty phyllidiids.",
+    "idCharacteristics": [
+      "Blue-grey body with black longitudinal lines",
+      "Rows of yellow-tipped tubercles",
+      "Gills hidden beneath the mantle"
+    ],
+    "habitat": "Coral reefs and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its name, coelestis, means \"of the sky\", for the sky-blue ridges on its back.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Babosa_de_mar_%28Phyllidia_coelestis%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_153-154_FS.jpg",
+    "imageCredit": "Diego Delso",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "nembrotha-megalocera",
+    "dexNumber": 124,
+    "commonName": "Red Sea Nembrotha",
+    "scientificName": "Nembrotha megalocera",
+    "authority": "Yonow, 1990",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Nembrotha"
+    },
+    "description": "A translucent grey-green slug finely ruled with blue lines and lit by orange-red gills, a speciality of Red Sea reefs.",
+    "idCharacteristics": [
+      "Translucent grey-green body with blue lines",
+      "Orange-red gills and rhinophore tips",
+      "Slender, elongate body"
+    ],
+    "habitat": "Reef slopes with colonial tunicates.",
+    "diet": "Colonial tunicates.",
+    "distribution": "Red Sea and Gulf of Aden.",
+    "regions": [
+      "red-sea"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 80
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 22,
+      "maxC": 28
+    },
+    "funFact": "It is one of the few Nembrotha largely restricted to the Red Sea region.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Nembrotha_megalocera.jpg",
+    "imageCredit": "Jon Hanson",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  {
+    "id": "ceratosoma-amoenum",
+    "dexNumber": 125,
+    "commonName": "Sweet Ceratosoma",
+    "scientificName": "Ceratosoma amoenum",
+    "authority": "(Cheeseman, 1886)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Ceratosoma"
+    },
+    "description": "A small rose-pink dorid dotted with white and topped by a low dorsal horn, a favourite of temperate Australian and New Zealand reefs.",
+    "idCharacteristics": [
+      "Rose-pink body with fine white spots",
+      "A single low dorsal horn behind the gills",
+      "Pink rhinophores and gills"
+    ],
+    "habitat": "Rocky reefs and sponge gardens.",
+    "diet": "Sponges.",
+    "distribution": "Temperate Australia and New Zealand.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 14,
+      "maxC": 23
+    },
+    "funFact": "Its dorsal horn steers predators toward a part of the body it can spare.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Ceratosoma_amoena.jpg",
+    "imageCredit": "Taso Viglas",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "doris-montereyensis",
+    "dexNumber": 126,
+    "commonName": "Monterey Sea Lemon",
+    "scientificName": "Doris montereyensis",
+    "authority": "J. G. Cooper, 1863",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Dorididae",
+      "genus": "Doris"
+    },
+    "description": "A lemon-yellow dorid dusted with tiny black flecks, a common sight in the kelp forests of the North American west coast.",
+    "idCharacteristics": [
+      "Yellow to orange body with fine black speckles",
+      "Low tubercles across the back",
+      "Yellow gill plume, dark-flecked"
+    ],
+    "habitat": "Rocky subtidal reefs and kelp.",
+    "diet": "Sponges.",
+    "distribution": "Eastern Pacific, from Alaska to southern California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 60,
+      "maxMm": 150
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 16
+    },
+    "funFact": "Its black flecks even dot the gills, telling it apart from other west-coast sea lemons.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Monterey_Dorid_imported_from_iNaturalist_photo_19889133_on_6_November_2024.jpg",
+    "imageCredit": "Ken-ichi Ueda",
+    "imageLicense": "CC BY 4.0"
+  },
+  {
+    "id": "polycera-capensis",
+    "dexNumber": 127,
+    "commonName": "Crowned Nudibranch",
+    "scientificName": "Polycera capensis",
+    "authority": "Quoy & Gaimard, 1824",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Polycera"
+    },
+    "description": "A white slug striped in black and crowned with orange-tipped papillae around its head, a favourite of South African divers.",
+    "idCharacteristics": [
+      "White body with black longitudinal lines",
+      "Orange-tipped head and tail papillae",
+      "Orange-tipped gills"
+    ],
+    "habitat": "Rocky reefs with bryozoan growth.",
+    "diet": "Bryozoans.",
+    "distribution": "Temperate southern Africa, on both the Atlantic and Indian Ocean coasts.",
+    "regions": [
+      "atlantic",
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 45
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 12,
+      "maxC": 22
+    },
+    "funFact": "The ring of orange-tipped papillae around its head gives it the name crowned nudibranch.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Crowned_polycera_capensis.jpg",
+    "imageCredit": "Seascapeza",
+    "imageLicense": "CC BY 3.0"
+  },
+  {
+    "id": "diaulula-sandiegensis",
+    "dexNumber": 128,
+    "commonName": "San Diego Dorid",
+    "scientificName": "Diaulula sandiegensis",
+    "authority": "(J. G. Cooper, 1863)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Discodorididae",
+      "genus": "Diaulula"
+    },
+    "description": "A firm, pale dorid with a velvety mantle marked by dark brown rings and spots, a common find in Pacific tide pools and kelp.",
+    "idCharacteristics": [
+      "White to grey body with dark brown rings",
+      "Soft, velvety mantle surface",
+      "White gill plume"
+    ],
+    "habitat": "Rocky reefs, tide pools and kelp forests.",
+    "diet": "Sponges.",
+    "distribution": "Eastern Pacific, from Alaska to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 100
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 17
+    },
+    "funFact": "The number and size of its dark rings vary widely, from a few bold spots to a heavy scatter.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Diaulula_sandiegensis_mating.jpg",
+    "imageCredit": "Steve Lonhart / MBNMS",
+    "imageLicense": "Public domain"
+  },
+  {
+    "id": "dendronotus-iris",
+    "dexNumber": 129,
+    "commonName": "Giant Dendronotid",
+    "scientificName": "Dendronotus iris",
+    "authority": "J. G. Cooper, 1863",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Dendronotidae",
+      "genus": "Dendronotus"
+    },
+    "description": "A large, plume-backed slug in shades of red, orange, grey or white, fringed with branching, tree-like cerata. A dramatic hunter of tube anemones.",
+    "idCharacteristics": [
+      "Large body with rows of branched, tree-like cerata",
+      "Colour ranges from red and orange to grey and white",
+      "White-lined ceratal branches"
+    ],
+    "habitat": "Sand and mud flats near reefs, by tube-anemone burrows.",
+    "diet": "Tube-dwelling anemones (Pachycerianthus).",
+    "distribution": "Eastern Pacific, from Alaska to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 100,
+      "maxMm": 280
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 8,
+      "maxC": 16
+    },
+    "funFact": "It bites the tentacles of a tube anemone, then swims off with thrashing loops to escape as the anemone withdraws.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Marine_Mollusc_%2850673279732%29.jpg",
+    "imageCredit": "YVC Biology Department",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "doriopsilla-albopunctata",
+    "dexNumber": 130,
+    "commonName": "Salted Doris",
+    "scientificName": "Doriopsilla albopunctata",
+    "authority": "(J. G. Cooper, 1863)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Dendrodorididae",
+      "genus": "Doriopsilla"
+    },
+    "description": "A soft yellow-orange dorid dusted with tiny white specks, as if lightly salted, on Pacific rocky reefs.",
+    "idCharacteristics": [
+      "Yellow to orange body with white speckles",
+      "Soft mantle with low ridges",
+      "Pale gill plume"
+    ],
+    "habitat": "Rocky reefs and tide pools.",
+    "diet": "Sponges.",
+    "distribution": "Eastern Pacific, from northern California to Mexico.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 10,
+      "maxC": 18
+    },
+    "funFact": "Like its relative the black dendrodoris, it digests sponges with secreted enzymes rather than a rasping radula.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Doriopsillaalbopunctata.jpg",
+    "imageCredit": "jkirkhart35",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "triopha-maculata",
+    "dexNumber": 131,
+    "commonName": "Spotted Triopha",
+    "scientificName": "Triopha maculata",
+    "authority": "MacFarland, 1905",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Triopha"
+    },
+    "description": "An orange-brown slug scattered with pale blue-white spots and fringed with orange-tipped papillae, a jewel of Californian reefs.",
+    "idCharacteristics": [
+      "Orange to brown body with pale blue-white spots",
+      "Orange-tipped head and body papillae",
+      "Branched gill plume"
+    ],
+    "habitat": "Rocky reefs and kelp forests.",
+    "diet": "Bryozoans.",
+    "distribution": "Eastern Pacific, from British Columbia to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 70
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 18
+    },
+    "funFact": "Colour deepens with age, from pale spotted juveniles to richly orange adults.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Nudibranch_in_tide_pools_17.JPG",
+    "imageCredit": "Brocken Inaglory",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "janolus-fuscus",
+    "dexNumber": 132,
+    "commonName": "Rusty-tipped Janolus",
+    "scientificName": "Janolus fuscus",
+    "authority": "O'Donoghue, 1924",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Proctonotidae",
+      "genus": "Janolus"
+    },
+    "description": "A translucent slug whose densely packed cerata carry orange-brown cores and glinting white tips, with a small crest between the rhinophores.",
+    "idCharacteristics": [
+      "Translucent body packed with fine cerata",
+      "Orange-brown ceratal cores, white iridescent tips",
+      "A raised crest (caruncle) between the rhinophores"
+    ],
+    "habitat": "Rocky reefs and docks with bryozoans.",
+    "diet": "Bryozoans.",
+    "distribution": "Eastern Pacific, from Alaska to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 18
+    },
+    "funFact": "It is the Pacific counterpart of the Atlantic crystal-tips, sharing the same distinctive head crest.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Janolus_fuscus_3.jpg",
+    "imageCredit": "Minette Layne",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "hermissenda-opalescens",
+    "dexNumber": 133,
+    "commonName": "Opalescent Aeolid",
+    "scientificName": "Hermissenda opalescens",
+    "authority": "(J. G. Cooper, 1863)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Facelinidae",
+      "genus": "Hermissenda"
+    },
+    "description": "A dazzling aeolid with electric-blue lines, an orange back stripe and gold-and-blue tipped cerata — the southern sibling of the thick-horned aeolid.",
+    "idCharacteristics": [
+      "Translucent body with bright blue lines",
+      "Orange median stripe on the back",
+      "Cerata with orange cores and blue-white tips"
+    ],
+    "habitat": "Docks, eelgrass, tide pools and reefs.",
+    "diet": "Hydroids, anemones and small colonial animals.",
+    "distribution": "Eastern Pacific, from northern California to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 10,
+      "maxC": 19
+    },
+    "funFact": "Split from Hermissenda crassicornis in 2016 by DNA; the two overlap around central California.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Hermissenda_opalescens_284749894.jpg",
+    "imageCredit": "Cricket Raspet",
+    "imageLicense": "CC BY 4.0"
+  },
+  {
+    "id": "doris-odhneri",
+    "dexNumber": 134,
+    "commonName": "White-knight Dorid",
+    "scientificName": "Doris odhneri",
+    "authority": "(MacFarland, 1966)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Dorididae",
+      "genus": "Doris"
+    },
+    "description": "A large, spotless snow-white dorid with a low tubercled mantle, the pale counterpart to the yellow Pacific sea lemons.",
+    "idCharacteristics": [
+      "Pure white body, no markings",
+      "Low rounded tubercles across the back",
+      "White gill plume and rhinophores"
+    ],
+    "habitat": "Rocky subtidal reefs.",
+    "diet": "Sponges.",
+    "distribution": "Eastern Pacific, from Alaska to central California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 50,
+      "maxMm": 200
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 9,
+      "maxC": 16
+    },
+    "funFact": "Its ghostly white makes it stand out sharply against the dark rock and kelp it grazes.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Doris_odhneri.jpg",
+    "imageCredit": "Steve Lonhart / MBNMS",
+    "imageLicense": "Public domain"
+  },
+  {
+    "id": "aplysia-californica",
+    "dexNumber": 135,
+    "commonName": "California Sea Hare",
+    "scientificName": "Aplysia californica",
+    "authority": "J. G. Cooper, 1863",
+    "taxonomy": {
+      "order": "Aplysiida",
+      "family": "Aplysiidae",
+      "genus": "Aplysia"
+    },
+    "description": "A big, soft-bodied sea hare in mottled red-brown with wing-like flaps and long \"ears\". A famous laboratory animal, not a nudibranch but a close sea-slug cousin.",
+    "idCharacteristics": [
+      "Large mottled red-brown body",
+      "Wing-like parapodial flaps over the back",
+      "Two upright ear-like rhinophores"
+    ],
+    "habitat": "Rocky reefs, tide pools and kelp beds.",
+    "diet": "Red algae.",
+    "distribution": "Eastern Pacific, from northern California to Baja California.",
+    "regions": [
+      "eastern-pacific"
+    ],
+    "size": {
+      "minMm": 150,
+      "maxMm": 750
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 20
+    },
+    "waterTemp": {
+      "minC": 12,
+      "maxC": 22
+    },
+    "funFact": "Its giant nerve cells made it a Nobel-winning model for how memory works; when alarmed it releases a cloud of purple ink.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Aplysia_californica.jpg",
+    "imageCredit": "Genny Anderson",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "goniobranchus-gleniei",
+    "dexNumber": 136,
+    "commonName": "Glenie's Goniobranchus",
+    "scientificName": "Goniobranchus gleniei",
+    "authority": "(Kelaart, 1858)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A pale dorid overlaid with a fine red-brown reticulated net and edged by a purple and white margin, from Indian Ocean reefs.",
+    "idCharacteristics": [
+      "Cream body with a red-brown reticulated pattern",
+      "Purple-and-white banded margin",
+      "Red-brown rhinophores and gills"
+    ],
+    "habitat": "Coral reefs and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Western Indian Ocean and eastern Indian Ocean.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "The fine brown net over its back is as individual between animals as a fingerprint.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Babosa_de_mar_%28Chromodoris_gleniei%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-01%2C_DD_30.jpg",
+    "imageCredit": "Diego Delso",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "goniobranchus-aureopurpureus",
+    "dexNumber": 137,
+    "commonName": "Gold-and-purple Goniobranchus",
+    "scientificName": "Goniobranchus aureopurpureus",
+    "authority": "(Collingwood, 1881)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Goniobranchus"
+    },
+    "description": "A small white dorid dotted with purple spots and rimmed by a warm golden margin, delicate against the reef.",
+    "idCharacteristics": [
+      "White body with scattered purple spots",
+      "Golden-yellow marginal band",
+      "Purple-based rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 15,
+      "maxMm": 30
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "Its Latin name means \"golden-purple\", for the two colours that trim its white body.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Goniobranchus_aureopurpureus%2C_Izu.jpg",
+    "imageCredit": "Izuzuki Diver",
+    "imageLicense": "CC BY-SA 2.5"
+  },
+  {
+    "id": "verconia-norba",
+    "dexNumber": 138,
+    "commonName": "Norba Verconia",
+    "scientificName": "Verconia norba",
+    "authority": "(Marcus & Marcus, 1970)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Verconia"
+    },
+    "description": "A small pink-purple dorid speckled with darker spots and edged by a bright yellow-orange margin.",
+    "idCharacteristics": [
+      "Pink to purple body with darker spots",
+      "Yellow-orange marginal band",
+      "Purple rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 15,
+      "maxMm": 30
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "It was long placed in the genus Noumea before being moved to Verconia.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Noumea_norba.jpg",
+    "imageCredit": "Chad Ordelheide",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "thorunna-daniellae",
+    "dexNumber": 139,
+    "commonName": "Danielle's Thorunna",
+    "scientificName": "Thorunna daniellae",
+    "authority": "(Kay & Young, 1969)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Thorunna"
+    },
+    "description": "A tiny glowing-pink dorid with a white margin flecked in orange, a delicate find for macro divers.",
+    "idCharacteristics": [
+      "Small magenta-pink body",
+      "White margin edged with orange",
+      "Orange rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 12,
+      "maxMm": 25
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Barely over a centimetre, it is often spotted only by patient macro photographers.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Thorunna_daniellae_1.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "pectenodoris-trilineata",
+    "dexNumber": 140,
+    "commonName": "Three-lined Dorid",
+    "scientificName": "Pectenodoris trilineata",
+    "authority": "(A. Adams & Reeve, 1850)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Pectenodoris"
+    },
+    "description": "A small cream dorid ruled by three orange-red lines running head to tail, with a fine matching margin.",
+    "idCharacteristics": [
+      "Cream to white body with three orange-red lines",
+      "Orange marginal line",
+      "Orange rhinophores and gills"
+    ],
+    "habitat": "Coral reef slopes and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical western Pacific and Indian Ocean.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 35
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Its name comes straight from the three orange stripes that run the length of its back.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Pectenodoris_trilineata.jpg",
+    "imageCredit": "Steve Childs",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "halgerda-tessellata",
+    "dexNumber": 141,
+    "commonName": "Tessellate Halgerda",
+    "scientificName": "Halgerda tessellata",
+    "authority": "(Bergh, 1880)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Discodorididae",
+      "genus": "Halgerda"
+    },
+    "description": "A firm white dorid with a raised ridge network picked out in black and orange, giving a mosaic, tiled appearance.",
+    "idCharacteristics": [
+      "White body with raised ridges",
+      "Black lines and orange marks along the ridges",
+      "Orange-tipped gills and rhinophores"
+    ],
+    "habitat": "Coral reef slopes and caves.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "The tiled ridge pattern gives it its name, tessellata, from the Latin for a mosaic.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Nudibranch_-_Halgerda_tessellata.jpg",
+    "imageCredit": "Chad Ordelheide",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "phyllidiella-nigra",
+    "dexNumber": 142,
+    "commonName": "Black Phyllidiella",
+    "scientificName": "Phyllidiella nigra",
+    "authority": "(van Hasselt, 1824)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Phyllidiidae",
+      "genus": "Phyllidiella"
+    },
+    "description": "A firm black slug crossed by rows of pink-grey tubercle ridges, one of the commoner warty phyllidiids of the reef.",
+    "idCharacteristics": [
+      "Black body with rows of pink-grey tubercles",
+      "Hard, leathery texture",
+      "Gills hidden beneath the mantle edge"
+    ],
+    "habitat": "Reefs and rubble, often in the open by day.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 1,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 29
+    },
+    "funFact": "Its bold black-and-pink pattern warns fish of the toxins stored in its skin.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Phyllididae_-_Phyllidiella_nigra.jpg",
+    "imageCredit": "Hectonichus",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  {
+    "id": "phyllidia-elegans",
+    "dexNumber": 143,
+    "commonName": "Elegant Phyllidia",
+    "scientificName": "Phyllidia elegans",
+    "authority": "Bergh, 1869",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Phyllidiidae",
+      "genus": "Phyllidia"
+    },
+    "description": "A firm slug ridged in blue-grey and black with neat rows of pink-and-yellow tipped tubercles, among the tidiest of the phyllidiids.",
+    "idCharacteristics": [
+      "Blue-grey body with black longitudinal lines",
+      "Rows of pink and yellow tipped tubercles",
+      "Gills beneath the mantle edge"
+    ],
+    "habitat": "Coral reefs and rubble.",
+    "diet": "Sponges.",
+    "distribution": "Tropical Indo-Pacific.",
+    "regions": [
+      "indo-pacific",
+      "coral-triangle"
+    ],
+    "size": {
+      "minMm": 40,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 35
+    },
+    "waterTemp": {
+      "minC": 25,
+      "maxC": 29
+    },
+    "funFact": "Like other phyllidiids, it can release a toxic mucus that deters fish and other slugs.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Babosa_de_mar_%28Phyllidia_elegans%29%2C_Anilao%2C_Filipinas%2C_2023-08-22%2C_DD_154.jpg",
+    "imageCredit": "Diego Delso",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "tambja-verconis",
+    "dexNumber": 144,
+    "commonName": "Verco's Tambja",
+    "scientificName": "Tambja verconis",
+    "authority": "(Basedow & Hedley, 1905)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Tambja"
+    },
+    "description": "A large golden-yellow slug marked with electric-blue lines and spots, a striking sight on temperate Australian reefs.",
+    "idCharacteristics": [
+      "Golden-yellow body with blue lines and spots",
+      "Blue-marked gills and rhinophores",
+      "Large, smooth body"
+    ],
+    "habitat": "Rocky reefs with bryozoan growth.",
+    "diet": "Bryozoans.",
+    "distribution": "Temperate Australia and New Zealand.",
+    "regions": [
+      "indo-pacific"
+    ],
+    "size": {
+      "minMm": 60,
+      "maxMm": 120
+    },
+    "depth": {
+      "minM": 5,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 14,
+      "maxC": 23
+    },
+    "funFact": "One of the largest Tambja, its gold-and-blue livery makes it a favourite of southern-Australian divers.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Tambja_verconis.jpg",
+    "imageCredit": "POLICEDIVER2",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "felimida-clenchi",
+    "dexNumber": 145,
+    "commonName": "Clench's Felimida",
+    "scientificName": "Felimida clenchi",
+    "authority": "(Russell, 1935)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Felimida"
+    },
+    "description": "A small purple-and-cream dorid edged with an orange margin and blue-white flecks, a colourful gem of Caribbean reefs.",
+    "idCharacteristics": [
+      "Purple to maroon body with a cream centre",
+      "Orange marginal band with blue-white flecks",
+      "Orange rhinophores and gills"
+    ],
+    "habitat": "Coral reefs and walls.",
+    "diet": "Sponges.",
+    "distribution": "Caribbean Sea and warm western Atlantic.",
+    "regions": [
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 15,
+      "maxMm": 30
+    },
+    "depth": {
+      "minM": 3,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 24,
+      "maxC": 28
+    },
+    "funFact": "It is one of the most frequently photographed small dorids on Caribbean night dives.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Felimida_clenchi.png",
+    "imageCredit": "Patrick J. Krug & Ángel Valdés",
+    "imageLicense": "CC BY 4.0"
+  },
+  {
+    "id": "spurilla-braziliana",
+    "dexNumber": 146,
+    "commonName": "Brazilian Spurilla",
+    "scientificName": "Spurilla braziliana",
+    "authority": "MacFarland, 1909",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Aeolidiidae",
+      "genus": "Spurilla"
+    },
+    "description": "A stout brown aeolid with curved, inflated cerata packed with symbiotic algae, drawing energy from sunlight in warm Atlantic shallows.",
+    "idCharacteristics": [
+      "Brown to orange body with swollen, curved cerata",
+      "Cerata arranged in dense rows",
+      "Long, curved oral tentacles"
+    ],
+    "habitat": "Shallow reefs, lagoons and seagrass.",
+    "diet": "Sea anemones.",
+    "distribution": "Warm western Atlantic, from the Caribbean to Brazil.",
+    "regions": [
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 25
+    },
+    "waterTemp": {
+      "minC": 22,
+      "maxC": 28
+    },
+    "funFact": "Like its Mediterranean cousin, it keeps algae from the anemones it eats and photosynthesises like a coral.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Spurilla_braziliana_001.jpg",
+    "imageCredit": "Cricket Raspet",
+    "imageLicense": "CC BY 4.0"
+  },
+  {
+    "id": "felimare-tricolor",
+    "dexNumber": 147,
+    "commonName": "Three-coloured Felimare",
+    "scientificName": "Felimare tricolor",
+    "authority": "(Cantraine, 1835)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Chromodorididae",
+      "genus": "Felimare"
+    },
+    "description": "A deep blue dorid ruled with fine yellow lines and rimmed by a white margin — three clean colours on a Mediterranean reef.",
+    "idCharacteristics": [
+      "Dark blue body with yellow longitudinal lines",
+      "White marginal band",
+      "Blue-and-yellow rhinophores and gills"
+    ],
+    "habitat": "Rocky reefs and caves.",
+    "diet": "Sponges.",
+    "distribution": "Mediterranean Sea and adjacent eastern Atlantic.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 50
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 13,
+      "maxC": 24
+    },
+    "funFact": "Its blue, yellow and white pattern is shared, as a warning, by several Mediterranean Felimare.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Felimare_tricolor_%28Cantraine%2C_1835%29.jpg",
+    "imageCredit": "Géry Parent",
+    "imageLicense": "Public domain"
+  },
+  {
+    "id": "thecacera-pennigera",
+    "dexNumber": 148,
+    "commonName": "Winged Thecacera",
+    "scientificName": "Thecacera pennigera",
+    "authority": "(Montagu, 1813)",
+    "taxonomy": {
+      "order": "Nudibranchia",
+      "family": "Polyceridae",
+      "genus": "Thecacera"
+    },
+    "description": "A translucent white slug flecked with black and orange, with upright posterior wings — a well-travelled relative of the Pikachu nudibranch.",
+    "idCharacteristics": [
+      "Translucent white body with black and orange spots",
+      "A pair of upright posterior wing-like processes",
+      "Sheathed rhinophores"
+    ],
+    "habitat": "Rocky reefs and harbour walls with bryozoans.",
+    "diet": "Bryozoans.",
+    "distribution": "Widespread in temperate and subtropical seas worldwide.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 20,
+      "maxMm": 40
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 12,
+      "maxC": 23
+    },
+    "funFact": "It has spread around the world on ships’ hulls and in ballast water, far beyond its original range.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Thecacera_Pennigera.jpg",
+    "imageCredit": "Roberto Strafella",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  {
+    "id": "tylodina-perversa",
+    "dexNumber": 149,
+    "commonName": "Yellow Umbrella Slug",
+    "scientificName": "Tylodina perversa",
+    "authority": "(Gmelin, 1791)",
+    "taxonomy": {
+      "order": "Umbraculida",
+      "family": "Tylodinidae",
+      "genus": "Tylodina"
+    },
+    "description": "A bright canary-yellow sea slug carrying a small cap-like shell, living on and coloured by the yellow sponge it eats. A sea slug, but not a nudibranch.",
+    "idCharacteristics": [
+      "Vivid yellow body matching its sponge",
+      "A small, flat cap-shaped external shell",
+      "Two rolled rhinophores at the front"
+    ],
+    "habitat": "Rocky reefs, on yellow Aplysina sponges.",
+    "diet": "The sponge Aplysina aerophoba.",
+    "distribution": "Mediterranean Sea and adjacent eastern Atlantic.",
+    "regions": [
+      "mediterranean",
+      "atlantic"
+    ],
+    "size": {
+      "minMm": 30,
+      "maxMm": 60
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 40
+    },
+    "waterTemp": {
+      "minC": 13,
+      "maxC": 24
+    },
+    "funFact": "It keeps a small external shell, a reminder that sea slugs descend from shelled snails, and borrows its yellow from its sponge food.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Tylodina_perversa.jpg",
+    "imageCredit": "Heike Wägele & Annette Klussmann-Kolb",
+    "imageLicense": "CC BY 2.0"
+  },
+  {
+    "id": "aplysia-punctata",
+    "dexNumber": 150,
+    "commonName": "Sea Hare",
+    "scientificName": "Aplysia punctata",
+    "authority": "(Cuvier, 1803)",
+    "taxonomy": {
+      "order": "Aplysiida",
+      "family": "Aplysiidae",
+      "genus": "Aplysia"
+    },
+    "description": "A soft, hunched sea hare in brown, red or green with wing-like flaps and long \"ears\", grazing seaweeds in cool north-east Atlantic shallows.",
+    "idCharacteristics": [
+      "Mottled brown to reddish or greenish body",
+      "Wing-like parapodial flaps over the back",
+      "Two ear-like rhinophores"
+    ],
+    "habitat": "Rocky shores, rockpools and shallow seaweed beds.",
+    "diet": "Seaweeds (red and green algae).",
+    "distribution": "North-eastern Atlantic and Mediterranean.",
+    "regions": [
+      "atlantic",
+      "mediterranean"
+    ],
+    "size": {
+      "minMm": 70,
+      "maxMm": 200
+    },
+    "depth": {
+      "minM": 0,
+      "maxM": 30
+    },
+    "waterTemp": {
+      "minC": 8,
+      "maxC": 20
+    },
+    "funFact": "When alarmed it releases a cloud of purple ink; its colour shifts with the seaweeds it has been eating.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Aplysia_punctata.jpg",
+    "imageCredit": "Heike Wägele & Annette Klussmann-Kolb",
+    "imageLicense": "CC BY 2.0"
+  }
+]
