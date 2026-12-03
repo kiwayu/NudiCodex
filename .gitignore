@@ -415,7 +415,6 @@ secrets.yaml
 # Logs and databases
 # ===========================
 *.log
-*.sql
 *.sqlite
 *.db
 
