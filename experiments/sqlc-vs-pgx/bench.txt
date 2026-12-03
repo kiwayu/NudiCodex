@@ -1,0 +1,30 @@
+goos: windows
+goarch: amd64
+pkg: github.com/kiwayu/nudicodex/experiments/sqlc-vs-pgx
+cpu: AMD Ryzen 5 5500                               
+BenchmarkListPgx-12       	     435	   2350024 ns/op	   82797 B/op	    1435 allocs/op
+BenchmarkListPgx-12       	     541	   2193737 ns/op	   82323 B/op	    1434 allocs/op
+BenchmarkListPgx-12       	     482	   2429930 ns/op	   82361 B/op	    1434 allocs/op
+BenchmarkListPgx-12       	     554	   2150324 ns/op	   82321 B/op	    1434 allocs/op
+BenchmarkListPgx-12       	     520	   2227536 ns/op	   82331 B/op	    1434 allocs/op
+BenchmarkListPgx-12       	     500	   2344447 ns/op	   82377 B/op	    1434 allocs/op
+BenchmarkListSqlc-12      	     508	   2377604 ns/op	   97806 B/op	     917 allocs/op
+BenchmarkListSqlc-12      	     420	   2576104 ns/op	   97845 B/op	     917 allocs/op
+BenchmarkListSqlc-12      	     474	   2477366 ns/op	   97825 B/op	     917 allocs/op
+BenchmarkListSqlc-12      	     429	   3319138 ns/op	   97832 B/op	     917 allocs/op
+BenchmarkListSqlc-12      	     526	   2182684 ns/op	   97828 B/op	     917 allocs/op
+BenchmarkListSqlc-12      	     526	   2371867 ns/op	   97793 B/op	     917 allocs/op
+BenchmarkDetailPgx-12     	    1359	    749142 ns/op	   10709 B/op	     183 allocs/op
+BenchmarkDetailPgx-12     	    1767	    616172 ns/op	   10692 B/op	     183 allocs/op
+BenchmarkDetailPgx-12     	    1798	    614791 ns/op	   10689 B/op	     183 allocs/op
+BenchmarkDetailPgx-12     	    1777	    642866 ns/op	   10701 B/op	     183 allocs/op
+BenchmarkDetailPgx-12     	    1808	    611896 ns/op	   10690 B/op	     183 allocs/op
+BenchmarkDetailPgx-12     	    1742	    612194 ns/op	   10693 B/op	     183 allocs/op
+BenchmarkDetailSqlc-12    	    1294	    853380 ns/op	    9256 B/op	     131 allocs/op
+BenchmarkDetailSqlc-12    	    1312	    834200 ns/op	    9257 B/op	     131 allocs/op
+BenchmarkDetailSqlc-12    	    1370	    820058 ns/op	    9267 B/op	     131 allocs/op
+BenchmarkDetailSqlc-12    	     517	   2042895 ns/op	    9371 B/op	     131 allocs/op
+BenchmarkDetailSqlc-12    	     667	   1527024 ns/op	    9332 B/op	     131 allocs/op
+BenchmarkDetailSqlc-12    	    1279	    917720 ns/op	    9259 B/op	     131 allocs/op
+PASS
+ok  	github.com/kiwayu/nudicodex/experiments/sqlc-vs-pgx	27.524s
