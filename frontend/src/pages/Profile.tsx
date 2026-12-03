@@ -1,5 +1,5 @@
 import { useMemo, type FC } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import {
   Area,
   AreaChart,
@@ -17,8 +17,6 @@ import { SPECIES } from '@/data/species'
 import { REGIONS } from '@/data/regions'
 import { computeAchievements } from '@/data/achievements'
 import { useCollectionStore } from '@/store/collectionStore'
-import { useAuthStore } from '@/store/authStore'
-import { authService } from '@/auth/authService'
 import { ProgressRing } from '@/components/ProgressRing'
 import { SpeciesCard } from '@/components/SpeciesCard'
 
@@ -34,8 +32,6 @@ const monthLabel = (iso: string): string =>
   new Date(iso).toLocaleDateString('en-US', { month: 'short', year: '2-digit' })
 
 export const Profile: FC = () => {
-  const navigate = useNavigate()
-  const user = useAuthStore((s) => s.user)
   const sightings = useCollectionStore((s) => s.sightings)
   const favourites = useCollectionStore((s) => s.favourites)
   const bucketList = useCollectionStore((s) => s.bucketList)
@@ -116,11 +112,6 @@ export const Profile: FC = () => {
 
   const collectingSince = timeline.length > 0 ? timeline[0]?.month : null
 
-  const handleSignOut = async () => {
-    await authService.signOut()
-    void navigate('/', { replace: true })
-  }
-
   const tiles: Array<{ label: string; value: string | number }> = [
     { label: 'Species seen', value: seenCount },
     { label: 'Codex complete', value: `${Math.round((seenCount / total) * 100)}%` },
@@ -136,15 +127,11 @@ export const Profile: FC = () => {
       <section className="profile-hero">
         <ProgressRing value={seenCount} total={total} label="Codex logged" />
         <div className="profile-hero__text">
-          <p className="eyebrow">Your profile</p>
-          <h1 className="profile-hero__name">{user?.displayName ?? 'Diver'}</h1>
-          <p className="profile-hero__meta">
-            {user?.email}
-            {collectingSince ? ` · collecting since ${collectingSince}` : ''}
-          </p>
-          <button type="button" className="btn btn--ghost" onClick={() => void handleSignOut()}>
-            Sign out
-          </button>
+          <p className="eyebrow">Saved in this browser</p>
+          <h1 className="profile-hero__name">Your collection</h1>
+          {collectingSince && (
+            <p className="profile-hero__meta">Collecting since {collectingSince}</p>
+          )}
         </div>
       </section>
 

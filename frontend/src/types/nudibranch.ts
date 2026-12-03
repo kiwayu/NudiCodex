@@ -60,22 +60,3 @@ export interface NudibranchSpecies {
   imageCredit: string
   imageLicense: string
 }
-
-/* ---- Identification types (kept for the API service layer) ---- */
-
-export interface IdentificationResult {
-  id: string
-  imageUrl: string
-  predictions: Prediction[]
-  topPrediction: Prediction
-  processingTime: number
-  createdAt: string
-}
-
-export interface Prediction {
-  speciesId: string
-  speciesName: string
-  scientificName: string
-  confidence: number
-  characteristics: string[]
-}
