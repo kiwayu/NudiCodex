@@ -40,6 +40,46 @@ jobs:
           go run ./cmd/wormsaudit -offline
           git diff --exit-code -- data docs/audit
 
+  # Builds the image and runs it the way a deployment would: migrate, seed,
+  # then serve, against a real Postgres.
+  image:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres?sslmode=disable
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t nudicodex-api .
+      - name: Migrate and seed from the image
+        run: |
+          docker run --rm --network host -e DATABASE_URL --entrypoint nudictl nudicodex-api migrate
+          docker run --rm --network host -e DATABASE_URL --entrypoint nudictl nudicodex-api seed
+      - name: Serve and answer
+        run: |
+          docker run -d --name api --network host -e DATABASE_URL nudicodex-api
+          curl --fail --silent --retry 10 --retry-connrefused --retry-delay 1 localhost:8080/readyz
+          curl --fail --silent localhost:8080/v1/species/chromodoris-annae | grep -q '"scientificName":"Chromodorididae"'
+      - name: Runs as an unprivileged user
+        run: test "$(docker inspect --format '{{.Config.User}}' nudicodex-api)" = "nonroot"
+      - name: Stops cleanly on SIGTERM
+        run: |
+          docker stop --time 20 api
+          test "$(docker inspect --format '{{.State.ExitCode}}' api)" = "0"
+          docker logs api | grep -q '"msg":"shutting down"'
+      - name: Image size
+        run: docker image inspect nudicodex-api --format 'image size {{.Size}} bytes' >> "$GITHUB_STEP_SUMMARY"
+
   frontend:
     runs-on: ubuntu-latest
     defaults:

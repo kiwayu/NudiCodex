@@ -54,6 +54,11 @@ go run ./cmd/nudictl lineages  # fetch WoRMS classifications missing from data/w
 DATABASE_URL=$DATABASE_URL go run ./cmd/api   # serve the API on :8080
 curl localhost:8080/v1/species/chromodoris-annae
 
+# or as a container; the image also carries nudictl and the species data
+docker build -t nudicodex-api .
+docker run --rm -e DATABASE_URL --entrypoint nudictl nudicodex-api migrate
+docker run --rm -e DATABASE_URL -p 8080:8080 nudicodex-api
+
 # database tests create and drop their own databases on this server
 NUDICODEX_TEST_DATABASE_URL=postgres://postgres:postgres@localhost:5432/postgres   go test ./cmd/... ./internal/...
 ```
