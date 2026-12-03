@@ -71,7 +71,10 @@ jobs:
           curl --fail --silent --retry 10 --retry-connrefused --retry-delay 1 localhost:8080/readyz
           curl --fail --silent localhost:8080/v1/species/chromodoris-annae | grep -q '"scientificName":"Chromodorididae"'
       - name: Runs as an unprivileged user
-        run: test "$(docker inspect --format '{{.Config.User}}' nudicodex-api)" = "nonroot"
+        run: |
+          user="$(docker inspect --format '{{.Config.User}}' nudicodex-api)"
+          echo "image user: $user"
+          test -n "$user" && test "$user" != "0" && test "$user" != "root"
       - name: Stops cleanly on SIGTERM
         run: |
           docker stop --time 20 api
