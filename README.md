@@ -51,6 +51,9 @@ go run ./cmd/nudictl migrate   # apply schema migrations
 go run ./cmd/nudictl seed      # load the curated species; safe to rerun
 go run ./cmd/nudictl lineages  # fetch WoRMS classifications missing from data/worms/ (no database needed)
 
+DATABASE_URL=$DATABASE_URL go run ./cmd/api   # serve the API on :8080
+curl localhost:8080/v1/species/chromodoris-annae
+
 # database tests create and drop their own databases on this server
 NUDICODEX_TEST_DATABASE_URL=postgres://postgres:postgres@localhost:5432/postgres   go test ./cmd/... ./internal/...
 ```
@@ -87,7 +90,9 @@ NudiCodex/
 ├── frontend/src/      # the app: data, pages, components, store, hooks
 ├── cmd/wormsaudit/    # reconciles the curated species with WoRMS
 ├── cmd/nudictl/       # database migrations and seed
-├── internal/          # Go packages: WoRMS client, audit, schema, seed
+├── cmd/api/           # the HTTP API
+├── api/openapi.yaml   # the API contract
+├── internal/          # Go packages: WoRMS client, audit, schema, seed, store, API handlers
 ├── data/              # exported species list and cached WoRMS answers
 ├── scripts/           # export-species.mjs
 └── docs/              # audit, roadmap, decision records
