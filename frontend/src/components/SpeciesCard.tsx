@@ -1,6 +1,6 @@
 import type { FC } from 'react'
 import { Link } from 'react-router-dom'
-import type { NudibranchSpecies } from '@/types/nudibranch'
+import type { SpeciesSummary } from '@/api/client'
 import { getRegion } from '@/data/regions'
 import { useCollectionStore } from '@/store/collectionStore'
 import { dexId } from '@/utils/formatters'
@@ -9,13 +9,13 @@ import { RegionBadge } from './RegionBadge'
 import { FavouriteButton, BucketListButton } from './CollectionButtons'
 
 interface SpeciesCardProps {
-  species: NudibranchSpecies
+  species: SpeciesSummary
   /** Reveal animation index for the staggered grid entrance. */
   index?: number
 }
 
 export const SpeciesCard: FC<SpeciesCardProps> = ({ species, index = 0 }) => {
-  const seen = useCollectionStore((state) => Boolean(state.sightings[species.id]))
+  const seen = useCollectionStore((state) => Boolean(state.sightings[species.slug]))
   const markSeen = useCollectionStore((state) => state.markSeen)
   const removeSeen = useCollectionStore((state) => state.removeSeen)
   const primaryRegion = species.regions[0] ?? 'indo-pacific'
@@ -23,17 +23,17 @@ export const SpeciesCard: FC<SpeciesCardProps> = ({ species, index = 0 }) => {
 
   const handleTick = () => {
     if (seen) {
-      removeSeen(species.id)
+      removeSeen(species.slug)
     } else {
       // Log the sighting against the species' main region so region progress
       // fills in; the diver can refine or add regions on the detail page.
-      markSeen(species.id, primaryRegion)
+      markSeen(species.slug, primaryRegion)
     }
   }
 
   return (
     <Link
-      to={`/species/${species.id}`}
+      to={`/species/${species.slug}`}
       className={`species-card ${seen ? 'is-seen' : ''}`}
       style={
         {
@@ -43,7 +43,12 @@ export const SpeciesCard: FC<SpeciesCardProps> = ({ species, index = 0 }) => {
       }
     >
       <div className="species-card__frame">
-        <SpeciesImage src={species.imageUrl} alt={species.commonName} width={520} accent={accent} />
+        <SpeciesImage
+          src={species.image?.url ?? ''}
+          alt={species.commonName}
+          width={520}
+          accent={accent}
+        />
         <span className="species-card__dex">{dexId(species.dexNumber)}</span>
         <button
           type="button"
@@ -64,8 +69,8 @@ export const SpeciesCard: FC<SpeciesCardProps> = ({ species, index = 0 }) => {
           {seen ? '✓' : '+'}
         </button>
         <div className="species-card__collect">
-          <FavouriteButton speciesId={species.id} />
-          <BucketListButton speciesId={species.id} />
+          <FavouriteButton speciesId={species.slug} />
+          <BucketListButton speciesId={species.slug} />
         </div>
       </div>
 

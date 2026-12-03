@@ -1,37 +1,27 @@
 /**
- * React Query hooks for nudibranch data.
+ * React Query hooks for the species catalogue.
  */
 
 import { useQuery } from '@tanstack/react-query'
-import { nudibranchService } from '@/services/nudibranch.service'
-import type { RegionId } from '@/types/nudibranch'
+import { fetchAllSpecies, fetchSpecies } from '@/api/client'
 
 const DAY = 24 * 60 * 60 * 1000
 
-/** Fetch all species (ordered by Dex number). */
+/** Every species, ordered by Dex number. */
 export const useSpecies = () => {
   return useQuery({
     queryKey: ['species'],
-    queryFn: () => nudibranchService.getAllSpecies(),
+    queryFn: fetchAllSpecies,
     staleTime: DAY,
   })
 }
 
-/** Fetch a single species by slug id. */
-export const useSpeciesById = (id: string) => {
+/** One species by slug; `data` is null when the slug is unknown. */
+export const useSpeciesDetail = (slug: string) => {
   return useQuery({
-    queryKey: ['species', id],
-    queryFn: () => nudibranchService.getSpeciesById(id),
-    enabled: !!id,
-    staleTime: DAY,
-  })
-}
-
-/** Fetch species tagged with a region. */
-export const useSpeciesByRegion = (regionId: RegionId) => {
-  return useQuery({
-    queryKey: ['species', 'region', regionId],
-    queryFn: () => nudibranchService.getSpeciesByRegion(regionId),
+    queryKey: ['species', slug],
+    queryFn: () => fetchSpecies(slug),
+    enabled: !!slug,
     staleTime: DAY,
   })
 }

@@ -20,10 +20,8 @@ export default defineConfig({
   server: {
     port: 3000,
     proxy: {
-      '/api': {
-        target: 'http://localhost:8000',
-        changeOrigin: true,
-      },
+      // The Go API (cmd/api). In production both are served from one origin.
+      '/v1': 'http://localhost:8080',
     },
   },
   build: {

@@ -52,12 +52,8 @@ export const REGIONS: Region[] = [
   },
 ]
 
-const REGION_MAP: Record<RegionId, Region> = REGIONS.reduce(
-  (acc, region) => {
-    acc[region.id] = region
-    return acc
-  },
-  {} as Record<RegionId, Region>
-)
+const REGION_MAP = new Map(REGIONS.map((region) => [region.id, region]))
 
-export const getRegion = (id: RegionId): Region => REGION_MAP[id]
+/** A region the API names but this build does not know still renders, in grey. */
+export const getRegion = (id: RegionId): Region =>
+  REGION_MAP.get(id) ?? { id, name: id, ocean: '', blurb: '', accent: '#94a3b8' }

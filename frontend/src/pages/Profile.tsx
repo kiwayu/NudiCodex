@@ -13,14 +13,15 @@ import {
   XAxis,
   YAxis,
 } from 'recharts'
-import { SPECIES } from '@/data/species'
+import type { SpeciesSummary } from '@/api/client'
+import { useSpecies } from '@/hooks/useNudibranchQuery'
 import { REGIONS } from '@/data/regions'
 import { computeAchievements } from '@/data/achievements'
 import { useCollectionStore } from '@/store/collectionStore'
 import { ProgressRing } from '@/components/ProgressRing'
 import { SpeciesCard } from '@/components/SpeciesCard'
 
-const SPECIES_BY_ID = new Map(SPECIES.map((s) => [s.id, s]))
+const NONE: SpeciesSummary[] = []
 
 const ORDER_COLOURS: Record<string, string> = {
   Nudibranchia: '#34d3ee',
@@ -36,31 +37,30 @@ export const Profile: FC = () => {
   const favourites = useCollectionStore((s) => s.favourites)
   const bucketList = useCollectionStore((s) => s.bucketList)
 
-  const total = SPECIES.length
-  const seenSpecies = useMemo(() => SPECIES.filter((s) => sightings[s.id]), [sightings])
+  const { data: species = NONE } = useSpecies()
+  const speciesBySlug = useMemo(() => new Map(species.map((s) => [s.slug, s])), [species])
+  const total = species.length
+  const seenSpecies = useMemo(() => species.filter((s) => sightings[s.slug]), [species, sightings])
   const seenCount = seenSpecies.length
 
-  const achievements = useMemo(() => computeAchievements(sightings), [sightings])
+  const achievements = useMemo(() => computeAchievements(species, sightings), [species, sightings])
   const unlocked = achievements.filter((a) => a.unlocked).length
 
-  const familiesSeen = useMemo(
-    () => new Set(seenSpecies.map((s) => s.taxonomy.family)).size,
-    [seenSpecies]
-  )
+  const familiesSeen = useMemo(() => new Set(seenSpecies.map((s) => s.family)).size, [seenSpecies])
   const regionsCompleted = useMemo(
     () =>
       REGIONS.filter((r) => {
-        const inRegion = SPECIES.filter((s) => s.regions.includes(r.id))
-        const seen = inRegion.filter((s) => sightings[s.id]?.regions.includes(r.id))
+        const inRegion = species.filter((s) => s.regions.includes(r.id))
+        const seen = inRegion.filter((s) => sightings[s.slug]?.regions.includes(r.id))
         return inRegion.length > 0 && seen.length === inRegion.length
       }).length,
-    [sightings]
+    [species, sightings]
   )
 
   // Cumulative sightings over time, bucketed by month.
   const timeline = useMemo(() => {
     const dated = seenSpecies
-      .map((s) => sightings[s.id]?.firstSeenAt)
+      .map((s) => sightings[s.slug]?.firstSeenAt)
       .filter((d): d is string => Boolean(d))
       .sort()
     const byMonth = new Map<string, number>()
@@ -78,7 +78,7 @@ export const Profile: FC = () => {
   const byOrder = useMemo(() => {
     const counts = new Map<string, number>()
     for (const s of seenSpecies) {
-      counts.set(s.taxonomy.order, (counts.get(s.taxonomy.order) ?? 0) + 1)
+      counts.set(s.group, (counts.get(s.group) ?? 0) + 1)
     }
     return Array.from(counts.entries()).map(([name, value]) => ({ name, value }))
   }, [seenSpecies])
@@ -88,33 +88,36 @@ export const Profile: FC = () => {
       REGIONS.map((r) => ({
         name: r.name,
         accent: r.accent,
-        seen: SPECIES.filter(
-          (s) => s.regions.includes(r.id) && sightings[s.id]?.regions.includes(r.id)
+        seen: species.filter(
+          (s) => s.regions.includes(r.id) && sightings[s.slug]?.regions.includes(r.id)
         ).length,
       })),
-    [sightings]
+    [species, sightings]
   )
 
   const favouriteSpecies = useMemo(
     () =>
       Object.keys(favourites)
-        .map((id) => SPECIES_BY_ID.get(id))
-        .filter((s): s is (typeof SPECIES)[number] => Boolean(s)),
-    [favourites]
+        .map((id) => speciesBySlug.get(id))
+        .filter((s): s is SpeciesSummary => Boolean(s)),
+    [speciesBySlug, favourites]
   )
   const bucketSpecies = useMemo(
     () =>
       Object.keys(bucketList)
-        .map((id) => SPECIES_BY_ID.get(id))
-        .filter((s): s is (typeof SPECIES)[number] => Boolean(s)),
-    [bucketList]
+        .map((id) => speciesBySlug.get(id))
+        .filter((s): s is SpeciesSummary => Boolean(s)),
+    [speciesBySlug, bucketList]
   )
 
   const collectingSince = timeline.length > 0 ? timeline[0]?.month : null
 
   const tiles: Array<{ label: string; value: string | number }> = [
     { label: 'Species seen', value: seenCount },
-    { label: 'Codex complete', value: `${Math.round((seenCount / total) * 100)}%` },
+    {
+      label: 'Codex complete',
+      value: `${total === 0 ? 0 : Math.round((seenCount / total) * 100)}%`,
+    },
     { label: 'Favourites', value: favouriteSpecies.length },
     { label: 'Bucket-list', value: bucketSpecies.length },
     { label: 'Regions done', value: `${regionsCompleted}/${REGIONS.length}` },
@@ -301,7 +304,7 @@ export const Profile: FC = () => {
   )
 }
 
-const ProfileGallery: FC<{ title: string; empty: string; species: (typeof SPECIES)[number][] }> = ({
+const ProfileGallery: FC<{ title: string; empty: string; species: SpeciesSummary[] }> = ({
   title,
   empty,
   species,
@@ -313,7 +316,7 @@ const ProfileGallery: FC<{ title: string; empty: string; species: (typeof SPECIE
     {species.length > 0 ? (
       <div className="species-grid">
         {species.map((s, i) => (
-          <SpeciesCard key={s.id} species={s} index={i} />
+          <SpeciesCard key={s.slug} species={s} index={i} />
         ))}
       </div>
     ) : (

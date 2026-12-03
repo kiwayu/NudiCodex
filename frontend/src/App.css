@@ -546,6 +546,12 @@
   font-size: 1rem;
 }
 
+.detail__synonyms {
+  color: var(--muted);
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+}
+
 .taxo {
   display: flex;
   flex-wrap: wrap;

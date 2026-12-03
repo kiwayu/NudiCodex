@@ -65,15 +65,19 @@ NUDICODEX_TEST_DATABASE_URL=postgres://postgres:postgres@localhost:5432/postgres
 
 ## Tech stack
 
-React 18 · TypeScript (strict) · Vite · React Router · TanStack Query · Zustand · Recharts.
-Go for the data tooling.
+Frontend: React 18 · TypeScript (strict) · Vite · React Router · TanStack Query · Zustand · Recharts.
+Backend: Go · Postgres 18 · OpenAPI. The frontend's API types are generated from
+`api/openapi.yaml` (`npm run gen:api`).
 
 ## Quick start
 
+The frontend reads species from the API, so start that first (see Database above):
+
 ```bash
+DATABASE_URL=postgres://... go run ./cmd/api   # :8080
 cd frontend
 npm install
-npm run dev
+npm run dev                                    # :3000, proxies /v1 to the API
 ```
 
 Open http://localhost:3000.
@@ -100,7 +104,7 @@ NudiCodex/
 ├── internal/          # Go packages: WoRMS client, audit, schema, seed, store, API handlers
 ├── experiments/       # throwaway comparisons kept as evidence for decisions
 ├── data/              # exported species list and cached WoRMS answers
-├── scripts/           # export-species.mjs
+├── scripts/           # export-regions.mjs
 └── docs/              # audit, roadmap, decision records
 ```
 
@@ -114,7 +118,7 @@ species content: [Sea Slugs of the World](https://en.seaslug.world/).
 
 ## Extending the codex
 
-Add a species by appending an entry to `frontend/src/data/species.ts` (give it the next
-`dexNumber`, tag its `regions`, and add the image credit to `attribution.md`). The data
-service is Promise-based and mirrors a REST client, so it can later be pointed at a
-real API by swapping `nudibranch.service.ts`, with no component changes needed.
+Add a species by appending an entry to `data/legacy/species.json` (give it the next
+`dexNumber`, tag its `regions`, and add the image credit to `attribution.md`). Then run
+`go run ./cmd/wormsaudit` and `go run ./cmd/nudictl lineages` to resolve its name and
+classification through WoRMS, and `go run ./cmd/nudictl seed` to load it.

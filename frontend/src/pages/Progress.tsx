@@ -1,7 +1,8 @@
 import { useMemo, type FC } from 'react'
 import { Link } from 'react-router-dom'
 import { Bar, BarChart, Cell, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
-import { SPECIES } from '@/data/species'
+import type { SpeciesSummary } from '@/api/client'
+import { useSpecies } from '@/hooks/useNudibranchQuery'
 import { REGIONS } from '@/data/regions'
 import { computeAchievements } from '@/data/achievements'
 import { useCollectionStore } from '@/store/collectionStore'
@@ -15,20 +16,23 @@ interface RegionStat {
   seen: number
 }
 
+const NONE: SpeciesSummary[] = []
+
 export const Progress: FC = () => {
+  const { data: species = NONE } = useSpecies()
   const sightings = useCollectionStore((state) => state.sightings)
   const reset = useCollectionStore((state) => state.reset)
 
   const seenCount = Object.keys(sightings).length
-  const total = SPECIES.length
+  const total = species.length
 
-  const achievements = useMemo(() => computeAchievements(sightings), [sightings])
+  const achievements = useMemo(() => computeAchievements(species, sightings), [species, sightings])
   const unlockedCount = achievements.filter((a) => a.unlocked).length
 
   const regionStats = useMemo<RegionStat[]>(() => {
     return REGIONS.map((region) => {
-      const inRegion = SPECIES.filter((s) => s.regions.includes(region.id))
-      const seen = inRegion.filter((s) => sightings[s.id]?.regions.includes(region.id)).length
+      const inRegion = species.filter((s) => s.regions.includes(region.id))
+      const seen = inRegion.filter((s) => sightings[s.slug]?.regions.includes(region.id)).length
       return {
         id: region.id,
         name: region.name,
@@ -37,7 +41,7 @@ export const Progress: FC = () => {
         seen,
       }
     })
-  }, [sightings])
+  }, [species, sightings])
 
   return (
     <div className="page progress">

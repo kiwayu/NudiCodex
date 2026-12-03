@@ -5,9 +5,9 @@
  * dataset, so it stays correct as the codex grows.
  */
 
+import type { SpeciesSummary } from '@/api/client'
 import type { RegionId } from '@/types/nudibranch'
 import type { Sighting } from '@/store/collectionStore'
-import { SPECIES } from './species'
 import { REGIONS } from './regions'
 
 export interface Achievement {
@@ -30,10 +30,13 @@ interface AchievementDef {
   target: number
 }
 
-export const computeAchievements = (sightings: Record<string, Sighting>): Achievement[] => {
+export const computeAchievements = (
+  species: SpeciesSummary[],
+  sightings: Record<string, Sighting>
+): Achievement[] => {
   const seenCount = Object.keys(sightings).length
-  const total = SPECIES.length
-  const seenSpecies = SPECIES.filter((species) => sightings[species.id])
+  const total = species.length
+  const seenSpecies = species.filter((s) => sightings[s.slug])
 
   const regionsWithSighting = new Set<RegionId>()
   for (const sighting of Object.values(sightings)) {
@@ -41,20 +44,20 @@ export const computeAchievements = (sightings: Record<string, Sighting>): Achiev
   }
 
   const completedRegions = REGIONS.filter((region) => {
-    const inRegion = SPECIES.filter((s) => s.regions.includes(region.id))
-    const seenInRegion = inRegion.filter((s) => sightings[s.id]?.regions.includes(region.id))
+    const inRegion = species.filter((s) => s.regions.includes(region.id))
+    const seenInRegion = inRegion.filter((s) => sightings[s.slug]?.regions.includes(region.id))
     return inRegion.length > 0 && seenInRegion.length === inRegion.length
   }).length
 
-  const families = new Set(seenSpecies.map((s) => s.taxonomy.family)).size
-  const orders = new Set(seenSpecies.map((s) => s.taxonomy.order)).size
+  const families = new Set(seenSpecies.map((s) => s.family)).size
+  const orders = new Set(seenSpecies.map((s) => s.group)).size
 
-  const deepSeen = seenSpecies.filter((s) => s.depth.maxM >= 50).length
-  const giantSeen = seenSpecies.filter((s) => s.size.maxMm >= 100).length
-  const tinySeen = seenSpecies.filter((s) => s.size.minMm <= 15).length
-  const coldSeen = seenSpecies.filter((s) => s.waterTemp.minC <= 12).length
-  const sacoglossaSeen = seenSpecies.filter((s) => s.taxonomy.order === 'Sacoglossa').length
-  const chromodoridSeen = seenSpecies.filter((s) => s.taxonomy.family === 'Chromodorididae').length
+  const deepSeen = seenSpecies.filter((s) => s.depthM.max >= 50).length
+  const giantSeen = seenSpecies.filter((s) => s.sizeMm.max >= 100).length
+  const tinySeen = seenSpecies.filter((s) => s.sizeMm.min <= 15).length
+  const coldSeen = seenSpecies.filter((s) => s.waterTempC.min <= 12).length
+  const sacoglossaSeen = seenSpecies.filter((s) => s.group === 'Sacoglossa').length
+  const chromodoridSeen = seenSpecies.filter((s) => s.family === 'Chromodorididae').length
 
   const cap = (value: number, target: number): number => Math.min(value, target)
 
@@ -126,7 +129,7 @@ export const computeAchievements = (sightings: Record<string, Sighting>): Achiev
     {
       id: 'taxonomist',
       name: 'Taxonomist',
-      description: 'Log a species from all three orders',
+      description: 'Log species from three different orders',
       icon: '🧬',
       current: cap(orders, 3),
       target: 3,

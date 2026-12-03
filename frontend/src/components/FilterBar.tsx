@@ -1,12 +1,11 @@
 import type { FC } from 'react'
-import type { RegionId } from '@/types/nudibranch'
 import { REGIONS } from '@/data/regions'
 
 interface FilterBarProps {
   search: string
   onSearch: (value: string) => void
-  activeRegion: RegionId | 'all'
-  onRegion: (value: RegionId | 'all') => void
+  activeRegion: string
+  onRegion: (value: string) => void
   activeFamily: string
   onFamily: (value: string) => void
   families: string[]
