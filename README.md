@@ -30,6 +30,18 @@ species you've logged across the world's dive regions.
 - **Offline-first**: ships with a curated 150-species dataset and needs no backend to run. Guests
   keep their collection in the browser (localStorage); signing in merges it into the account.
 
+## Project status
+
+The app is being rebuilt from a client-only site into a Go API on Postgres with
+a data pipeline fed from primary sources. Start with:
+
+- [docs/audit/current-state.md](docs/audit/current-state.md): what the code does today, measured.
+- [docs/audit/worms-reconciliation.md](docs/audit/worms-reconciliation.md): the curated species checked against WoRMS.
+- [docs/roadmap.md](docs/roadmap.md): the order of work and what proves each step.
+- [docs/adr/](docs/adr/): decisions, with what was tried and what would reverse them.
+
+Regenerate the reconciliation report with `go run ./cmd/wormsaudit` (Go 1.27).
+
 ## Tech stack
 
 React 18 · TypeScript (strict) · Vite · React Router · TanStack Query · Zustand · Recharts ·
