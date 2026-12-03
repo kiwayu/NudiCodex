@@ -41,6 +41,19 @@ a data pipeline fed from primary sources. Start with:
 
 Regenerate the reconciliation report with `go run ./cmd/wormsaudit` (Go 1.27).
 
+### Database
+
+Needs Go 1.27 and a Postgres 18 server.
+
+```bash
+export DATABASE_URL=postgres://postgres:postgres@localhost:5432/nudicodex
+go run ./cmd/nudictl migrate   # apply schema migrations
+go run ./cmd/nudictl seed      # load the curated species; safe to rerun
+
+# database tests create and drop their own databases on this server
+NUDICODEX_TEST_DATABASE_URL=postgres://postgres:postgres@localhost:5432/postgres   go test ./cmd/... ./internal/...
+```
+
 ## Tech stack
 
 React 18 · TypeScript (strict) · Vite · React Router · TanStack Query · Zustand · Recharts.
@@ -72,7 +85,8 @@ npm run build
 NudiCodex/
 ├── frontend/src/      # the app: data, pages, components, store, hooks
 ├── cmd/wormsaudit/    # reconciles the curated species with WoRMS
-├── internal/          # Go packages: WoRMS client, taxonomy audit
+├── cmd/nudictl/       # database migrations and seed
+├── internal/          # Go packages: WoRMS client, audit, schema, seed
 ├── data/              # exported species list and cached WoRMS answers
 ├── scripts/           # export-species.mjs
 └── docs/              # audit, roadmap, decision records
