@@ -24,17 +24,6 @@ import (
 	"github.com/kiwayu/nudicodex/internal/worms"
 )
 
-// cache is the on-disk record of what WoRMS returned for each name.
-type cache struct {
-	Source  string           `json:"source"`
-	Matches map[string]entry `json:"matches"`
-}
-
-type entry struct {
-	FetchedAt string         `json:"fetchedAt"`
-	Records   []worms.Record `json:"records"`
-}
-
 func main() {
 	if err := run(); err != nil {
 		fmt.Fprintln(os.Stderr, "wormsaudit:", err)
@@ -56,8 +45,10 @@ func run() error {
 	}
 
 	client := worms.NewClient()
-	c := cache{Source: client.BaseURL + "/AphiaRecordsByMatchNames", Matches: map[string]entry{}}
-	if err := readJSON(*cachePath, &c); err != nil && !errors.Is(err, fs.ErrNotExist) {
+	c, err := worms.LoadCache(*cachePath)
+	if errors.Is(err, fs.ErrNotExist) {
+		c = worms.Cache{Source: client.BaseURL + "/AphiaRecordsByMatchNames", Matches: map[string]worms.Entry{}}
+	} else if err != nil {
 		return err
 	}
 
@@ -79,9 +70,9 @@ func run() error {
 		}
 		today := time.Now().UTC().Format(time.DateOnly)
 		for name, records := range fetched {
-			c.Matches[name] = entry{FetchedAt: today, Records: records}
+			c.Matches[name] = worms.Entry{FetchedAt: today, Records: records}
 		}
-		if err := writeJSON(*cachePath, c); err != nil {
+		if err := c.Save(*cachePath); err != nil {
 			return err
 		}
 		fmt.Printf("fetched %d names from WoRMS\n", len(missing))
@@ -132,12 +123,4 @@ func readJSON(path string, v any) error {
 		return fmt.Errorf("%s: %w", path, err)
 	}
 	return nil
-}
-
-func writeJSON(path string, v any) error {
-	data, err := json.MarshalIndent(v, "", "  ")
-	if err != nil {
-		return err
-	}
-	return os.WriteFile(path, append(data, '\n'), 0o644)
 }

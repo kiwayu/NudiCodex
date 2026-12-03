@@ -70,11 +70,11 @@ func Audit(species []Species, matches map[string][]worms.Record) []Result {
 
 func auditOne(s Species, candidates []worms.Record) Result {
 	res := Result{Species: s}
-	if len(candidates) == 0 {
+	rec, ok := worms.Best(candidates)
+	if !ok {
 		res.Findings = []Finding{{Kind: Unmatched, Legacy: s.ScientificName}}
 		return res
 	}
-	rec := pick(candidates)
 	res.Record = &rec
 	add := func(k Kind, legacy, worms string) {
 		res.Findings = append(res.Findings, Finding{Kind: k, Legacy: legacy, WoRMS: worms})
@@ -120,22 +120,6 @@ func auditOne(s Species, candidates []worms.Record) Result {
 		add(Genus, s.Taxonomy.Genus, rec.Genus)
 	}
 	return res
-}
-
-// pick chooses the candidate to compare against: an accepted exact match if
-// there is one, then any exact match, then whatever WoRMS ranked first.
-func pick(candidates []worms.Record) worms.Record {
-	for _, c := range candidates {
-		if c.MatchType == "exact" && c.Status == "accepted" {
-			return c
-		}
-	}
-	for _, c := range candidates {
-		if c.MatchType == "exact" {
-			return c
-		}
-	}
-	return candidates[0]
 }
 
 // initials matches author initials such as "J. E. " or "Ev. " in a string
