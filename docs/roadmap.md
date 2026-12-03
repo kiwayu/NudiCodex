@@ -8,18 +8,20 @@ need a running system to measure.
 | # | Slice | Proof it is done |
 |---|---|---|
 | 1 | **WoRMS audit.** Export the curated list, reconcile it with WoRMS, commit the tool, cache and report. | Report regenerates byte-identical in CI. |
-| 2 | **Schema and migrations.** Postgres schema for taxa, names and synonyms, rank hierarchy, images with a required licence, per-field provenance. Seed from the curated list and the WoRMS cache. Commit the Supabase schema that is missing today. Prototype sqlc against hand-written pgx. | Migrations apply to an empty Postgres in CI; seed is idempotent; ADR with query plans. |
+| 2 | **Schema and migrations.** Postgres schema for taxa, names and synonyms, rank hierarchy, images with a required licence, per-field provenance. Seed from the curated list and the WoRMS cache. Prototype sqlc against hand-written pgx. | Migrations apply to an empty Postgres in CI; seed is idempotent; ADR with query plans. |
 | 3 | **Read API.** Go service, OpenAPI first: species list, species detail, health and readiness, structured logs, graceful shutdown. Container image. | Contract tests against the spec; integration tests against real Postgres. |
 | 4 | **Frontend reads from the API** through a client generated from the spec. `species.ts` is deleted. Playwright end-to-end, Lighthouse and axe budgets in CI. | Budgets hold against the baseline in `docs/audit/current-state.md`. |
 | 5 | **Taxonomy ingest.** WoRMS classification and synonyms for every taxon; the 45 audit findings are resolved by the pipeline, not by hand edits. Scheduled rerun. | Reconciliation report shows zero findings or lists each exception with a reason. |
 | 6 | **Search.** tsvector against pg_trgm against both, on accepted names, synonyms, common names and misspellings. | ADR with recall and `EXPLAIN ANALYZE` per option. |
 | 7 | **Photos and occurrences.** iNaturalist research-grade photos with licence and attribution; GBIF and OBIS occurrences; ranges and depth derived from records. | CI fails on any image without a licence. |
-| 8 | **Hosting.** Two platforms compared on cold start, deploy time and idle cost. Infrastructure as code, OIDC from CI, preview environment per pull request, canary with automatic rollback. | Public URL with an external uptime check. |
-| 9 | **Accounts through the API.** Verify Supabase tokens in Go against moving auth; collection endpoints; existing accounts and collections migrated and re-keyed to AphiaID. | Row counts and checksums match before and after. |
+| 8 | **Local production stack.** Compose file with the API, Postgres and a reverse proxy, so every later measurement runs on the same topology that will ship. Hosting candidates compared on free tiers only: cold start, deploy time, idle cost. Infrastructure as code written and planned, not applied. | `docker compose up` serves the app; `terraform plan` is clean. |
+| 9 | **Accounts.** OAuth sign-in (OpenID Connect) handled by the Go API, server-side sessions, collection endpoints keyed by AphiaID, import of a browser-held collection on first sign-in. | Integration tests against a fake identity provider; a collection survives sign-in from a second browser. |
 | 10 | **Caching.** HTTP caching and CDN against in-process against Redis. | k6 p50, p95, p99 and hit rate per option. |
 | 11 | **Load balancing.** One instance against several; kill one mid-test. | k6 throughput, tail latency and error count through the kill. |
 | 12 | **Operations.** Metrics, traces, SLOs, dashboard, alerts, runbook, rate limiting. | An alert fires in a staged failure. |
-| 13 | **Product.** Range maps, sighting logging, species detail, filtering. | Before and after screenshots per pull request. |
+| 13 | **Public features.** Public profiles, shared sightings with location and date, leaderboards, moderation basics. | End-to-end tests for each flow. |
+| 14 | **Interface.** Range maps, sighting logging, species detail, filtering. Keep the Pokédex identity; replace the generic dark-gradient styling with a designed system. | Before and after screenshots per pull request. |
+| 15 | **Launch.** Apply the infrastructure, OIDC from CI, preview environment per pull request, canary with automatic rollback, uptime check. | Public URL with an external uptime check. |
 
-Slices 8 and 9 wait on decisions that are not technical: the cloud budget and
-account, and access to the existing Supabase project.
+Nothing is deployed to paid infrastructure before slice 15. Until then every
+measurement runs on the local stack from slice 8, and each result says so.
