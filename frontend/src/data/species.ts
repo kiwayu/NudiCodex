@@ -3126,10 +3126,10 @@ export const SPECIES: NudibranchSpecies[] = [
   {
     id: 'doriprismatica-rufomarginata',
     dexNumber: 117,
-    commonName: 'Red-margined Doriprismatica',
-    scientificName: 'Doriprismatica rufomarginata',
+    commonName: 'Red-margined Glossodoris',
+    scientificName: 'Glossodoris rufomarginata',
     authority: '(Bergh, 1890)',
-    taxonomy: { order: 'Nudibranchia', family: 'Chromodorididae', genus: 'Doriprismatica' },
+    taxonomy: { order: 'Nudibranchia', family: 'Chromodorididae', genus: 'Glossodoris' },
     description:
       'A cream-white dorid trimmed with a rich red-brown margin and a matching dark gill plume held high on the back.',
     idCharacteristics: [

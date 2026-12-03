@@ -29,12 +29,14 @@ func Apply(ctx context.Context, conn *pgx.Conn, regions []Region, plan Plan) err
 	}
 	for _, t := range plan.Taxa {
 		batch.Queue(`
-			insert into taxon (aphia_id, scientific_name, authority, rank, status, accepted_aphia_id, fetched_on)
-			values ($1, $2, $3, $4, $5, $6, $7)
+			insert into taxon (aphia_id, scientific_name, authority, rank, status, accepted_aphia_id,
+				parent_aphia_id, fetched_on)
+			values ($1, $2, $3, $4, $5, $6, $7, $8)
 			on conflict (aphia_id) do update set
 				scientific_name = excluded.scientific_name, authority = excluded.authority, rank = excluded.rank,
-				status = excluded.status, accepted_aphia_id = excluded.accepted_aphia_id, fetched_on = excluded.fetched_on`,
-			t.AphiaID, t.ScientificName, t.Authority, t.Rank, t.Status, t.AcceptedAphiaID, t.FetchedOn)
+				status = excluded.status, accepted_aphia_id = excluded.accepted_aphia_id,
+				parent_aphia_id = excluded.parent_aphia_id, fetched_on = excluded.fetched_on`,
+			t.AphiaID, t.ScientificName, t.Authority, t.Rank, t.Status, t.AcceptedAphiaID, t.ParentAphiaID, t.FetchedOn)
 	}
 	for _, s := range plan.Species {
 		batch.Queue(`

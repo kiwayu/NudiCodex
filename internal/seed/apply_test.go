@@ -81,7 +81,11 @@ func committedPlan(t *testing.T) ([]seed.Region, seed.Plan) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	return regions, seed.Build(curated, cache)
+	lineages, err := worms.LoadLineages("../../data/worms/classification.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	return regions, seed.Build(curated, cache, lineages)
 }
 
 var seededTables = []string{"region", "taxon", "species", "species_region", "image"}
@@ -133,9 +137,23 @@ func TestSeedLoadsTheCommittedDataAndIsIdempotent(t *testing.T) {
 		t.Errorf("synonyms = %d, want the 7 the WoRMS audit found", synonyms)
 	}
 
-	// The one curated name WoRMS cannot resolve is the only entry left out.
-	if len(plan.Skipped) != 1 || plan.Skipped[0].Slug != "doriprismatica-rufomarginata" {
-		t.Errorf("skipped = %+v", plan.Skipped)
+	if len(plan.Skipped) != 0 || species != 150 {
+		t.Errorf("species = %d, skipped = %+v, want all 150 curated entries loaded", species, plan.Skipped)
+	}
+
+	// Every entry can be walked up the tree to its class, so family and order
+	// are answerable from the database alone.
+	var rooted int
+	err = conn.QueryRow(ctx, `
+		with recursive up as (
+			select s.aphia_id as species, t.parent_aphia_id as parent from species s join taxon t using (aphia_id)
+			union all
+			select up.species, t.parent_aphia_id from up join taxon t on t.aphia_id = up.parent
+		)
+		select count(distinct up.species) from up join taxon t on t.aphia_id = up.parent
+		where t.rank = 'Class' and t.scientific_name = 'Gastropoda'`).Scan(&rooted)
+	if err != nil || rooted != species {
+		t.Errorf("%d of %d species reach class Gastropoda (%v)", rooted, species, err)
 	}
 
 	// A renamed species keeps its old slug, so saved collections still resolve.
@@ -190,7 +208,7 @@ func TestSchemaRejectsWhatMustNotBeStored(t *testing.T) {
 		{
 			"accepted taxon that points at another name",
 			`insert into taxon (aphia_id, scientific_name, authority, rank, status, accepted_aphia_id, fetched_on)
-			 select 1, 'A b', '', 'Species', 'accepted', aphia_id, current_date from taxon limit 1`,
+			 select -1, 'A b', '', 'Species', 'accepted', aphia_id, current_date from taxon limit 1`,
 			"taxon_check",
 		},
 	}

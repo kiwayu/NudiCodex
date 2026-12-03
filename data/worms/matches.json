@@ -742,10 +742,6 @@
         }
       ]
     },
-    "Doriprismatica rufomarginata": {
-      "fetchedAt": "2026-12-03",
-      "records": []
-    },
     "Doriprismatica sibogae": {
       "fetchedAt": "2026-12-03",
       "records": [
@@ -1119,6 +1115,25 @@
           "valid_AphiaID": 214506,
           "valid_name": "Glossodoris cincta",
           "valid_authority": "(Bergh, 1888)",
+          "order": "Nudibranchia",
+          "family": "Chromodorididae",
+          "genus": "Glossodoris",
+          "match_type": "exact"
+        }
+      ]
+    },
+    "Glossodoris rufomarginata": {
+      "fetchedAt": "2026-12-03",
+      "records": [
+        {
+          "AphiaID": 559960,
+          "scientificname": "Glossodoris rufomarginata",
+          "authority": "(Bergh, 1890)",
+          "status": "accepted",
+          "rank": "Species",
+          "valid_AphiaID": 559960,
+          "valid_name": "Glossodoris rufomarginata",
+          "valid_authority": "(Bergh, 1890)",
           "order": "Nudibranchia",
           "family": "Chromodorididae",
           "genus": "Glossodoris",

@@ -1,6 +1,7 @@
 package seed
 
 import (
+	"fmt"
 	"testing"
 
 	"github.com/kiwayu/nudicodex/internal/worms"
@@ -30,7 +31,7 @@ func TestBuildKeysAnAcceptedNameByItsAphiaID(t *testing.T) {
 		[]Curated{curated("chromodoris-annae", "Chromodoris annae")},
 		cacheOf(map[string][]worms.Record{
 			"Chromodoris annae": {record(558229, "Chromodoris annae", "accepted", 558229, "Chromodoris annae")},
-		}))
+		}), worms.Lineages{})
 
 	if len(plan.Skipped) != 0 || len(plan.Taxa) != 1 || len(plan.Species) != 1 {
 		t.Fatalf("plan = %+v", plan)
@@ -48,7 +49,7 @@ func TestBuildAttachesASynonymToItsAcceptedName(t *testing.T) {
 		[]Curated{curated("okenia-rosacea", "Okenia rosacea")},
 		cacheOf(map[string][]worms.Record{
 			"Okenia rosacea": {record(599485, "Okenia rosacea", "unaccepted", 1723348, "Ceratodoris rosacea")},
-		}))
+		}), worms.Lineages{})
 
 	if len(plan.Taxa) != 2 {
 		t.Fatalf("taxa = %+v, want the accepted name and the synonym", plan.Taxa)
@@ -82,7 +83,7 @@ func TestBuildSkipsWhatItCannotKey(t *testing.T) {
 			"Doris":               {genus},
 			"Antiopella cristata": {record(162687, "Antiopella cristata", "accepted", 162687, "Antiopella cristata")},
 			"Janolus cristatus":   {record(140855, "Janolus cristatus", "unaccepted", 162687, "Antiopella cristata")},
-		}))
+		}), worms.Lineages{})
 
 	want := map[string]string{
 		"unknown":           "no WoRMS match",
@@ -111,5 +112,41 @@ func TestLicenceID(t *testing.T) {
 		if got := LicenceID(name); got != want {
 			t.Errorf("LicenceID(%q) = %q, want %q", name, got, want)
 		}
+	}
+}
+
+func TestBuildPutsEachRankBeforeItsChildren(t *testing.T) {
+	lineages := worms.Lineages{Lineages: map[int]worms.Lineage{
+		1723348: {FetchedAt: "2026-12-04", Steps: []worms.Step{
+			{AphiaID: 1762, Rank: "Order", ScientificName: "Nudibranchia"},
+			{AphiaID: 1723347, Rank: "Genus", ScientificName: "Ceratodoris"},
+			{AphiaID: 1723348, Rank: "Species", ScientificName: "Ceratodoris rosacea"},
+		}},
+	}}
+	plan := Build(
+		[]Curated{curated("okenia-rosacea", "Okenia rosacea")},
+		cacheOf(map[string][]worms.Record{
+			"Okenia rosacea": {record(599485, "Okenia rosacea", "unaccepted", 1723348, "Ceratodoris rosacea")},
+		}), lineages)
+
+	type row struct {
+		id     int
+		parent int
+	}
+	var got []row
+	for _, taxon := range plan.Taxa {
+		r := row{id: taxon.AphiaID}
+		if taxon.ParentAphiaID != nil {
+			r.parent = *taxon.ParentAphiaID
+		}
+		got = append(got, r)
+	}
+	// Order, genus, accepted species, then the synonym, which has no lineage of its own.
+	want := []row{{1762, 0}, {1723347, 1762}, {1723348, 1723347}, {599485, 0}}
+	if fmt.Sprint(got) != fmt.Sprint(want) {
+		t.Errorf("taxa = %v, want %v", got, want)
+	}
+	if plan.Taxa[0].FetchedOn != "2026-12-04" || plan.Taxa[0].Status != "accepted" {
+		t.Errorf("order row = %+v", plan.Taxa[0])
 	}
 }
