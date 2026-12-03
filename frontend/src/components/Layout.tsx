@@ -1,11 +1,11 @@
 import type { FC } from 'react'
 import { NavLink, Outlet } from 'react-router-dom'
-import { SPECIES } from '@/data/species'
+import { useSpecies } from '@/hooks/useNudibranchQuery'
 import { useCollectionStore } from '@/store/collectionStore'
 
 export const Layout: FC = () => {
   const seenCount = useCollectionStore((state) => Object.keys(state.sightings).length)
-  const total = SPECIES.length
+  const total = useSpecies().data?.length
 
   return (
     <div className="layout">
@@ -32,7 +32,7 @@ export const Layout: FC = () => {
             </NavLink>
             <div className="topnav__count" title="Species logged">
               <span className="topnav__count-num">{seenCount}</span>
-              <span className="topnav__count-total">/ {total}</span>
+              <span className="topnav__count-total">/ {total ?? '…'}</span>
             </div>
           </nav>
         </div>
@@ -44,8 +44,8 @@ export const Layout: FC = () => {
 
       <footer className="footer">
         <p>
-          A field-guide codex of {total} nudibranchs &amp; sea slugs. Photos from Wikimedia Commons
-          under Creative Commons licences.
+          A field-guide codex of {total ?? ''} nudibranchs &amp; sea slugs. Photos from Wikimedia
+          Commons under Creative Commons licences.
         </p>
       </footer>
     </div>

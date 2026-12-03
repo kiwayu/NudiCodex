@@ -1,18 +1,23 @@
 import { useMemo, useState, type FC } from 'react'
 import { Link } from 'react-router-dom'
-import type { RegionId } from '@/types/nudibranch'
+import type { SpeciesSummary } from '@/api/client'
 import { useSpecies } from '@/hooks/useNudibranchQuery'
 import { SpeciesCard } from '@/components/SpeciesCard'
 import { FilterBar } from '@/components/FilterBar'
 
+const NONE: SpeciesSummary[] = []
+
 export const DexGrid: FC = () => {
-  const { data: species = [], isLoading } = useSpecies()
+  const { data: species = NONE, isLoading, isError, refetch } = useSpecies()
   const [search, setSearch] = useState('')
-  const [region, setRegion] = useState<RegionId | 'all'>('all')
+  const [region, setRegion] = useState<string>('all')
   const [family, setFamily] = useState('all')
 
   const families = useMemo(
-    () => Array.from(new Set(species.map((s) => s.taxonomy.family))).sort(),
+    () =>
+      Array.from(
+        new Set(species.map((s) => s.family).filter((f): f is string => Boolean(f)))
+      ).sort(),
     [species]
   )
 
@@ -24,7 +29,7 @@ export const DexGrid: FC = () => {
         s.commonName.toLowerCase().includes(query) ||
         s.scientificName.toLowerCase().includes(query)
       const matchesRegion = region === 'all' || s.regions.includes(region)
-      const matchesFamily = family === 'all' || s.taxonomy.family === family
+      const matchesFamily = family === 'all' || s.family === family
       return matchesQuery && matchesRegion && matchesFamily
     })
   }, [species, search, region, family])
@@ -66,6 +71,17 @@ export const DexGrid: FC = () => {
             <div key={i} className="species-card species-card--skeleton" />
           ))}
         </div>
+      ) : isError ? (
+        <div className="empty" role="alert">
+          <p className="empty__glyph" aria-hidden="true">
+            🌊
+          </p>
+          <h2>The codex could not be loaded</h2>
+          <p>The species service is not answering. Your logged sightings are safe.</p>
+          <button type="button" className="btn" onClick={() => void refetch()}>
+            Try again
+          </button>
+        </div>
       ) : filtered.length === 0 ? (
         <div className="empty">
           <p className="empty__glyph" aria-hidden="true">
@@ -88,7 +104,7 @@ export const DexGrid: FC = () => {
       ) : (
         <div className="species-grid">
           {filtered.map((s, i) => (
-            <SpeciesCard key={s.id} species={s} index={i} />
+            <SpeciesCard key={s.slug} species={s} index={i} />
           ))}
         </div>
       )}

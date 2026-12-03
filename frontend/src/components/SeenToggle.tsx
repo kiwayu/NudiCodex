@@ -1,10 +1,11 @@
 import type { FC } from 'react'
-import type { NudibranchSpecies, RegionId } from '@/types/nudibranch'
+import type { SpeciesDetail } from '@/api/client'
+import type { RegionId } from '@/types/nudibranch'
 import { getRegion } from '@/data/regions'
 import { useCollectionStore } from '@/store/collectionStore'
 
 interface SeenToggleProps {
-  species: NudibranchSpecies
+  species: SpeciesDetail
 }
 
 /**
@@ -12,7 +13,7 @@ interface SeenToggleProps {
  * where they saw it. Drives the region completion tracker.
  */
 export const SeenToggle: FC<SeenToggleProps> = ({ species }) => {
-  const sighting = useCollectionStore((state) => state.sightings[species.id])
+  const sighting = useCollectionStore((state) => state.sightings[species.slug])
   const toggleSeen = useCollectionStore((state) => state.toggleSeen)
   const addRegion = useCollectionStore((state) => state.addRegion)
   const markSeen = useCollectionStore((state) => state.markSeen)
@@ -21,10 +22,10 @@ export const SeenToggle: FC<SeenToggleProps> = ({ species }) => {
 
   const handleRegion = (regionId: RegionId) => {
     if (!seen) {
-      markSeen(species.id, regionId)
+      markSeen(species.slug, regionId)
       return
     }
-    addRegion(species.id, regionId)
+    addRegion(species.slug, regionId)
   }
 
   return (
@@ -32,7 +33,7 @@ export const SeenToggle: FC<SeenToggleProps> = ({ species }) => {
       <button
         type="button"
         className={`seen__toggle ${seen ? 'is-seen' : ''}`}
-        onClick={() => toggleSeen(species.id)}
+        onClick={() => toggleSeen(species.slug)}
         aria-pressed={seen}
       >
         <span className="seen__check" aria-hidden="true">

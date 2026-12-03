@@ -1,9 +1,10 @@
 /**
- * Type definitions for the NudiCodex
+ * Types the frontend owns. Species types are generated from the API's OpenAPI
+ * document; see src/api/client.ts.
  */
 
-export type RegionId =
-  'indo-pacific' | 'coral-triangle' | 'red-sea' | 'mediterranean' | 'eastern-pacific' | 'atlantic'
+/** A region id as the API returns it, such as "coral-triangle". */
+export type RegionId = string
 
 export interface Region {
   id: RegionId
@@ -12,51 +13,4 @@ export interface Region {
   blurb: string
   /** Accent colour (hex) used for this region across the UI */
   accent: string
-}
-
-export interface SizeRange {
-  minMm: number
-  maxMm: number
-}
-
-export interface DepthRange {
-  minM: number
-  maxM: number
-}
-
-export interface WaterTemp {
-  minC: number
-  maxC: number
-}
-
-export interface Taxonomy {
-  order: string
-  family: string
-  genus: string
-}
-
-export interface NudibranchSpecies {
-  /** URL-safe slug, e.g. "chromodoris-annae" */
-  id: string
-  /** Dex catalogue number, 1-indexed */
-  dexNumber: number
-  commonName: string
-  scientificName: string
-  authority: string
-  taxonomy: Taxonomy
-  description: string
-  /** Field marks used to tell this species apart */
-  idCharacteristics: string[]
-  habitat: string
-  diet: string
-  distribution: string
-  regions: RegionId[]
-  size: SizeRange
-  depth: DepthRange
-  waterTemp: WaterTemp
-  funFact: string
-  /** Source image (Wikimedia Commons) */
-  imageUrl: string
-  imageCredit: string
-  imageLicense: string
 }

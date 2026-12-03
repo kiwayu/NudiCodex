@@ -2,7 +2,7 @@
 
 Species photographs are hotlinked from **Wikimedia Commons** and remain the property
 of their photographers under the Creative Commons licences listed below. Written
-species summaries in `species.ts` are original text prepared for this project;
+species summaries in `data/legacy/species.json` are original text prepared for this project;
 taxonomy follows the World Register of Marine Species (WoRMS).
 
 | # | Species | Photographer | Licence |

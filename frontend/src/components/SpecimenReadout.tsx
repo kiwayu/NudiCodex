@@ -1,9 +1,9 @@
 import type { FC } from 'react'
-import type { NudibranchSpecies } from '@/types/nudibranch'
+import type { SpeciesDetail } from '@/api/client'
 import { formatSize, formatDepth, formatTemp } from '@/utils/formatters'
 
 interface SpecimenReadoutProps {
-  species: NudibranchSpecies
+  species: SpeciesDetail
 }
 
 /**
@@ -12,10 +12,10 @@ interface SpecimenReadoutProps {
  */
 export const SpecimenReadout: FC<SpecimenReadoutProps> = ({ species }) => {
   const rows: Array<{ label: string; value: string }> = [
-    { label: 'Length', value: formatSize(species.size.minMm, species.size.maxMm) },
-    { label: 'Depth', value: formatDepth(species.depth.minM, species.depth.maxM) },
-    { label: 'Water', value: formatTemp(species.waterTemp.minC, species.waterTemp.maxC) },
-    { label: 'Order', value: species.taxonomy.order },
+    { label: 'Length', value: formatSize(species.sizeMm.min, species.sizeMm.max) },
+    { label: 'Depth', value: formatDepth(species.depthM.min, species.depthM.max) },
+    { label: 'Water', value: formatTemp(species.waterTempC.min, species.waterTempC.max) },
+    { label: 'Group', value: species.group },
   ]
 
   return (

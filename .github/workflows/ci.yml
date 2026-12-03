@@ -36,7 +36,7 @@ jobs:
       - run: go test -race ./cmd/... ./internal/...
       - name: Generated files are current
         run: |
-          node scripts/export-species.mjs
+          node scripts/export-regions.mjs
           go run ./cmd/wormsaudit -offline
           git diff --exit-code -- data docs/audit
 
@@ -96,6 +96,8 @@ jobs:
           cache: npm
           cache-dependency-path: frontend/package-lock.json
       - run: npm ci
+      - name: API types match the spec
+        run: npm run gen:api && git diff --exit-code -- src/api/schema.ts
       - run: npm run lint
       - run: npm test
       - run: npm run build

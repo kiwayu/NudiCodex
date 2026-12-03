@@ -1,8 +1,7 @@
-import { useEffect, type FC } from 'react'
+import { Fragment, useEffect, type FC } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { SPECIES } from '@/data/species'
 import { getRegion } from '@/data/regions'
-import { useSpeciesById } from '@/hooks/useNudibranchQuery'
+import { useSpecies, useSpeciesDetail } from '@/hooks/useNudibranchQuery'
 import { dexId } from '@/utils/formatters'
 import { SpeciesImage } from '@/components/SpeciesImage'
 import { RegionBadge } from '@/components/RegionBadge'
@@ -10,11 +9,11 @@ import { SpecimenReadout } from '@/components/SpecimenReadout'
 import { SeenToggle } from '@/components/SeenToggle'
 import { FavouriteButton, BucketListButton } from '@/components/CollectionButtons'
 
-const ordered = [...SPECIES].sort((a, b) => a.dexNumber - b.dexNumber)
-
 export const SpeciesDetail: FC = () => {
   const { id = '' } = useParams()
-  const { data: species, isLoading } = useSpeciesById(id)
+  const { data: species, isLoading, isError, refetch } = useSpeciesDetail(id)
+  // Already in dex order; used for the previous and next links.
+  const { data: ordered = [] } = useSpecies()
 
   useEffect(() => {
     window.scrollTo({ top: 0 })
@@ -22,6 +21,21 @@ export const SpeciesDetail: FC = () => {
 
   if (isLoading) {
     return <div className="page detail detail--loading" />
+  }
+
+  if (isError) {
+    return (
+      <div className="page empty" role="alert">
+        <p className="empty__glyph" aria-hidden="true">
+          🌊
+        </p>
+        <h2>This entry could not be loaded</h2>
+        <p>The species service is not answering.</p>
+        <button type="button" className="btn" onClick={() => void refetch()}>
+          Try again
+        </button>
+      </div>
+    )
   }
 
   if (!species) {
@@ -39,10 +53,13 @@ export const SpeciesDetail: FC = () => {
     )
   }
 
-  const index = ordered.findIndex((s) => s.id === species.id)
+  const index = ordered.findIndex((s) => s.slug === species.slug)
   const prev = index > 0 ? ordered[index - 1] : ordered[ordered.length - 1]
   const next = index < ordered.length - 1 ? ordered[index + 1] : ordered[0]
   const accent = getRegion(species.regions[0] ?? 'indo-pacific').accent
+  const image = species.images[0]
+  const rank = (name: string) =>
+    species.classification.find((taxon) => taxon.rank === name)?.scientificName
 
   return (
     <div className="page detail" style={{ '--accent': accent } as React.CSSProperties}>
@@ -53,12 +70,15 @@ export const SpeciesDetail: FC = () => {
       <div className="detail__grid">
         <div className="detail__media">
           <div className="detail__frame">
-            <SpeciesImage src={species.imageUrl} alt={species.commonName} accent={accent} />
+            <SpeciesImage src={image?.url ?? ''} alt={species.commonName} accent={accent} />
             <span className="detail__dex">{dexId(species.dexNumber)}</span>
           </div>
-          <p className="detail__credit">
-            Photo: {species.imageCredit} · {species.imageLicense} · Wikimedia Commons
-          </p>
+          {image && (
+            <p className="detail__credit">
+              Photo: {image.credit} · {image.licence.name}
+              {image.source === 'wikimedia-commons' && ' · Wikimedia Commons'}
+            </p>
+          )}
         </div>
 
         <div className="detail__intro">
@@ -72,19 +92,34 @@ export const SpeciesDetail: FC = () => {
             <em>{species.scientificName}</em> {species.authority}
           </p>
 
+          {species.synonyms.length > 0 && (
+            <p className="detail__synonyms">
+              Also known as{' '}
+              {species.synonyms.map((synonym, i) => (
+                <span key={synonym.aphiaId}>
+                  {i > 0 && ', '}
+                  <em>{synonym.scientificName}</em>
+                </span>
+              ))}
+            </p>
+          )}
+
           <div className="taxo">
-            <span className="taxo__item">{species.taxonomy.order}</span>
-            <span className="taxo__sep">›</span>
-            <span className="taxo__item">{species.taxonomy.family}</span>
-            <span className="taxo__sep">›</span>
-            <span className="taxo__item">{species.taxonomy.genus}</span>
+            {[species.group, rank('Family'), rank('Genus')]
+              .filter((name): name is string => Boolean(name))
+              .map((name, i) => (
+                <Fragment key={name}>
+                  {i > 0 && <span className="taxo__sep">›</span>}
+                  <span className="taxo__item">{name}</span>
+                </Fragment>
+              ))}
           </div>
 
           <SpecimenReadout species={species} />
           <SeenToggle species={species} />
           <div className="detail__collect">
-            <FavouriteButton speciesId={species.id} variant="labelled" />
-            <BucketListButton speciesId={species.id} variant="labelled" />
+            <FavouriteButton speciesId={species.slug} variant="labelled" />
+            <BucketListButton speciesId={species.slug} variant="labelled" />
           </div>
         </div>
       </div>
@@ -126,11 +161,11 @@ export const SpeciesDetail: FC = () => {
       </div>
 
       <nav className="detail__nav" aria-label="Browse species">
-        <Link to={`/species/${prev?.id ?? ''}`} className="detail__navlink detail__navlink--prev">
+        <Link to={`/species/${prev?.slug ?? ''}`} className="detail__navlink detail__navlink--prev">
           <span className="detail__navdex">{dexId(prev?.dexNumber ?? 0)}</span>
           <span className="detail__navname">{prev?.commonName}</span>
         </Link>
-        <Link to={`/species/${next?.id ?? ''}`} className="detail__navlink detail__navlink--next">
+        <Link to={`/species/${next?.slug ?? ''}`} className="detail__navlink detail__navlink--next">
           <span className="detail__navdex">{dexId(next?.dexNumber ?? 0)}</span>
           <span className="detail__navname">{next?.commonName}</span>
         </Link>
